@@ -27,7 +27,7 @@ const securityHeaders = [
   },
   {
     key: "Content-Security-Policy",
-    value: "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://api.fitnesslaunch.es https://api.daniaceros.com https://link.msgsndr.com https://www.googletagmanager.com https://connect.facebook.net https://www.clarity.ms https://scripts.clarity.ms https://www.google-analytics.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https: blob:; media-src 'self' https: blob:; connect-src 'self' https:; frame-src https://api.fitnesslaunch.es https://api.daniaceros.com https://link.msgsndr.com; worker-src 'self' blob:;",
+    value: "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://api.fitnesslaunch.es https://api.daniaceros.com https://link.msgsndr.com https://www.googletagmanager.com https://connect.facebook.net https://www.clarity.ms https://scripts.clarity.ms https://www.google-analytics.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https: blob:; media-src 'self' https: blob:; connect-src 'self' https:; frame-src https://www.youtube-nocookie.com https://api.fitnesslaunch.es https://api.daniaceros.com https://link.msgsndr.com; worker-src 'self' blob:;",
   },
 ];
 
@@ -40,6 +40,10 @@ const nextConfig: NextConfig = {
   // portfolio ahora usan Vercel Blob (store dedicado de este proyecto) con
   // fallback local .webm. No queda ningún remotePattern de imágenes que
   // dependa de firebasestorage.googleapis.com.
+  // C(R)EO: /podcast sirve la landing de ceoesocreo.com con la URL de a0studios.es (canonical apunta a ceoesocreo.com).
+  async rewrites() {
+    return { beforeFiles: [{ source: "/podcast", destination: "https://ceoesocreo.com/" }] };
+  },
   async headers() {
     return [
       {
