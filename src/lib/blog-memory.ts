@@ -1215,6 +1215,14 @@ export const blogMemory: BlogMemoryEntry[] = [
     status: "published",
     notes: "Auto-generado por blog-auto-a0studios. SC: sin datos (invalid_grant en API), fallback evergreen vertical. Imágenes Unsplash.",
   },
+  {
+    slug: "grabar-contenido-farmacias-parafarmacias-madrid",
+    keyword: "grabar contenido para farmacias y parafarmacias en madrid",
+    intent: "informacional",
+    createdAt: "2026-11-29",
+    status: "published",
+    notes: "Auto-generado por blog-auto-a0studios. SC: sin datos (invalid_grant en API), fallback evergreen vertical. Imágenes Unsplash/Pexels.",
+  },
 ];
 
 export function findSimilarTopic(term: string) {

@@ -5333,4 +5333,146 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       },
     ],
   },
+  "grabar-contenido-farmacias-parafarmacias-madrid": {
+    title: "Recording Video Content for Pharmacies and Parapharmacies in Madrid: What to Shoot in One Session",
+    description:
+      "How to record content for a pharmacy or parapharmacy in a Madrid studio: which pieces to shoot, how to talk about products with rigour and which advertising limits apply.",
+    readingTime: "5 min read",
+    category: "Guide",
+    tags: ["pharmacies", "parapharmacy", "Madrid studio", "organic content", "ads", "health"],
+    keyword: "video content for pharmacies madrid",
+    excerpt:
+      "The pharmacist is the health professional people can reach without an appointment. What to record in one Madrid session to turn that trust into useful video and ads that respect the rules.",
+    seoTitle: "Video Content for Pharmacies and Parapharmacies in Madrid",
+    metaDescription:
+      "Video content for pharmacies and parapharmacies in Madrid: which pieces to record in a 3-hour session, how to present products and which limits to respect.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        type: "paragraph",
+        text: "If you run a pharmacy or parapharmacy and want to record content in Madrid, a 3-hour session with three blocks works best: a 1 to 2 minute team intro video, 10 to 12 clips of 30 to 45 seconds answering counter questions and a couple of ads for specific services such as nutrition, dermocosmetics or weight control. One morning gives you a full month of social media material.",
+      },
+      {
+        type: "paragraph",
+        text: "At A0Studios, at Ronda de Atocha 16, 7th floor, our team works with neighbourhood businesses competing against chains and online shops. Your edge is that people know you and ask you things. We direct the session with an advertising and sales mindset, but in a regulated sector: we don't promise to cure anything, we show professional judgment and explain each product well.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-farmacias-parafarmacias-madrid/hero.webp",
+        alt: "Pharmacists working in a classic-style pharmacy",
+        width: 1880,
+        height: 1253,
+        priority: true,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Why video works for pharmacies and parapharmacies",
+      },
+      {
+        type: "paragraph",
+        text: "Pharmacy customers buy on trust and advice. At the counter you explain how to apply a cream, the difference between two supplements or when to see a doctor. That knowledge never leaves the shop. A 40-second clip with the same explanation reaches people who have never walked into your store.",
+      },
+      {
+        type: "paragraph",
+        text: "Online competitors win on price, not on advice. If you record around the question you get every week, you stand out from a catalogue without inventing anything.",
+      },
+      {
+        type: "paragraph",
+        text: "One caveat: medicines have strict advertising rules. Content should focus on dermocosmetics, nutrition, hygiene, child care and pharmacy services, and never replace a consultation.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How to organise the recording session",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Start with the team intro video",
+      },
+      {
+        type: "paragraph",
+        text: "It goes first. Who you are, how many years the pharmacy has been open in your neighbourhood, which services you offer and how to book one. Use a teleprompter to keep the thread and, if there are several of you, a short take per person. 5 or 6 takes per piece is plenty.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Record clips around the counter question",
+      },
+      {
+        type: "paragraph",
+        text: "10 to 12 clips, each with a real question: how to choose a sunscreen, what to look for in a cream for sensitive skin, when to take a supplement. With a Sony A7 in vertical and a lavalier microphone, one clip every 4 or 5 minutes is realistic if you bring the questions written down. If the advice depends on the person, say so clearly.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Set aside a block for service ads",
+      },
+      {
+        type: "paragraph",
+        text: "If you plan to invest in Meta Ads to fill the diary for a service, record a 30 to 45 second piece with two different openings: a question and a calm statement. That is 10 extra minutes. Check the platform's health advertising policies before publishing. To split the hours well, see /en/blog/how-long-recording-session-lasts.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-farmacias-parafarmacias-madrid/mid.webp",
+        alt: "Professional cinema camera mounted on a recording set",
+        width: 1920,
+        height: 1080,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Common mistakes when recording pharmacy content",
+      },
+      {
+        type: "list",
+        items: [
+          "Promising that a product cures or prevents something, which breaks the rules and the ad policies.",
+          "Talking about prescription medicines or brands in a way that sounds like clinical advice.",
+          "Recording a product catalogue instead of answering real customer questions.",
+          "Reading the script in a datasheet tone instead of speaking as you do at the counter.",
+          "Recording one long video instead of short clips that can be published for weeks.",
+          "Showing recognisable customers or prescriptions in the background of the video.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "It makes sense if your business depends on advice and on the neighbourhood choosing you over a chain. If you haven't decided which services to push yet, define those first and then record.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Frequently asked questions",
+      },
+      {
+        type: "faq",
+        question: "How long is a session for a pharmacy?",
+        answer:
+          "Between 2 and 3 hours for an intro video, 10 to 12 advice clips and one ad with two openings. If the team is large, add half an hour for every three people.",
+      },
+      {
+        type: "faq",
+        question: "Can I talk about medicines in the videos?",
+        answer:
+          "Better not to. Medicine advertising is heavily regulated. Focus on dermocosmetics, nutrition, hygiene and services, and always check the regulations and each platform's policies.",
+      },
+      {
+        type: "faq",
+        question: "Do I need to bring my own equipment?",
+        answer:
+          "No. We provide Sony A7 cameras, microphones, lighting and a teleprompter. You only bring the script, your outfit and, if you want, the products you will show.",
+      },
+      {
+        type: "faq",
+        question: "Do you deliver the edited videos?",
+        answer:
+          "It depends on the service. With Recording Only you take the raw footage. With Recording + Editing we cut in DaVinci Resolve and CapCut with subtitles and platform formats. With Full Production we also handle the script and strategy.",
+      },
+      {
+        type: "paragraph",
+        text: "If you run a pharmacy or parapharmacy and need to record in Madrid, write to us at /#contacto with your business and the type of pieces you need, and A0Studios will propose the session plan.",
+      },
+    ],
+  },
 }

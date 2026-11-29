@@ -16351,6 +16351,151 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "grabar-contenido-farmacias-parafarmacias-madrid",
+    title: "Grabar contenido para farmacias y parafarmacias en Madrid: qué grabar en una sesión",
+    description:
+      "Cómo grabar contenido para una farmacia o parafarmacia en un estudio de Madrid: qué piezas grabar, cómo hablar de producto con rigor y qué límites publicitarios respetar.",
+    publishedAt: "2026-11-29",
+    readingTime: "5 min",
+    category: "Guía",
+    tags: ["farmacias", "parafarmacia", "estudio madrid", "contenido orgánico", "anuncios", "salud"],
+    keyword: "grabar contenido para farmacias y parafarmacias en madrid",
+    intent: "informacional",
+    excerpt:
+      "El farmacéutico es el profesional sanitario más cercano y el que más consultas resuelve de pie. Qué grabar en una sola sesión en Madrid para convertir esa confianza en vídeo útil y anuncios que respeten la normativa.",
+    seoTitle: "Grabar contenido para farmacias y parafarmacias en Madrid",
+    metaDescription:
+      "Grabar contenido para farmacias y parafarmacias en Madrid: qué piezas grabar en una sesión de 3 horas, cómo hablar de producto y qué límites respetar.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        type: "paragraph",
+        text: "Si tienes una farmacia o una parafarmacia y quieres grabar contenido en Madrid, lo que mejor funciona es una sesión de 3 horas con tres bloques: un vídeo de presentación del equipo de 1 a 2 minutos, entre 10 y 12 clips de 30 a 45 segundos que respondan dudas del mostrador y un par de anuncios para servicios concretos como nutrición, dermocosmética o control de peso. Una mañana te da material para un mes entero de redes.",
+      },
+      {
+        type: "paragraph",
+        text: "En A0Studios, en Ronda de Atocha 16, 7ª planta, trabajamos con negocios de barrio que compiten con cadenas y con compra online. Tu ventaja es que la gente te conoce y te pregunta. Dirigimos la sesión con mentalidad de anuncios y de venta, pero en un sector regulado: aquí no se promete curar nada, se enseña criterio profesional y se explica bien cada producto.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-farmacias-parafarmacias-madrid/hero.webp",
+        alt: "Farmacéuticos trabajando en una farmacia de estilo clásico",
+        width: 1880,
+        height: 1253,
+        priority: true,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Por qué el vídeo funciona en farmacia y parafarmacia",
+      },
+      {
+        type: "paragraph",
+        text: "El cliente de farmacia compra por confianza y por consejo. En el mostrador explicas cómo aplicar una crema, qué diferencia hay entre dos suplementos o cuándo conviene ir al médico. Ese saber no sale de la tienda. Un clip de 40 segundos con esa misma explicación llega a quien nunca ha entrado en tu local.",
+      },
+      {
+        type: "paragraph",
+        text: "Además, la competencia online se gana en precio, pero no en consejo. Si grabas pensando en la pregunta que te hacen cada semana, te diferencias de un catálogo sin inventar nada.",
+      },
+      {
+        type: "paragraph",
+        text: "Un matiz: en medicamentos hay normas estrictas de publicidad. El contenido se centra en dermocosmética, nutrición, higiene, cuidado infantil y servicios de la farmacia, siempre sin sustituir una consulta.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Cómo organizar la sesión de grabación",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Empieza por el vídeo de presentación del equipo",
+      },
+      {
+        type: "paragraph",
+        text: "Va primero. Quién eres, cuántos años lleva abierta la farmacia en tu barrio, qué servicios ofreces y cómo reservar uno. Con teleprompter para no perder el hilo y, si sois varios, una toma corta por persona. Con 5 o 6 tomas por pieza vas sobrado.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Graba clips con la pregunta del mostrador",
+      },
+      {
+        type: "paragraph",
+        text: "Entre 10 y 12 clips, cada uno con una duda real: cómo elegir un protector solar, qué mirar en una crema para piel sensible, cuándo tomar un suplemento. Con una Sony A7 en vertical y un micrófono de solapa, un clip cada 4 o 5 minutos es un ritmo realista si traes las preguntas escritas. Si hay una pauta que depende de cada persona, dilo claro.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Reserva un bloque para anuncios de servicio",
+      },
+      {
+        type: "paragraph",
+        text: "Si vas a invertir en Meta Ads para llenar la agenda de un servicio, graba una pieza de 30 a 45 segundos con dos aperturas distintas: una pregunta y una afirmación tranquila. Son 10 minutos más. Revisa las políticas de publicidad de salud de la plataforma antes de publicar. Para repartir bien las horas, mira /blog/cuanto-dura-sesion-grabacion-aprovecharla.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-farmacias-parafarmacias-madrid/mid.webp",
+        alt: "Cámara de cine profesional montada en un set de grabación",
+        width: 1920,
+        height: 1080,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Errores comunes al grabar contenido de farmacia",
+      },
+      {
+        type: "list",
+        items: [
+          "Prometer que un producto cura o previene algo, algo que incumple la normativa y las políticas de los anuncios.",
+          "Hablar de medicamentos con receta o de marcas de forma que parezca una recomendación clínica.",
+          "Grabar un catálogo de producto en vez de responder dudas reales de clientes.",
+          "Leer el guion con tono de ficha técnica en lugar de hablar como en el mostrador.",
+          "Grabar un único vídeo largo en lugar de clips cortos que se publiquen durante semanas.",
+          "Enseñar clientes o recetas reconocibles en el fondo del vídeo.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Tiene sentido si tu negocio depende del consejo y de que el barrio te elija antes que a una cadena. Si todavía no has decidido qué servicios quieres empujar, define primero cuáles y después graba.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Preguntas frecuentes",
+      },
+      {
+        type: "faq",
+        question: "¿Cuánto dura una sesión para una farmacia?",
+        answer:
+          "Entre 2 y 3 horas para un vídeo de presentación, 10 a 12 clips de consejo y un anuncio con dos aperturas. Si el equipo es grande, añade media hora por cada tres personas.",
+      },
+      {
+        type: "faq",
+        question: "¿Puedo hablar de medicamentos en los vídeos?",
+        answer:
+          "Mejor no. La publicidad de medicamentos está muy regulada. Centra el contenido en dermocosmética, nutrición, higiene y servicios, y consulta siempre la normativa y las políticas de cada plataforma.",
+      },
+      {
+        type: "faq",
+        question: "¿Hace falta traer equipo propio?",
+        answer:
+          "No. Ponemos cámaras Sony A7, micrófonos, iluminación y teleprompter. Solo traes el guion, el vestuario y, si quieres, los productos que vayas a enseñar.",
+      },
+      {
+        type: "faq",
+        question: "¿Entregáis los vídeos editados?",
+        answer:
+          "Depende del servicio. Con Solo Grabación te llevas el material en bruto. Con Grabación + Edición montamos en DaVinci Resolve y CapCut con subtítulos y formatos por plataforma. En Producción Completa nos encargamos también del guion y la estrategia.",
+      },
+      {
+        type: "paragraph",
+        text: "Si tienes una farmacia o una parafarmacia y quieres grabar en Madrid, escríbenos en /#contacto con tu negocio y el tipo de piezas que necesitas, y en A0Studios te proponemos el plan de sesión.",
+      },
+    ],
+  },
 ];
 
 export function getAllPosts() {
