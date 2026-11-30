@@ -40,9 +40,9 @@ const nextConfig: NextConfig = {
   // portfolio ahora usan Vercel Blob (store dedicado de este proyecto) con
   // fallback local .webm. No queda ningún remotePattern de imágenes que
   // dependa de firebasestorage.googleapis.com.
-  // C(R)EO: /podcast sirve la landing de ceoesocreo.com con la URL de a0studios.es (canonical apunta a ceoesocreo.com).
+  // /podcast: sublanding del servicio «C(R)EO para empresas» (HTML estático en public/podcast, generado desde CEO_O_ESO_CREO/landing/src/build.py).
   async rewrites() {
-    return { beforeFiles: [{ source: "/podcast", destination: "https://ceoesocreo.com/" }] };
+    return { beforeFiles: [{ source: "/podcast", destination: "/podcast/index.html" }] };
   },
   async headers() {
     return [
