@@ -1223,6 +1223,14 @@ export const blogMemory: BlogMemoryEntry[] = [
     status: "published",
     notes: "Auto-generado por blog-auto-a0studios. SC: sin datos (invalid_grant en API), fallback evergreen vertical. Imágenes Unsplash/Pexels.",
   },
+  {
+    slug: "grabar-contenido-wedding-planners-eventos-madrid",
+    keyword: "grabar contenido para wedding planners y empresas de eventos en madrid",
+    intent: "informacional",
+    createdAt: "2026-11-30",
+    status: "published",
+    notes: "Auto-generado por blog-auto-a0studios. SC: sin datos (invalid_grant en API), fallback evergreen vertical (rotación 1/3 agotada: los 5 temas de público extranjero ya publicados). Imágenes Unsplash (Alexa Williams, HamZa NOUASRIA).",
+  },
 ];
 
 export function findSimilarTopic(term: string) {

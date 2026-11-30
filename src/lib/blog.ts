@@ -16496,6 +16496,151 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "grabar-contenido-wedding-planners-eventos-madrid",
+    title: "Grabar contenido para wedding planners y empresas de eventos en Madrid: cómo preparar la sesión",
+    description:
+      "Cómo grabar contenido como wedding planner o empresa de eventos en un estudio de Madrid: qué piezas grabar, cómo vender tu criterio a cámara y qué errores evitar.",
+    publishedAt: "2026-11-30",
+    readingTime: "5 min",
+    category: "Guía",
+    tags: ["wedding planners", "eventos", "estudio madrid", "contenido orgánico", "anuncios", "marca personal"],
+    keyword: "grabar contenido para wedding planners y empresas de eventos en madrid",
+    intent: "informacional",
+    excerpt:
+      "Una pareja o una empresa contrata a quien le transmite que todo saldrá bien. Qué grabar en una sola sesión en Madrid para tener vídeo de presentación, clips de consejos y un anuncio para captar consultas.",
+    seoTitle: "Grabar contenido para wedding planners y eventos en Madrid",
+    metaDescription:
+      "Grabar contenido para wedding planners y empresas de eventos en Madrid: qué piezas grabar en 3 horas, cómo transmitir confianza y qué errores evitar.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        type: "paragraph",
+        text: "Si eres wedding planner o tienes una empresa de eventos y quieres grabar contenido en Madrid, lo que mejor funciona es una sesión de 3 horas con tres piezas: un vídeo de presentación de 2 a 3 minutos, entre 10 y 12 clips de 30 a 60 segundos con consejos y un anuncio sencillo para captar consultas. Con una mañana tienes material para semanas de redes y una pieza lista para probar en Meta Ads.",
+      },
+      {
+        type: "paragraph",
+        text: "En A0Studios, en Ronda de Atocha 16, 7ª planta, trabajamos con negocios que se venden por confianza. Quien contrata a alguien para organizar su boda o su evento de empresa quiere ver, antes de escribir, cómo hablas bajo presión y cómo piensas. Dirigimos la sesión con mentalidad de anuncios y de venta: el objetivo no es que el vídeo quede bonito, es que alguien te escriba.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-wedding-planners-eventos-madrid/hero.webp",
+        alt: "Escritorio claro de una wedding planner con portátil, libreta y detalles de decoración",
+        width: 1920,
+        height: 1282,
+        priority: true,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Por qué el vídeo funciona tan bien en bodas y eventos",
+      },
+      {
+        type: "paragraph",
+        text: "Tu portfolio de fotos enseña resultados, pero no enseña cómo trabajas. Y en este sector el cliente compra tranquilidad: quiere saber que alguien tiene el control cuando algo se tuerce. Dos minutos de vídeo en los que explicas cómo organizas un día complicado transmiten eso mejor que cualquier galería.",
+      },
+      {
+        type: "paragraph",
+        text: "Además, casi todo el mundo del sector publica lo mismo: fotos de montajes y frases de inspiración. Si grabas pensando en las preguntas que te hacen en la primera reunión, como cuánto cuesta, con cuánto tiempo hay que empezar o qué pasa si llueve, te diferencias sin esfuerzo.",
+      },
+      {
+        type: "paragraph",
+        text: "Un matiz práctico: en el estudio no se graba la boda ni el evento real. Lo que se graba eres tú hablando a cámara. Las imágenes de montajes las pones después como apoyo, siempre con permiso de los clientes y de los espacios.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Cómo organizar la sesión de grabación",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Empieza por el vídeo de presentación",
+      },
+      {
+        type: "paragraph",
+        text: "Va primero, cuando tienes más energía. Estructura: a qué tipo de parejas o empresas ayudas, qué suele salir mal cuando organizan solos, cómo es tu proceso y cómo pedir una primera reunión. Con teleprompter para no perder el hilo, pero leyendo con pausas. Si es tu primera vez delante de cámara, 5 o 6 tomas son normales y la última suele ser la mejor.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Graba clips de consejos con una sola idea",
+      },
+      {
+        type: "paragraph",
+        text: "Entre 10 y 12 clips, cada uno con una pregunta real: con cuánta antelación contratar, cómo repartir el presupuesto, qué proveedores cerrar primero, qué plan B preparar. Con una Sony A7 en vertical y un micrófono de solapa, un clip cada 5 minutos es un ritmo realista si el guion está claro. Si no puedes dar una cifra exacta, da un rango y explica de qué depende.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Reserva un bloque para un anuncio de captación",
+      },
+      {
+        type: "paragraph",
+        text: "Si vas a invertir en anuncios para captar consultas, graba una pieza de 30 a 45 segundos con dos aperturas distintas: una pregunta directa y una afirmación con dato. Son 10 minutos más. En temporada alta tus fechas se agotan, así que conviene tener el anuncio listo antes. Para repartir bien las horas, mira /blog/cuanto-dura-sesion-grabacion-aprovecharla.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-wedding-planners-eventos-madrid/mid.webp",
+        alt: "Mesa montada para un evento con velas y flores",
+        width: 1920,
+        height: 1280,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Errores comunes al grabar contenido de bodas y eventos",
+      },
+      {
+        type: "list",
+        items: [
+          "Grabar solo montajes bonitos sin explicar cómo trabajas ni qué te diferencia.",
+          "Hablar de precios sin dar ningún rango, lo que genera consultas que no encajan.",
+          "Usar un tono de catálogo en vez de hablar como lo haces en la primera reunión.",
+          "Publicar imágenes de clientes o de espacios sin permiso.",
+          "Grabar un único vídeo largo en lugar de piezas cortas que se puedan publicar durante semanas.",
+          "Dejar la grabación para el verano, cuando no tienes un hueco libre en la agenda.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Tiene sentido si tus clientes llegan por recomendación y búsqueda y quieres controlar cómo te presentas antes de la primera llamada. Si todavía no tienes claro qué tipo de evento quieres vender más, define primero eso y después graba.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Preguntas frecuentes",
+      },
+      {
+        type: "faq",
+        question: "¿Cuánto dura una sesión para una wedding planner o empresa de eventos?",
+        answer:
+          "Entre 2 y 3 horas para un vídeo de presentación, 10 a 12 clips de consejos y un anuncio con dos aperturas. Si somos varios en el equipo, añade media hora por cada tres personas.",
+      },
+      {
+        type: "faq",
+        question: "¿Puedo grabar en el propio evento en lugar de en el estudio?",
+        answer:
+          "Para tu voz y tus consejos, el estudio es mejor: audio limpio, luz controlada y sin interrupciones. Las imágenes de eventos reales las añades en edición como apoyo, con permisos.",
+      },
+      {
+        type: "faq",
+        question: "¿Tengo que traer mi propio equipo?",
+        answer:
+          "No. Ponemos cámaras Sony A7, micrófonos, iluminación y teleprompter. Solo traes el guion, tu vestuario y, si quieres, algún objeto o detalle de decoración para el fondo.",
+      },
+      {
+        type: "faq",
+        question: "¿Entregáis los vídeos editados?",
+        answer:
+          "Depende del servicio. Con Solo Grabación te llevas el material en bruto. Con Grabación + Edición cortamos en DaVinci Resolve y CapCut con subtítulos y formatos por plataforma. Con Producción Completa nos encargamos también del guion y la estrategia.",
+      },
+      {
+        type: "paragraph",
+        text: "Si organizas bodas o eventos y necesitas grabar en Madrid, escríbenos desde /#contacto con tu negocio y el tipo de piezas que necesitas, y en A0Studios te proponemos el plan de la sesión.",
+      },
+    ],
+  },
 ];
 
 export function getAllPosts() {

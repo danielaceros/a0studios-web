@@ -5475,4 +5475,118 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       },
     ],
   },
+  "grabar-contenido-wedding-planners-eventos-madrid": {
+    title: "Video Content for Wedding Planners and Event Companies in Madrid: How to Prepare the Session",
+    description:
+      "How to record content as a wedding planner or event company in a Madrid studio: which pieces to shoot, how to sell your judgement on camera and which mistakes to avoid.",
+    readingTime: "5 min read",
+    category: "Guide",
+    tags: ["wedding planners", "events", "Madrid studio", "organic content", "ads", "personal brand"],
+    keyword: "wedding planner video content madrid",
+    excerpt:
+      "A couple or a company hires whoever makes them feel everything will go well. What to record in one Madrid session to get an intro video, advice clips and an ad that brings enquiries.",
+    seoTitle: "Video Content for Wedding Planners and Events in Madrid",
+    metaDescription:
+      "Video content for wedding planners and event companies in Madrid: which pieces to record in 3 hours, how to build trust on camera and mistakes to avoid.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        type: "paragraph",
+        text: "If you are a wedding planner or run an event company and want to record content in Madrid, a 3-hour session with three pieces works best: a 2 to 3 minute intro video, 10 to 12 advice clips of 30 to 60 seconds and one simple ad to attract enquiries. One morning gives you material for weeks of social media and a piece ready to test on Meta Ads.",
+      },
+      {
+        type: "paragraph",
+        text: "At A0Studios, at Ronda de Atocha 16, 7th floor, we work with businesses that sell on trust. Someone hiring a planner for a wedding or a corporate event wants to see, before writing, how you speak under pressure and how you think. Our team directs the session with an ads and sales mindset: the goal is not a pretty video, it is that someone contacts you.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-wedding-planners-eventos-madrid/hero.webp",
+        alt: "Bright wedding planner desk with laptop, notebook and decoration details",
+        width: 1920,
+        height: 1282,
+        priority: true,
+      },
+      { type: "heading", level: 2, text: "Why video works so well for weddings and events" },
+      {
+        type: "paragraph",
+        text: "Your photo portfolio shows results, but not how you work. In this sector the client buys peace of mind: they want to know someone is in control when something goes wrong. Two minutes of video explaining how you run a complicated day conveys that better than any gallery.",
+      },
+      {
+        type: "paragraph",
+        text: "Also, almost everyone in the sector posts the same thing: photos of setups and inspirational quotes. If you record around the questions you get in the first meeting, such as what it costs, how early to start or what happens if it rains, you stand out without effort.",
+      },
+      {
+        type: "paragraph",
+        text: "A practical note: the real wedding or event is not recorded in the studio. What gets recorded is you speaking to camera. Footage of real setups is added later as support, always with permission from clients and venues.",
+      },
+      { type: "heading", level: 2, text: "How to organise the recording session" },
+      { type: "heading", level: 3, text: "Start with the intro video" },
+      {
+        type: "paragraph",
+        text: "It goes first, when your energy is highest. Structure: which couples or companies you help, what usually goes wrong when they organise alone, what your process is and how to request a first meeting. Use a teleprompter so you don't lose the thread, and read with pauses. If it is your first time on camera, 5 or 6 takes are normal and the last one is usually the best.",
+      },
+      { type: "heading", level: 3, text: "Record advice clips with a single idea" },
+      {
+        type: "paragraph",
+        text: "Between 10 and 12 clips, each answering a real question: how early to book, how to split the budget, which suppliers to lock in first, what plan B to prepare. With a Sony A7 in vertical and a lavalier mic, one clip every 5 minutes is a realistic pace if the script is clear. If you can't give an exact figure, give a range and explain what it depends on.",
+      },
+      { type: "heading", level: 3, text: "Set aside a block for a lead-generation ad" },
+      {
+        type: "paragraph",
+        text: "If you plan to spend on ads to attract enquiries, record a 30 to 45 second piece with two different openings: a direct question and a statement with a figure. It adds 10 minutes. In peak season your dates sell out, so it pays to have the ad ready before then. To split the hours well, see /en/blog/how-long-recording-session-lasts.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-wedding-planners-eventos-madrid/mid.webp",
+        alt: "Table set up for an event with candles and flowers",
+        width: 1920,
+        height: 1280,
+      },
+      { type: "heading", level: 2, text: "Common mistakes when recording wedding and event content" },
+      {
+        type: "list",
+        items: [
+          "Recording only pretty setups without explaining how you work or what sets you apart.",
+          "Talking about prices without giving any range, which brings enquiries that don't fit.",
+          "Using a catalogue tone instead of speaking as you do in the first meeting.",
+          "Publishing images of clients or venues without permission.",
+          "Recording one long video instead of short clips that can be published for weeks.",
+          "Leaving the recording until summer, when you have no free slot in your calendar.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "It makes sense if your clients come through referrals and search and you want to control how you are presented before the first call. If you haven't decided which type of event to sell more of, define that first and then record.",
+      },
+      { type: "heading", level: 2, text: "Frequently asked questions" },
+      {
+        type: "faq",
+        question: "How long is a session for a wedding planner or event company?",
+        answer:
+          "Between 2 and 3 hours for an intro video, 10 to 12 advice clips and one ad with two openings. If the team is large, add half an hour for every three people.",
+      },
+      {
+        type: "faq",
+        question: "Can I record at the event itself instead of in the studio?",
+        answer:
+          "For your voice and advice, the studio is better: clean audio, controlled light and no interruptions. Footage of real events is added in editing as support, with permissions.",
+      },
+      {
+        type: "faq",
+        question: "Do I need to bring my own equipment?",
+        answer:
+          "No. We provide Sony A7 cameras, microphones, lighting and a teleprompter. You only bring the script, your outfit and, if you want, a few decoration details for the background.",
+      },
+      {
+        type: "faq",
+        question: "Do you deliver the edited videos?",
+        answer:
+          "It depends on the service. With Recording Only you take the raw footage. With Recording + Editing we cut in DaVinci Resolve and CapCut with subtitles and platform formats. With Full Production we also handle the script and strategy.",
+      },
+      {
+        type: "paragraph",
+        text: "If you organise weddings or events and need to record in Madrid, write to us at /#contacto with your business and the type of pieces you need, and A0Studios will propose the session plan.",
+      },
+    ],
+  },
 }
