@@ -32,6 +32,10 @@ export default function Footer({ lang }: { lang: Lang }) {
                   {i.l}
                 </a>
               ))}
+              {/* /podcast: landing estática del servicio de contenido en una conversación (solo ES, sin localizar) */}
+              <a href="/podcast" className={LINK}>
+                {lang === "en" ? "Content in one hour" : "Contenido en una hora"}
+              </a>
             </nav>
           </div>
 
