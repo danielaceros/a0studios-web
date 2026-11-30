@@ -34,6 +34,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/politica-privacidad", lastModified: LEGAL_UPDATED, changeFrequency: "yearly", priority: 0.3 },
     { path: "/politica-cookies", lastModified: LEGAL_UPDATED, changeFrequency: "yearly", priority: 0.3 },
     { path: "/blog", lastModified: newestPost, changeFrequency: "weekly", priority: 0.8 },
+    // /podcast: landing estática (public/podcast) del servicio de contenido en una conversación, solo ES.
+    { path: "/podcast", lastModified: new Date("2026-11-30"), changeFrequency: "monthly", priority: 0.9, langs: ["es"] },
     ...posts.map((post) => ({
       path: `/blog/${post.slug}`,
       lastModified: new Date(post.updatedAt ?? post.publishedAt),
