@@ -75,12 +75,6 @@ export default function Footer() {
               >
                 @daniaceros
               </a>
-              <a
-                href="/podcast"
-                className="py-1.5 -my-1.5 font-mono text-[12px] text-foreground/40 transition-colors hover:text-accent"
-              >
-                Contenido en una hora
-              </a>
             </div>
           </div>
 
