@@ -5,6 +5,7 @@ import { getProfessionalServiceSchema, getWebSiteSchema, getVideoSchema } from "
 // GrainOverlay removed per user request
 import SmoothScroll from "@/components/ui/SmoothScroll";
 import WhatsAppButton from "@/components/ui/WhatsAppButton";
+import ContactClickTracker from "@/components/analytics/ContactClickTracker";
 import type { Lang } from "@/lib/i18n";
 import "@/app/globals.css";
 
@@ -131,6 +132,7 @@ export default function RootDocument({
         <SmoothScroll />
         {children}
         <WhatsAppButton lang={lang} />
+        <ContactClickTracker />
       </body>
     </html>
   );

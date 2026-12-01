@@ -18,6 +18,9 @@ declare global {
 const ADS_CONVERSIONS: Record<string, string> = {
   form_lead: "AW-18540352637/ukAJCPvWzqsdEP2o3YhF",
   whatsapp_click: "AW-18540352637/Hs4mCP7WzqsdEP2o3YhF",
+  // Clics en mailto:/tel: (ContactClickTracker). Creadas el 1-dic-2026, categoría Contacto, 5 € cada una.
+  email_click: "AW-18540352637/KCe7CJis9sIdEP2o3YhF",
+  phone_click: "AW-18540352637/DzgeCJus9sIdEP2o3YhF",
 };
 
 export function trackEvent(name: string, params: EventParams = {}) {
