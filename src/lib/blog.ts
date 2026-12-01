@@ -16641,6 +16641,151 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "grabar-contenido-ong-fundaciones-madrid",
+    title: "Grabar contenido para ONG y fundaciones en Madrid: cómo preparar la sesión",
+    description:
+      "Cómo grabar contenido para una ONG o fundación en un estudio de Madrid: qué piezas grabar, cómo contar el impacto sin inventar cifras y cómo captar socios y donantes.",
+    publishedAt: "2026-12-01",
+    readingTime: "5 min",
+    category: "Guía",
+    tags: ["ong", "fundaciones", "estudio madrid", "contenido orgánico", "captación de socios", "tercer sector"],
+    keyword: "grabar contenido para ong y fundaciones en madrid",
+    intent: "informacional",
+    excerpt:
+      "Un donante da su dinero a quien entiende y en quien confía. Qué grabar en una sola sesión en Madrid para tener vídeo de misión, clips de impacto y un anuncio de captación de socios.",
+    seoTitle: "Grabar contenido para ONG y fundaciones en Madrid",
+    metaDescription:
+      "Grabar contenido para ONG y fundaciones en Madrid: qué piezas grabar en una sesión de 3 horas, cómo contar el impacto con rigor y captar socios.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        type: "paragraph",
+        text: "Si diriges una ONG o una fundación y quieres grabar contenido en Madrid, lo que mejor funciona es una sesión de 3 horas con tres piezas: un vídeo de misión de 2 a 3 minutos, entre 8 y 10 clips de 30 a 60 segundos sobre el impacto y los proyectos, y un anuncio sencillo para captar socios o donantes. Con una mañana tienes material para semanas de redes y una pieza lista para probar en Meta Ads.",
+      },
+      {
+        type: "paragraph",
+        text: "En A0Studios, en Ronda de Atocha 16, 7ª planta, dirigimos la sesión con mentalidad de anuncios y de venta, también en el tercer sector. Captar un socio es vender una decisión de confianza: quien dona quiere entender qué haces, a quién ayudas y qué pasa con su dinero. Aquí no se explota la emoción ni se inventan cifras, se explica con claridad y se pide la acción.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-ong-fundaciones-madrid/hero.webp",
+        alt: "Grupo de personas con las manos juntas en el centro, símbolo de trabajo en equipo y voluntariado",
+        width: 1920,
+        height: 1280,
+        priority: true,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Por qué el vídeo funciona tan bien para ONG y fundaciones",
+      },
+      {
+        type: "paragraph",
+        text: "Una memoria anual explica lo que has hecho, pero casi nadie la lee. Un vídeo de dos minutos en el que una persona del equipo cuenta el problema, la solución y qué ocurre con cada aportación llega a quien nunca abriría un PDF. Y la voz de alguien real genera más confianza que un texto institucional.",
+      },
+      {
+        type: "paragraph",
+        text: "Además, muchas entidades publican lo mismo: fotos de eventos y agradecimientos genéricos. Si grabas respondiendo a la pregunta que te hace un posible socio de verdad, como a dónde va mi cuota o qué cambia con 10 euros al mes, te diferencias sin necesidad de dramatizar.",
+      },
+      {
+        type: "paragraph",
+        text: "Un matiz importante: las personas atendidas no se graban en el estudio. Lo que se graba es a tu equipo hablando a cámara. Si luego quieres imágenes de beneficiarios como apoyo, deben venir con consentimiento firmado y, en el caso de menores, con autorización de sus tutores.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Cómo organizar la sesión de grabación",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Empieza por el vídeo de misión",
+      },
+      {
+        type: "paragraph",
+        text: "Va primero, cuando hay más energía. Estructura: qué problema abordáis, a quién ayudáis, cómo lo hacéis y cómo se puede colaborar. Con teleprompter para no perder el hilo, pero leyendo despacio. Si quien habla no ha grabado nunca, 5 o 6 tomas son normales y la última suele ser la mejor. Mejor una sola voz clara que tres personas turnándose.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Graba clips de impacto con una sola idea",
+      },
+      {
+        type: "paragraph",
+        text: "Entre 8 y 10 clips, cada uno con una pregunta real: en qué se usa una donación, cómo se elige a quién se ayuda, cómo se puede hacer voluntariado. Con una Sony A7 en vertical y un micrófono de solapa, un clip cada 5 minutos es un ritmo realista si el guion está claro. Usa solo datos que puedas demostrar y cita siempre el año.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Reserva un bloque para un anuncio de captación",
+      },
+      {
+        type: "paragraph",
+        text: "Si vas a invertir en anuncios para captar socios, graba una pieza de 30 a 45 segundos con dos aperturas distintas: una pregunta y una afirmación con un dato verificable. Son 10 minutos más. Termina siempre con una petición concreta, una sola. Para repartir bien las horas, mira /blog/cuanto-dura-sesion-grabacion-aprovecharla.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-ong-fundaciones-madrid/mid.webp",
+        alt: "Persona frente a una cámara de vídeo durante una grabación en estudio",
+        width: 1920,
+        height: 1080,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Errores comunes al grabar contenido para el tercer sector",
+      },
+      {
+        type: "list",
+        items: [
+          "Tirar de la lástima en lugar de explicar el problema, la solución y el resultado.",
+          "Usar cifras de impacto sin fuente ni año, que luego no se pueden defender.",
+          "Hablar con jerga de proyecto y siglas que un donante no conoce.",
+          "Mostrar a beneficiarios sin consentimiento, sobre todo si son menores.",
+          "Grabar un único vídeo institucional largo en lugar de piezas cortas para semanas.",
+          "Terminar sin una petición clara y dejar al espectador sin saber qué hacer.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Tiene sentido si tu entidad depende de captar socios, voluntarios o donaciones y necesitas que te entiendan en menos de un minuto. Si todavía no tienes claro cuál es tu petición principal, define primero eso y después graba.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Preguntas frecuentes",
+      },
+      {
+        type: "faq",
+        question: "¿Cuánto dura una sesión para una ONG o fundación?",
+        answer:
+          "Entre 2 y 3 horas para un vídeo de misión, 8 a 10 clips de impacto y un anuncio con dos aperturas. Si participan varias personas del equipo, suma media hora por cada tres.",
+      },
+      {
+        type: "faq",
+        question: "¿Podemos grabar a los beneficiarios en el estudio?",
+        answer:
+          "No lo recomendamos. En el estudio se graba a tu equipo y a tus portavoces. Si usas imágenes de personas atendidas como apoyo, deben tener consentimiento firmado y autorización de tutores en caso de menores.",
+      },
+      {
+        type: "faq",
+        question: "¿Necesito llevar mi propio equipo?",
+        answer:
+          "No. Ponemos cámaras Sony A7, micrófonos, iluminación y teleprompter. Solo traes el guion, la ropa y, si quieres, el logo o algún material de la entidad para el fondo.",
+      },
+      {
+        type: "faq",
+        question: "¿Entregáis los vídeos editados?",
+        answer:
+          "Depende del servicio. Con Solo Grabación te llevas el material en bruto. Con Grabación + Edición cortamos en DaVinci Resolve y CapCut con subtítulos y formatos por plataforma. Con Producción Completa nos encargamos también del guion y la estrategia.",
+      },
+      {
+        type: "paragraph",
+        text: "Si diriges una ONG o una fundación y quieres grabar en Madrid, escríbenos en /#contacto con tu entidad y el tipo de piezas que necesitas, y en A0Studios te proponemos el plan de sesión.",
+      },
+    ],
+  },
 ];
 
 export function getAllPosts() {

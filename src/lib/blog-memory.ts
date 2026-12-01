@@ -1231,6 +1231,14 @@ export const blogMemory: BlogMemoryEntry[] = [
     status: "published",
     notes: "Auto-generado por blog-auto-a0studios. SC: sin datos (invalid_grant en API), fallback evergreen vertical (rotación 1/3 agotada: los 5 temas de público extranjero ya publicados). Imágenes Unsplash (Alexa Williams, HamZa NOUASRIA).",
   },
+  {
+    slug: "grabar-contenido-ong-fundaciones-madrid",
+    keyword: "grabar contenido para ong y fundaciones en madrid",
+    intent: "informacional",
+    createdAt: "2026-12-01",
+    status: "published",
+    notes: "Auto-generado por blog-auto-a0studios. SC: sin datos (invalid_grant en API), fallback evergreen vertical (abogados ya cubierto, se elige tercer sector). Imágenes Unsplash (Camylla Battani, Voyage Pro).",
+  },
 ];
 
 export function findSimilarTopic(term: string) {

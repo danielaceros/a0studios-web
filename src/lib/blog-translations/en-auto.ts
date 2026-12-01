@@ -5589,4 +5589,146 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       },
     ],
   },
+  "grabar-contenido-ong-fundaciones-madrid": {
+    title: "Recording content for NGOs and foundations in Madrid: how to prepare the session",
+    description:
+      "How to record content for an NGO or foundation in a Madrid studio: which pieces to film, how to talk about impact without made-up figures and how to attract members and donors.",
+    readingTime: "5 min read",
+    category: "Guide",
+    tags: ["ngo", "foundations", "madrid studio", "organic content", "donor acquisition", "nonprofit"],
+    keyword: "ngo video content madrid",
+    excerpt:
+      "A donor gives to people they understand and trust. What to record in a single session in Madrid to get a mission video, impact clips and a member-acquisition ad.",
+    seoTitle: "Recording Content for NGOs and Foundations in Madrid",
+    metaDescription:
+      "Recording content for NGOs and foundations in Madrid: which pieces to film in a 3-hour session, how to show impact with rigour and attract members.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        type: "paragraph",
+        text: "If you run an NGO or a foundation and want to record content in Madrid, the best approach is a 3-hour session with three pieces: a 2 to 3 minute mission video, 8 to 10 clips of 30 to 60 seconds about impact and projects, and a simple ad to attract members or donors. One morning gives you material for weeks of social posts and a piece ready to test on Meta Ads.",
+      },
+      {
+        type: "paragraph",
+        text: "At A0Studios, on Ronda de Atocha 16, 7th floor, our team directs the session with an advertising and sales mindset, in the nonprofit sector too. Winning a member is selling a decision based on trust: donors want to understand what you do, who you help and what happens to their money. Here we don't exploit emotion or invent figures. We explain clearly and ask for the action.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-ong-fundaciones-madrid/hero.webp",
+        alt: "Group of people with hands together in the centre, a symbol of teamwork and volunteering",
+        width: 1920,
+        height: 1280,
+        priority: true,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Why video works so well for NGOs and foundations",
+      },
+      {
+        type: "paragraph",
+        text: "An annual report explains what you have done, but almost nobody reads it. A two-minute video where someone from your team describes the problem, the solution and what happens with each contribution reaches people who would never open a PDF. And a real voice builds more trust than institutional text.",
+      },
+      {
+        type: "paragraph",
+        text: "Also, many organisations post the same thing: event photos and generic thank-yous. If you record answering the question a real prospective member asks, such as where does my fee go or what changes with 10 euros a month, you stand out without dramatising anything.",
+      },
+      {
+        type: "paragraph",
+        text: "An important note: the people you serve are not recorded in the studio. What gets recorded is your team speaking to camera. If you later want footage of beneficiaries as support, it must come with signed consent and, for minors, authorisation from their guardians.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How to organise the recording session",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Start with the mission video",
+      },
+      {
+        type: "paragraph",
+        text: "It goes first, when energy is highest. Structure: which problem you tackle, who you help, how you do it and how people can get involved. Use a teleprompter so you don't lose the thread, and read slowly. If the speaker has never been on camera, 5 or 6 takes are normal and the last one is usually the best. One clear voice works better than three people taking turns.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Record impact clips with a single idea",
+      },
+      {
+        type: "paragraph",
+        text: "Between 8 and 10 clips, each answering a real question: what a donation is used for, how you decide who to help, how to volunteer. With a Sony A7 in vertical and a lavalier mic, one clip every 5 minutes is a realistic pace if the script is clear. Use only figures you can prove and always state the year.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Set aside a block for a member-acquisition ad",
+      },
+      {
+        type: "paragraph",
+        text: "If you plan to spend on ads to attract members, record a 30 to 45 second piece with two different openings: a question and a statement with a verifiable figure. It adds 10 minutes. Always finish with one concrete request, only one. To split the hours well, see /en/blog/how-long-recording-session-lasts.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-ong-fundaciones-madrid/mid.webp",
+        alt: "Person in front of a video camera during a studio recording",
+        width: 1920,
+        height: 1080,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Common mistakes when recording content for the nonprofit sector",
+      },
+      {
+        type: "list",
+        items: [
+          "Relying on pity instead of explaining the problem, the solution and the result.",
+          "Using impact figures with no source or year, which you then can't defend.",
+          "Speaking in project jargon and acronyms that a donor doesn't know.",
+          "Showing beneficiaries without consent, especially minors.",
+          "Recording one long institutional video instead of short pieces for weeks.",
+          "Ending without a clear request, leaving viewers unsure what to do.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "It makes sense if your organisation depends on attracting members, volunteers or donations and people need to understand you in under a minute. If you haven't decided what your main request is, define that first and then record.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Frequently asked questions",
+      },
+      {
+        type: "faq",
+        question: "How long is a session for an NGO or foundation?",
+        answer:
+          "Between 2 and 3 hours for a mission video, 8 to 10 impact clips and one ad with two openings. If several team members take part, add half an hour for every three people.",
+      },
+      {
+        type: "faq",
+        question: "Can we record beneficiaries in the studio?",
+        answer:
+          "We don't recommend it. The studio is for your team and spokespeople. If you use footage of people you serve as support, it needs signed consent and guardian authorisation for minors.",
+      },
+      {
+        type: "faq",
+        question: "Do I need to bring my own equipment?",
+        answer:
+          "No. We provide Sony A7 cameras, microphones, lighting and a teleprompter. You only bring the script, your outfit and, if you want, your logo or some material from the organisation for the background.",
+      },
+      {
+        type: "faq",
+        question: "Do you deliver the edited videos?",
+        answer:
+          "It depends on the service. With Recording Only you take the raw footage. With Recording + Editing we cut in DaVinci Resolve and CapCut with subtitles and platform formats. With Full Production we also handle the script and strategy.",
+      },
+      {
+        type: "paragraph",
+        text: "If you run an NGO or foundation and need to record in Madrid, write to us at /#contacto with your organisation and the type of pieces you need, and A0Studios will propose the session plan.",
+      },
+    ],
+  },
 }
