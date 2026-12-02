@@ -5731,4 +5731,146 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       },
     ],
   },
+  "grabar-contenido-agencias-viajes-turismo-madrid": {
+    title: "Recording Content for Travel Agencies and Tourism Businesses in Madrid: How to Prepare the Session",
+    description:
+      "How to record content for a travel agency or tourism company in a Madrid studio: which pieces to shoot, how to sell destinations with judgement and what to avoid.",
+    readingTime: "5 min read",
+    category: "Guide",
+    tags: ["travel agencies", "tourism", "Madrid studio", "organic content", "Meta Ads", "travel"],
+    keyword: "video content for travel agencies madrid",
+    excerpt:
+      "Whoever books a trip buys a promise before seeing the destination. What to record in a single Madrid session to leave with an agency intro, destination clips and a lead-generation ad.",
+    seoTitle: "Video Content for Travel Agencies and Tourism in Madrid",
+    metaDescription:
+      "Video content for travel agencies and tourism businesses in Madrid: which pieces to record in a 3-hour session, how to sell destinations and win bookings.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        type: "paragraph",
+        text: "If you run a travel agency or a tourism business and want to record content in Madrid, the format that works best is a 3-hour session with three pieces: a 2 to 3 minute agency intro, 8 to 10 clips of 30 to 60 seconds on destinations and travel tips, and one simple ad to attract enquiries. One morning gives you weeks of social content and a piece ready to test on Meta Ads.",
+      },
+      {
+        type: "paragraph",
+        text: "At A0Studios, at Ronda de Atocha 16, 7th floor, our team directs the session with an ad and sales mindset. A trip is bought on trust: people want to know who will organise their holiday and what happens if something goes wrong. The studio doesn't replace footage of the destination, it complements it with what no catalogue photo gives: your face, your judgement and the way you explain things.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-agencias-viajes-turismo-madrid/hero.webp",
+        alt: "World map with pins marking travel destinations",
+        width: 1920,
+        height: 1280,
+        priority: true,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Why video works so well for travel agencies",
+      },
+      {
+        type: "paragraph",
+        text: "A catalogue shows destinations, but so does any online platform. What a small agency can offer and the big ones can't is a personal touch, and that only comes across on video. Two minutes explaining how you work, how you handle an incident and which kind of traveller you help lower the barrier to asking for a quote.",
+      },
+      {
+        type: "paragraph",
+        text: "The sector is also full of identical content: beaches, deals and countdowns. If you record answering what a real customer asks, such as when to book, what a package really includes or which insurance is needed, you stand out without competing on price alone.",
+      },
+      {
+        type: "paragraph",
+        text: "One important note: the studio is for your voice and your team. Footage of destinations, hotels and experiences comes from you, with clear usage rights, and we add it as support in the edit if you book that service.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How to organise the recording session",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Start with the intro video",
+      },
+      {
+        type: "paragraph",
+        text: "It goes first, when energy is highest. Structure: what kind of trips you organise, who you help, what sets you apart and how to ask for a quote. Use a teleprompter so you don't lose the thread, but read slowly. If the speaker has never recorded before, 5 or 6 takes are normal and the last one is usually the best.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Record destination and tip clips with a single idea",
+      },
+      {
+        type: "paragraph",
+        text: "8 to 10 clips, each answering a real question: when to book a destination, which mistakes people make planning a family trip, what a closed package includes. With a Sony A7 shooting vertical and a lavalier microphone, one clip every 5 minutes is a realistic pace if the script is clear. If you're unsure about a figure such as a price or a date, give a range and say it depends on the season.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Set aside a block for a lead-generation ad",
+      },
+      {
+        type: "paragraph",
+        text: "If you plan to invest in ads to attract enquiries, record a 30 to 45 second piece with two different openings: a question and a statement with a verifiable fact. That is 10 extra minutes. End with one concrete request, only one. To split the hours well, see /en/blog/how-long-recording-session-lasts.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-agencias-viajes-turismo-madrid/mid.webp",
+        alt: "Video camera recording during a content session",
+        width: 1920,
+        height: 1280,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Common mistakes when recording travel and tourism content",
+      },
+      {
+        type: "list",
+        items: [
+          "Showing only prices and deals, without explaining who organises the trip or what happens if there is an incident.",
+          "Using destination footage without clear usage rights, which can lead to a claim.",
+          "Promising conditions that aren't in the contract, such as free cancellation or guaranteed places.",
+          "Reading the script straight through in a brochure tone instead of speaking as you would to a client in the agency.",
+          "Recording one long video instead of short pieces that can be published over weeks.",
+          "Ending without a clear request, leaving viewers unsure how to ask for a quote.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "It makes sense if your bookings depend on people finding you and trusting you before asking for a quote. If you haven't decided which type of traveller you want to attract, define that profile first and then record.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Frequently asked questions",
+      },
+      {
+        type: "faq",
+        question: "How long is a session for a travel agency?",
+        answer:
+          "Between 2 and 3 hours for an intro video, 8 to 10 destination and tip clips and one ad with two openings. If several team members take part, add half an hour for every three people.",
+      },
+      {
+        type: "faq",
+        question: "Can you record destinations in the studio?",
+        answer:
+          "No, the studio is for recording your team speaking to camera. Destination footage comes from you with clear usage rights, and if you book editing we add it as support.",
+      },
+      {
+        type: "faq",
+        question: "Do I need to bring my own equipment?",
+        answer:
+          "No. We provide Sony A7 cameras, microphones, lighting and a teleprompter. You only bring the script, your outfit and your ideas for the clips.",
+      },
+      {
+        type: "faq",
+        question: "Do you deliver the edited videos?",
+        answer:
+          "It depends on the service. With Recording Only you take the raw footage. With Recording + Editing we cut in DaVinci Resolve and CapCut with subtitles and platform formats. With Full Production we also handle the script and strategy.",
+      },
+      {
+        type: "paragraph",
+        text: "If you run a travel agency or a tourism business and want to record in Madrid, write to us at /#contacto with your service and the type of pieces you need, and A0Studios will propose the session plan.",
+      },
+    ],
+  },
 }

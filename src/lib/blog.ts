@@ -16786,6 +16786,151 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "grabar-contenido-agencias-viajes-turismo-madrid",
+    title: "Grabar contenido para agencias de viajes y turismo en Madrid: cómo preparar la sesión",
+    description:
+      "Cómo grabar contenido para una agencia de viajes o empresa de turismo en un estudio de Madrid: qué piezas grabar, cómo vender destinos con criterio y qué evitar.",
+    publishedAt: "2026-12-02",
+    readingTime: "5 min",
+    category: "Guía",
+    tags: ["agencias de viajes", "turismo", "estudio madrid", "contenido orgánico", "meta ads", "viajes"],
+    keyword: "grabar contenido para agencias de viajes y turismo en madrid",
+    intent: "informacional",
+    excerpt:
+      "Quien reserva un viaje compra una promesa antes de ver el destino. Qué grabar en una sola sesión en Madrid para tener vídeo de agencia, clips de destinos y un anuncio de captación.",
+    seoTitle: "Grabar contenido para agencias de viajes y turismo en Madrid",
+    metaDescription:
+      "Grabar contenido para agencias de viajes y turismo en Madrid: qué piezas grabar en una sesión de 3 horas, cómo vender destinos y captar reservas.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        type: "paragraph",
+        text: "Si tienes una agencia de viajes o una empresa de turismo y quieres grabar contenido en Madrid, lo que mejor funciona es una sesión de 3 horas con tres piezas: un vídeo de presentación de la agencia de 2 a 3 minutos, entre 8 y 10 clips de 30 a 60 segundos sobre destinos y consejos de viaje y un anuncio sencillo para captar consultas. Con una mañana tienes material para semanas de redes y una pieza lista para probar en Meta Ads.",
+      },
+      {
+        type: "paragraph",
+        text: "En A0Studios, en Ronda de Atocha 16, 7ª planta, dirigimos la sesión con mentalidad de anuncios y de venta. Un viaje se compra por confianza: quien reserva quiere saber quién le va a organizar las vacaciones y qué pasa si algo sale mal. El estudio no sustituye a las imágenes del destino, las complementa con lo que ninguna foto de catálogo da: tu cara, tu criterio y tu forma de explicar.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-agencias-viajes-turismo-madrid/hero.webp",
+        alt: "Mapa del mundo con chinchetas que marcan destinos de viaje",
+        width: 1920,
+        height: 1280,
+        priority: true,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Por qué el vídeo funciona tan bien para agencias de viajes",
+      },
+      {
+        type: "paragraph",
+        text: "Un catálogo enseña destinos, pero cualquier plataforma online también. Lo que una agencia pequeña puede ofrecer y las grandes no es trato cercano, y eso solo se transmite en vídeo. Dos minutos en los que explicas cómo trabajas, cómo atiendes una incidencia y a qué tipo de viajero ayudas reducen la barrera de pedir presupuesto.",
+      },
+      {
+        type: "paragraph",
+        text: "Además, el sector está lleno de contenido idéntico: playas, ofertas y cuentas atrás. Si grabas respondiendo a lo que te pregunta un cliente de verdad, como cuándo conviene reservar, qué incluye de verdad un paquete o qué seguro hace falta, te diferencias sin competir solo por precio.",
+      },
+      {
+        type: "paragraph",
+        text: "Un matiz importante: el estudio es para tu voz y tu equipo. Las imágenes de destinos, hoteles y experiencias las pones tú, con derechos de uso claros, y las montamos como apoyo en la edición si contratas ese servicio.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Cómo organizar la sesión de grabación",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Empieza por el vídeo de presentación",
+      },
+      {
+        type: "paragraph",
+        text: "Va primero, cuando hay más energía. Estructura: qué tipo de viajes organizáis, a quién ayudáis, qué os diferencia y cómo pedir presupuesto. Con teleprompter para no perder el hilo, pero leyendo despacio. Si quien habla no ha grabado nunca, 5 o 6 tomas son normales y la última suele ser la mejor.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Graba clips de destinos y consejos con una sola idea",
+      },
+      {
+        type: "paragraph",
+        text: "Entre 8 y 10 clips, cada uno con una pregunta real: cuándo reservar un destino, qué errores se cometen al organizar un viaje en familia, qué incluye un paquete cerrado. Con una Sony A7 en vertical y un micrófono de solapa, un clip cada 5 minutos es un ritmo realista si el guion está claro. Si dudas con un dato como un precio o una fecha, indica un rango y que depende de la temporada.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Reserva un bloque para un anuncio de captación",
+      },
+      {
+        type: "paragraph",
+        text: "Si vas a invertir en anuncios para captar consultas, graba una pieza de 30 a 45 segundos con dos aperturas distintas: una pregunta y una afirmación con un dato verificable. Son 10 minutos más. Termina con una petición concreta, una sola. Para repartir bien las horas, mira /blog/cuanto-dura-sesion-grabacion-aprovecharla.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-agencias-viajes-turismo-madrid/mid.webp",
+        alt: "Cámara de vídeo grabando durante una sesión de contenido",
+        width: 1920,
+        height: 1280,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Errores comunes al grabar contenido de viajes y turismo",
+      },
+      {
+        type: "list",
+        items: [
+          "Enseñar solo precios y ofertas, sin explicar quién organiza el viaje ni qué pasa si hay una incidencia.",
+          "Usar imágenes de destinos sin derechos de uso claros, algo que puede costar una reclamación.",
+          "Prometer condiciones que luego no están en el contrato, como cancelaciones gratuitas o plazas garantizadas.",
+          "Leer el guion de corrido con tono de folleto, en vez de hablar como lo harías con un cliente en la agencia.",
+          "Grabar un único vídeo largo en lugar de piezas cortas que se puedan publicar durante semanas.",
+          "Terminar sin una petición clara y dejar al espectador sin saber cómo pedir presupuesto.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Tiene sentido si tus reservas dependen de que te encuentren y confíen en ti antes de pedir presupuesto. Si todavía no tienes claro qué tipo de viajero quieres atraer, define primero ese perfil y después graba.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Preguntas frecuentes",
+      },
+      {
+        type: "faq",
+        question: "¿Cuánto dura una sesión para una agencia de viajes?",
+        answer:
+          "Entre 2 y 3 horas para un vídeo de presentación, 8 a 10 clips de destinos y consejos y un anuncio con dos aperturas. Si participan varias personas del equipo, suma media hora por cada tres.",
+      },
+      {
+        type: "faq",
+        question: "¿Podéis grabar en el estudio los destinos?",
+        answer:
+          "No, el estudio es para grabar a tu equipo hablando a cámara. Las imágenes de destinos las aportas tú con derechos de uso claros, y si contratas edición las montamos como apoyo.",
+      },
+      {
+        type: "faq",
+        question: "¿Hace falta traer equipo propio?",
+        answer:
+          "No. Ponemos cámaras Sony A7, micrófonos, iluminación y teleprompter. Solo traes el guion, el vestuario y las ideas de los clips.",
+      },
+      {
+        type: "faq",
+        question: "¿Entregáis los vídeos editados?",
+        answer:
+          "Depende del servicio. Con Solo Grabación te llevas el material en bruto. Con Grabación + Edición montamos en DaVinci Resolve y CapCut con subtítulos y formatos por plataforma. En Producción Completa nos encargamos también del guion y la estrategia.",
+      },
+      {
+        type: "paragraph",
+        text: "Si tienes una agencia de viajes o una empresa de turismo y quieres grabar en Madrid, escríbenos en /#contacto con tu servicio y el tipo de piezas que necesitas, y en A0Studios te proponemos el plan de sesión.",
+      },
+    ],
+  },
 ];
 
 export function getAllPosts() {

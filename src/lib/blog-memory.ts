@@ -1239,6 +1239,14 @@ export const blogMemory: BlogMemoryEntry[] = [
     status: "published",
     notes: "Auto-generado por blog-auto-a0studios. SC: sin datos (invalid_grant en API), fallback evergreen vertical (abogados ya cubierto, se elige tercer sector). Imágenes Unsplash (Camylla Battani, Voyage Pro).",
   },
+  {
+    slug: "grabar-contenido-agencias-viajes-turismo-madrid",
+    keyword: "grabar contenido para agencias de viajes y turismo en madrid",
+    intent: "informacional",
+    createdAt: "2026-12-02",
+    status: "published",
+    notes: "Auto-generado por blog-auto-a0studios. SC: sin datos (invalid_grant en API), fallback evergreen vertical (nuevo sector tras ONG). Imágenes Unsplash (Leandro Barreto, Jesus Loves Austin).",
+  },
 ];
 
 export function findSimilarTopic(term: string) {
