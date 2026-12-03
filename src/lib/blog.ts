@@ -16931,6 +16931,151 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "grabar-contenido-colegios-escuelas-infantiles-madrid",
+    title: "Grabar contenido para colegios privados y escuelas infantiles en Madrid: cómo preparar la sesión",
+    description:
+      "Cómo grabar contenido para un colegio privado o una escuela infantil en un estudio de Madrid: qué piezas grabar, cómo hablar a las familias y qué evitar con los menores.",
+    publishedAt: "2026-12-03",
+    readingTime: "5 min",
+    category: "Guía",
+    tags: ["colegios privados", "escuelas infantiles", "estudio madrid", "contenido orgánico", "captación de familias", "educación"],
+    keyword: "grabar contenido para colegios y escuelas infantiles en madrid",
+    intent: "informacional",
+    excerpt:
+      "Una familia elige colegio por confianza antes que por folleto. Qué grabar en una sola sesión en Madrid para tener vídeo de presentación, clips para familias y un anuncio de captación.",
+    seoTitle: "Grabar contenido para colegios y escuelas infantiles en Madrid",
+    metaDescription:
+      "Grabar contenido para colegios y escuelas infantiles en Madrid: qué piezas grabar en una sesión de 3 horas, cómo hablar a las familias y qué evitar con menores.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        type: "paragraph",
+        text: "Si diriges un colegio privado o una escuela infantil y quieres grabar contenido en Madrid, lo que mejor funciona es una sesión de 3 horas con tres piezas: un vídeo de presentación del centro de 2 a 3 minutos, entre 8 y 10 clips de 30 a 60 segundos para familias y un anuncio sencillo para captar visitas en la época de matrícula. Con una mañana tienes material para varias semanas y una pieza lista para probar en Meta Ads.",
+      },
+      {
+        type: "paragraph",
+        text: "En A0Studios, en Ronda de Atocha 16, 7ª planta, dirigimos la sesión con mentalidad de anuncios y de venta. Una familia que busca centro lleva meses comparando y quiere saber quién dirige el proyecto educativo antes de pedir cita. El estudio no sustituye las imágenes del colegio: las complementa con lo que un folleto no da, que es la cara y la voz de quien toma las decisiones.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-colegios-escuelas-infantiles-madrid/hero.webp",
+        alt: "Aula vacía con pupitres de madera y grandes ventanas",
+        width: 1920,
+        height: 1280,
+        priority: true,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Por qué el vídeo ayuda a captar familias",
+      },
+      {
+        type: "paragraph",
+        text: "La decisión de colegio es emocional y se toma en pareja, casi siempre viendo webs y redes por la noche. Un vídeo en el que la dirección explica el proyecto, cómo es un día normal y cómo es la primera visita responde a las dudas que ya tienen antes de que te escriban. Y llegan a la visita sabiendo quién eres.",
+      },
+      {
+        type: "paragraph",
+        text: "El sector está lleno de vídeos genéricos con música de fondo y frases como \"educamos para el futuro\". Si hablas de algo concreto, como el ratio de alumnos por aula, cómo se comunica el centro con las familias o cómo se organiza la adaptación en infantil, te diferencias sin esfuerzo.",
+      },
+      {
+        type: "paragraph",
+        text: "Un matiz importante: en el estudio no se graba a alumnos. Quien aparece en cámara es el equipo directivo o el profesorado con autorización propia. Las imágenes del centro en funcionamiento, si las quieres, se graban aparte y con el consentimiento firmado de las familias.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Cómo organizar la sesión de grabación",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Empieza por el vídeo de presentación del centro",
+      },
+      {
+        type: "paragraph",
+        text: "Va primero, cuando la persona que habla tiene más energía. Estructura: a qué familias os dirigís, qué os diferencia en el día a día, cómo es la primera visita y cómo pedir plaza. Con teleprompter para no perder el hilo, pero leyendo despacio. Si es la primera vez delante de cámara, 5 o 6 tomas son normales y la última suele ser la mejor.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Graba clips cortos con una pregunta de familia",
+      },
+      {
+        type: "paragraph",
+        text: "Entre 8 y 10 clips, cada uno con una pregunta real: cómo es la adaptación de un niño de 2 años, qué pasa si mi hijo no se integra, cómo se evalúa, qué horarios hay. Con una Sony A7 en vertical y un micrófono de solapa, un clip cada 5 minutos es un ritmo realista si el guion está claro. Si no puedes dar una cifra exacta, da un rango y explica de qué depende.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Reserva un bloque para el anuncio de matrícula",
+      },
+      {
+        type: "paragraph",
+        text: "Si vas a invertir en anuncios para captar visitas, graba una pieza de 30 a 45 segundos con dos aperturas distintas: una pregunta de familia y una afirmación con un dato verificable. Son 10 minutos más. Termina siempre con una sola petición, por ejemplo reservar visita. Para repartir bien las horas, mira /blog/cuanto-dura-sesion-grabacion-aprovecharla.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-colegios-escuelas-infantiles-madrid/mid.webp",
+        alt: "Profesor de pie junto a una mesa explicando un contenido",
+        width: 1920,
+        height: 1272,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Errores comunes al grabar contenido para centros educativos",
+      },
+      {
+        type: "list",
+        items: [
+          "Llenar el vídeo de instalaciones y música, sin que nadie del equipo hable a cámara.",
+          "Usar jerga pedagógica que las familias no entienden en lugar de ejemplos del día a día.",
+          "Prometer resultados académicos o plazas garantizadas que luego no se pueden cumplir.",
+          "Grabar a menores sin autorización firmada de las familias, algo que además protege la ley de protección de datos.",
+          "Hacer un único vídeo institucional largo en lugar de piezas cortas que se puedan publicar durante semanas.",
+          "Dejar la grabación para el mismo mes en el que cierra la matrícula, sin margen para promocionarla.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Tiene sentido si tu centro depende de que las familias te conozcan antes de la visita y compitas con otros colegios de la zona. Si todavía no tienes definido qué te diferencia, resuélvelo primero con el equipo directivo y después graba.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Preguntas frecuentes",
+      },
+      {
+        type: "faq",
+        question: "¿Cuánto dura una sesión para un colegio o una escuela infantil?",
+        answer:
+          "Entre 2 y 3 horas para un vídeo de presentación, 8 a 10 clips para familias y un anuncio con dos aperturas. Si participa más de una persona del equipo, suma media hora por cada tres.",
+      },
+      {
+        type: "faq",
+        question: "¿Se puede grabar con alumnos en el estudio?",
+        answer:
+          "No lo recomendamos. En el estudio grabas al equipo directivo o al profesorado. Si quieres imágenes de alumnos, se hacen en el centro y con consentimiento firmado de cada familia.",
+      },
+      {
+        type: "faq",
+        question: "¿Tengo que traer mi propio equipo?",
+        answer:
+          "No. Ponemos cámaras Sony A7, micrófonos, iluminación y teleprompter. Solo traes el guion, el vestuario y las ideas de los clips.",
+      },
+      {
+        type: "faq",
+        question: "¿Entregáis los vídeos editados?",
+        answer:
+          "Depende del servicio. Con Solo Grabación te llevas el material en bruto. Con Grabación + Edición montamos en DaVinci Resolve y CapCut con subtítulos y formatos por plataforma. En Producción Completa nos encargamos también del guion y la estrategia.",
+      },
+      {
+        type: "paragraph",
+        text: "Si diriges un colegio o una escuela infantil y quieres grabar en Madrid, escríbenos en /#contacto con tu centro y el tipo de piezas que necesitas, y en A0Studios te proponemos el plan de sesión.",
+      },
+    ],
+  },
 ];
 
 export function getAllPosts() {

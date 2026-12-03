@@ -1247,6 +1247,14 @@ export const blogMemory: BlogMemoryEntry[] = [
     status: "published",
     notes: "Auto-generado por blog-auto-a0studios. SC: sin datos (invalid_grant en API), fallback evergreen vertical (nuevo sector tras ONG). Imágenes Unsplash (Leandro Barreto, Jesus Loves Austin).",
   },
+  {
+    slug: "grabar-contenido-colegios-escuelas-infantiles-madrid",
+    keyword: "grabar contenido para colegios y escuelas infantiles en madrid",
+    intent: "informacional",
+    createdAt: "2026-12-03",
+    status: "published",
+    notes: "Auto-generado por blog-auto-a0studios. SC: sin datos (invalid_grant en API), fallback evergreen vertical (listas prioridad 1/2 y rotación agotadas; nuevo sector educación infantil). Imágenes Unsplash (2y.kang, Immo Wegmann).",
+  },
 ];
 
 export function findSimilarTopic(term: string) {

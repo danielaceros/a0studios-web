@@ -5873,4 +5873,146 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       },
     ],
   },
+  "grabar-contenido-colegios-escuelas-infantiles-madrid": {
+    title: "Recording Content for Private Schools and Nurseries in Madrid: How to Prepare the Session",
+    description:
+      "How to record content for a private school or nursery in a Madrid studio: which pieces to shoot, how to speak to parents and what to avoid with minors.",
+    readingTime: "5 min read",
+    category: "Guide",
+    tags: ["private schools", "nurseries", "Madrid studio", "organic content", "parent enrolment", "education"],
+    keyword: "video content for schools madrid",
+    excerpt:
+      "Parents choose a school on trust before they read the brochure. What to record in a single Madrid session to leave with a school intro, parent-facing clips and an enrolment ad.",
+    seoTitle: "Video Content for Private Schools and Nurseries in Madrid",
+    metaDescription:
+      "Video content for private schools and nurseries in Madrid: which pieces to record in a 3-hour session, how to speak to parents and what to avoid with minors.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        type: "paragraph",
+        text: "If you run a private school or a nursery and want to record content in Madrid, the format that works best is a 3-hour session with three pieces: a 2 to 3 minute school intro, 8 to 10 clips of 30 to 60 seconds for parents and one simple ad to attract visits during enrolment season. One morning gives you weeks of social content and a piece ready to test on Meta Ads.",
+      },
+      {
+        type: "paragraph",
+        text: "At A0Studios, at Ronda de Atocha 16, 7th floor, our team directs the session with an ad and sales mindset. Parents looking for a school have been comparing for months and want to know who leads the educational project before booking a visit. The studio doesn't replace footage of your school, it complements it with what a brochure can't give: the face and voice of the people making the decisions.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-colegios-escuelas-infantiles-madrid/hero.webp",
+        alt: "Empty classroom with wooden desks and large windows",
+        width: 1920,
+        height: 1280,
+        priority: true,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Why video helps win over parents",
+      },
+      {
+        type: "paragraph",
+        text: "Choosing a school is an emotional decision made by two people, usually browsing websites and social media in the evening. A video where the head explains the project, what a normal day looks like and what the first visit involves answers questions before they write to you. And they arrive at the visit already knowing who you are.",
+      },
+      {
+        type: "paragraph",
+        text: "The sector is full of generic videos with background music and lines like \"we educate for the future\". If you talk about something concrete, such as pupils per class, how the school communicates with parents or how the settling-in period works in nursery, you stand out without effort.",
+      },
+      {
+        type: "paragraph",
+        text: "One important point: pupils are not recorded in the studio. The people on camera are the leadership team or teachers with their own consent. Footage of the school in action, if you want it, is shot separately with signed consent from families.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How to organise the recording session",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Start with the school intro video",
+      },
+      {
+        type: "paragraph",
+        text: "It goes first, when the speaker has the most energy. Structure: which families you serve, what sets you apart day to day, what the first visit is like and how to apply for a place. Use a teleprompter so you keep the thread, but read slowly. If it's the first time on camera, 5 or 6 takes are normal and the last one is usually the best.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Record short clips built around a parent's question",
+      },
+      {
+        type: "paragraph",
+        text: "Between 8 and 10 clips, each answering a real question: how a 2-year-old settles in, what happens if my child doesn't fit in, how assessment works, what the timetable is. With a Sony A7 in vertical and a lavalier microphone, one clip every 5 minutes is a realistic pace if the script is clear. If you can't give an exact figure, give a range and explain what it depends on.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Set aside a block for the enrolment ad",
+      },
+      {
+        type: "paragraph",
+        text: "If you plan to invest in ads to attract visits, record a 30 to 45 second piece with two different openings: a parent's question and a statement with a verifiable fact. That is 10 extra minutes. Always end with one request only, such as booking a visit. To split the hours well, see /en/blog/how-long-recording-session-lasts.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-colegios-escuelas-infantiles-madrid/mid.webp",
+        alt: "Teacher standing next to a table explaining a topic",
+        width: 1920,
+        height: 1272,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Common mistakes when recording content for schools",
+      },
+      {
+        type: "list",
+        items: [
+          "Filling the video with facilities and music while nobody from the team speaks to camera.",
+          "Using educational jargon parents don't understand instead of everyday examples.",
+          "Promising academic results or guaranteed places that can't be kept.",
+          "Recording minors without signed consent from families, which data protection law also requires.",
+          "Making one long institutional video instead of short pieces you can publish over weeks.",
+          "Leaving the recording for the month enrolment closes, with no time to promote it.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "It makes sense if your school depends on parents getting to know you before the visit and you compete with other schools nearby. If you haven't yet defined what sets you apart, settle that with the leadership team first and then record.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Frequently asked questions",
+      },
+      {
+        type: "faq",
+        question: "How long is a session for a school or nursery?",
+        answer:
+          "Between 2 and 3 hours for an intro video, 8 to 10 parent-facing clips and one ad with two openings. If more than one team member takes part, add half an hour for every three people.",
+      },
+      {
+        type: "faq",
+        question: "Can pupils be recorded in the studio?",
+        answer:
+          "We don't recommend it. In the studio you record the leadership team or teachers. If you want footage of pupils, it is shot at the school with signed consent from each family.",
+      },
+      {
+        type: "faq",
+        question: "Do I need to bring my own equipment?",
+        answer:
+          "No. We provide Sony A7 cameras, microphones, lighting and a teleprompter. You only bring the script, your outfit and your ideas for the clips.",
+      },
+      {
+        type: "faq",
+        question: "Do you deliver the edited videos?",
+        answer:
+          "It depends on the service. With Recording Only you take the raw footage. With Recording + Editing we cut in DaVinci Resolve and CapCut with subtitles and platform formats. With Full Production we also handle the script and strategy.",
+      },
+      {
+        type: "paragraph",
+        text: "If you run a school or a nursery and want to record in Madrid, write to us at /#contacto with your school and the type of pieces you need, and A0Studios will propose the session plan.",
+      },
+    ],
+  },
 }
