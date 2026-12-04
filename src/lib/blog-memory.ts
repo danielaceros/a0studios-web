@@ -1255,6 +1255,14 @@ export const blogMemory: BlogMemoryEntry[] = [
     status: "published",
     notes: "Auto-generado por blog-auto-a0studios. SC: sin datos (invalid_grant en API), fallback evergreen vertical (listas prioridad 1/2 y rotación agotadas; nuevo sector educación infantil). Imágenes Unsplash (2y.kang, Immo Wegmann).",
   },
+  {
+    slug: "grabar-contenido-galerias-arte-artistas-madrid",
+    keyword: "grabar contenido para galerias de arte y artistas en madrid",
+    intent: "informacional",
+    createdAt: "2026-12-04",
+    status: "published",
+    notes: "Auto-generado por blog-auto-a0studios. SC: sin datos (invalid_grant en API), fallback evergreen vertical (listas prioridad 1/2 y rotación agotadas; nuevo sector arte). Imágenes Unsplash (Jessica Pamp, Caroline Veronez).",
+  },
 ];
 
 export function findSimilarTopic(term: string) {

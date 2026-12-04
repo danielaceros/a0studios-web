@@ -6015,4 +6015,146 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       },
     ],
   },
+  "grabar-contenido-galerias-arte-artistas-madrid": {
+    title: "Recording Content for Art Galleries and Artists in Madrid: How to Prepare the Session",
+    description:
+      "How to record content as an art gallery or artist in a Madrid studio: which pieces to shoot, how to talk about the work without jargon and how to prepare an exhibition ad.",
+    readingTime: "5 min read",
+    category: "Guide",
+    tags: ["art galleries", "artists", "Madrid studio", "organic content", "personal brand", "exhibitions"],
+    keyword: "video content for art galleries madrid",
+    excerpt:
+      "A collector buys from someone who understands the work and earns their trust, not just from whoever has good pieces. What to record in a single Madrid session to leave with an intro video, clips about the work and an exhibition ad.",
+    seoTitle: "Video Content for Art Galleries and Artists in Madrid",
+    metaDescription:
+      "Video content for art galleries and artists in Madrid: which pieces to record in a 3-hour session, how to talk about the work and how to promote an exhibition.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        type: "paragraph",
+        text: "If you run an art gallery or you are an artist and want to record content in Madrid, the format that works best is a 3-hour session with three pieces: a 2 to 3 minute intro video, 8 to 10 clips of 30 to 60 seconds about the work and the process, and one simple ad to fill an opening night or sell a series. One morning gives you weeks of social content and a piece ready to test on Meta Ads.",
+      },
+      {
+        type: "paragraph",
+        text: "At A0Studios, at Ronda de Atocha 16, 7th floor, our team directs the session with an ad and sales mindset, without stripping art of its tone. Someone who buys work or visits a gallery wants to hear from the person who makes or selects it. The studio doesn't replace the gallery space or the workshop: it gives you a clean background and clear sound so the person, not the set, is what people remember.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-galerias-arte-artistas-madrid/hero.webp",
+        alt: "Group of people standing in front of a painting in an exhibition room",
+        width: 1920,
+        height: 1346,
+        priority: true,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Why video helps sell art",
+      },
+      {
+        type: "paragraph",
+        text: "A photo of a piece shows the result but doesn't explain why it exists. Two minutes of video where you tell where a series comes from, which technique you use or why you picked an artist for the gallery give the context that turns a browser into a buyer. And most art sales close after several contacts, not the first one.",
+      },
+      {
+        type: "paragraph",
+        text: "The sector has a problem: wall texts full of abstract words nobody outside the circuit understands. If you talk about a work in concrete sentences, such as what material it is, how long it took, or what you see from two metres away versus ten centimetres, you stand out without effort.",
+      },
+      {
+        type: "paragraph",
+        text: "One important point: recording work protected by another artist's rights, or showing pieces from other collections, requires written permission. In the studio you record the person speaking; if you want to show work, use your own images and edit them over the footage.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How to organise the recording session",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Start with the intro video",
+      },
+      {
+        type: "paragraph",
+        text: "It goes first, when you have the most energy. Structure: what you do or which artists you represent, what sets you apart, what can be bought and how to ask for information. Use a teleprompter so you keep the thread, but read slowly. If it's your first time on camera, 5 or 6 takes are normal and the last one is usually the best.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Record clips about the work, one idea each",
+      },
+      {
+        type: "paragraph",
+        text: "Between 8 and 10 clips, each answering a real buyer question: how to choose a first piece, how to look after a work, what separates a limited edition from an original, how to frame it. With a Sony A7 in vertical and a lavalier microphone, one clip every 5 minutes is a realistic pace if the script is clear. The artwork is then cut over the footage in DaVinci Resolve or CapCut.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Set aside a block for the exhibition ad",
+      },
+      {
+        type: "paragraph",
+        text: "If you plan to invest in ads for an opening or a sale, record a 30 to 45 second piece with two different openings: a question and a statement with date and place. That is 10 extra minutes. Always end with one request only, such as confirming attendance. To split the hours well, see /en/blog/how-long-recording-session-lasts.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-galerias-arte-artistas-madrid/mid.webp",
+        alt: "Woman painting on a canvas set on an easel",
+        width: 1920,
+        height: 1280,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Common mistakes when recording art content",
+      },
+      {
+        type: "list",
+        items: [
+          "Speaking in wall-text language full of abstractions instead of explaining the work with concrete examples.",
+          "Spending the whole video on biography and never saying what can be bought or how.",
+          "Showing other artists' work or third-party photographs without written permission.",
+          "Making one long video instead of short pieces you can publish over weeks.",
+          "Promising that a work will appreciate in value or deliver a return, which nobody can guarantee.",
+          "Leaving the recording for opening week, with no time to promote it.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "It makes sense if your sales depend on people finding you and trusting you before they visit the gallery or ask for a price. If you haven't yet defined which type of buyer you are aiming at, settle that first and then record.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Frequently asked questions",
+      },
+      {
+        type: "faq",
+        question: "How long is a session for a gallery or an artist?",
+        answer:
+          "Between 2 and 3 hours for an intro video, 8 to 10 clips about the work and one ad with two openings. If you also want a long interview, book a separate 4-hour block.",
+      },
+      {
+        type: "faq",
+        question: "Can the artwork itself be recorded in the studio?",
+        answer:
+          "Small pieces yes, as long as they are yours or you have permission. For large or delicate work, it is better to record it at the gallery or workshop and use the studio for the spoken part.",
+      },
+      {
+        type: "faq",
+        question: "Do I need to bring my own equipment?",
+        answer:
+          "No. We provide Sony A7 cameras, microphones, lighting and a teleprompter. You only bring the script, your outfit and your ideas for the clips.",
+      },
+      {
+        type: "faq",
+        question: "Do you deliver the edited videos?",
+        answer:
+          "It depends on the service. With Recording Only you take the raw footage. With Recording + Editing we cut in DaVinci Resolve and CapCut with subtitles and platform formats. With Full Production we also handle the script and strategy.",
+      },
+      {
+        type: "paragraph",
+        text: "If you run an art gallery or you are an artist and want to record in Madrid, write to us at /#contacto with your project and the type of pieces you need, and A0Studios will propose the session plan.",
+      },
+    ],
+  },
 }

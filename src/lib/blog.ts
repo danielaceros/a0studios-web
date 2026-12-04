@@ -17076,6 +17076,151 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "grabar-contenido-galerias-arte-artistas-madrid",
+    title: "Grabar contenido para galerías de arte y artistas en Madrid: cómo preparar la sesión",
+    description:
+      "Cómo grabar contenido como galería de arte o artista en un estudio de Madrid: qué piezas grabar, cómo hablar de la obra sin tecnicismos y cómo preparar un anuncio de exposición.",
+    publishedAt: "2026-12-04",
+    readingTime: "5 min",
+    category: "Guía",
+    tags: ["galerías de arte", "artistas", "estudio madrid", "contenido orgánico", "marca personal", "exposiciones"],
+    keyword: "grabar contenido para galerias de arte y artistas en madrid",
+    intent: "informacional",
+    excerpt:
+      "Un coleccionista compra a quien entiende y le inspira confianza, no solo a quien tiene buena obra. Qué grabar en una sola sesión en Madrid para tener vídeo de presentación, clips sobre la obra y un anuncio de exposición.",
+    seoTitle: "Grabar contenido para galerías de arte y artistas en Madrid",
+    metaDescription:
+      "Grabar contenido para galerías de arte y artistas en Madrid: qué piezas grabar en una sesión de 3 horas, cómo hablar de la obra y cómo anunciar una exposición.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        type: "paragraph",
+        text: "Si tienes una galería de arte o eres artista y quieres grabar contenido en Madrid, lo que mejor funciona es una sesión de 3 horas con tres piezas: un vídeo de presentación de 2 a 3 minutos, entre 8 y 10 clips de 30 a 60 segundos sobre la obra y el proceso, y un anuncio sencillo para llenar una inauguración o vender una serie. Con una mañana tienes material para semanas de redes y una pieza lista para probar en Meta Ads.",
+      },
+      {
+        type: "paragraph",
+        text: "En A0Studios, en Ronda de Atocha 16, 7ª planta, dirigimos la sesión con mentalidad de anuncios y de venta, sin quitarle al arte su tono. Una persona que compra obra o visita una galería quiere oír a quien la hace o la selecciona. El estudio no sustituye a la sala ni al taller: da un fondo limpio y sonido cuidado para que la persona, y no el decorado, sea lo que se recuerda.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-galerias-arte-artistas-madrid/hero.webp",
+        alt: "Grupo de personas de pie frente a un cuadro en una sala de exposición",
+        width: 1920,
+        height: 1346,
+        priority: true,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Por qué el vídeo ayuda a vender arte",
+      },
+      {
+        type: "paragraph",
+        text: "Una foto de una obra enseña el resultado, pero no explica por qué existe. Dos minutos de vídeo en los que cuentas de dónde sale una serie, qué técnica usas o por qué has elegido a un artista para la galería dan el contexto que convierte a un curioso en un comprador. Y la mayoría de ventas de arte se cierran tras varios contactos, no a la primera.",
+      },
+      {
+        type: "paragraph",
+        text: "El sector tiene un problema: textos de sala llenos de palabras abstractas que nadie fuera del circuito entiende. Si hablas de una obra con frases concretas, como qué material es, cuánto tiempo llevó o qué se ve a dos metros y qué a diez centímetros, te diferencias sin esfuerzo.",
+      },
+      {
+        type: "paragraph",
+        text: "Un matiz importante: grabar a una obra protegida por derechos de otro artista, o mostrar piezas de colecciones ajenas, exige permiso por escrito. En el estudio graba a quien habla; si quieres mostrar obra, usa imágenes propias que puedas editar encima.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Cómo organizar la sesión de grabación",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Empieza por el vídeo de presentación",
+      },
+      {
+        type: "paragraph",
+        text: "Va primero, cuando tienes más energía. Estructura: qué haces o qué tipo de artistas representas, qué te diferencia, qué se puede comprar y cómo pedir información. Con teleprompter para no perder el hilo, pero leyendo despacio. Si es tu primera vez delante de cámara, 5 o 6 tomas son normales y la última suele ser la mejor.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Graba clips sobre la obra con una sola idea",
+      },
+      {
+        type: "paragraph",
+        text: "Entre 8 y 10 clips, cada uno con una pregunta real de un comprador: cómo se elige una primera obra, cómo se cuida una pieza, qué diferencia a una edición limitada de un original, cómo se enmarca. Con una Sony A7 en vertical y un micrófono de solapa, un clip cada 5 minutos es un ritmo realista si el guion está claro. Después se monta la obra encima en DaVinci Resolve o CapCut.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Reserva un bloque para el anuncio de la exposición",
+      },
+      {
+        type: "paragraph",
+        text: "Si vas a invertir en anuncios para una inauguración o una venta, graba una pieza de 30 a 45 segundos con dos aperturas distintas: una pregunta y una afirmación con fecha y lugar. Son 10 minutos más. Termina siempre con una sola petición, por ejemplo confirmar asistencia. Para repartir bien las horas, mira /blog/cuanto-dura-sesion-grabacion-aprovecharla.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-galerias-arte-artistas-madrid/mid.webp",
+        alt: "Mujer pintando con un lienzo sobre un caballete",
+        width: 1920,
+        height: 1280,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Errores comunes al grabar contenido de arte",
+      },
+      {
+        type: "list",
+        items: [
+          "Hablar con el lenguaje de un texto de sala, lleno de abstracciones, en vez de explicar la obra con ejemplos concretos.",
+          "Dedicar el vídeo a la biografía y no decir nunca qué se puede comprar ni cómo.",
+          "Mostrar obra de otros artistas o fotografías de terceros sin permiso por escrito.",
+          "Grabar un único vídeo largo en lugar de piezas cortas que se puedan publicar durante semanas.",
+          "Prometer revalorización o rentabilidad de una obra, algo que nadie puede garantizar.",
+          "Dejar la grabación para la semana de la inauguración, sin margen para promocionarla.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Tiene sentido si tus ventas dependen de que te encuentren y confíen en ti antes de visitar la galería o pedir un precio. Si todavía no tienes claro a qué tipo de comprador te diriges, define primero ese perfil y después graba.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Preguntas frecuentes",
+      },
+      {
+        type: "faq",
+        question: "¿Cuánto dura una sesión para una galería o un artista?",
+        answer:
+          "Entre 2 y 3 horas para un vídeo de presentación, 8 a 10 clips sobre la obra y un anuncio con dos aperturas. Si quieres además una entrevista larga, reserva un bloque aparte de 4 horas.",
+      },
+      {
+        type: "faq",
+        question: "¿Se puede grabar la obra en el estudio?",
+        answer:
+          "Para piezas pequeñas sí, siempre que sean tuyas o tengas permiso. Para obra grande o delicada, es mejor grabarla en la galería o el taller y usar el estudio para la parte hablada.",
+      },
+      {
+        type: "faq",
+        question: "¿Hace falta traer equipo propio?",
+        answer:
+          "No. Ponemos cámaras Sony A7, micrófonos, iluminación y teleprompter. Solo traes el guion, el vestuario y las ideas de los clips.",
+      },
+      {
+        type: "faq",
+        question: "¿Entregáis los vídeos editados?",
+        answer:
+          "Depende del servicio. Con Solo Grabación te llevas el material en bruto. Con Grabación + Edición montamos en DaVinci Resolve y CapCut con subtítulos y formatos por plataforma. En Producción Completa nos encargamos también del guion y la estrategia.",
+      },
+      {
+        type: "paragraph",
+        text: "Si tienes una galería de arte o eres artista y quieres grabar en Madrid, escríbenos en /#contacto con tu proyecto y el tipo de piezas que necesitas, y en A0Studios te proponemos el plan de sesión.",
+      },
+    ],
+  },
 ];
 
 export function getAllPosts() {
