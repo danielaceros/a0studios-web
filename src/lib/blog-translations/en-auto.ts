@@ -6157,4 +6157,146 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       },
     ],
   },
+  "grabar-contenido-peluquerias-barberias-madrid": {
+    title: "Recording Video Content for Hair Salons and Barbershops in Madrid: How to Prepare the Session",
+    description:
+      "How to record content for a hair salon or barbershop in a Madrid studio: which pieces to shoot, how to show before and afters and how to prepare ads that book new clients.",
+    readingTime: "5 min read",
+    category: "Guide",
+    tags: ["hair salons", "barbershops", "Madrid studio", "organic content", "ads", "beauty"],
+    keyword: "video content for barbershops madrid",
+    excerpt:
+      "People choose a salon by the result and the service they see first. What to record in a single Madrid session to leave with an intro video, makeover clips and one ad to win new clients.",
+    seoTitle: "Video Content for Hair Salons and Barbershops in Madrid",
+    metaDescription:
+      "Video content for hair salons and barbershops in Madrid: which pieces to record in a 3-hour session, how to show makeovers and prepare ads.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        type: "paragraph",
+        text: "If you run a hair salon or barbershop and want to record content in Madrid, a 3-hour session with three pieces works best: a 60 to 90 second intro video of the shop and team, 10 to 12 vertical makeover clips of 15 to 40 seconds and two versions of one ad to win first appointments. One morning gives you material for a month of social media and pieces ready to test on Meta Ads.",
+      },
+      {
+        type: "paragraph",
+        text: "At A0Studios, at Ronda de Atocha 16, 7th floor, our team works with businesses where the result is visible and the service is a personal choice. People looking for a salon usually check Instagram before booking. We direct the session with an advertising and sales mindset: which clip makes someone book, not just which clip looks good.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-peluquerias-barberias-madrid/hero.webp",
+        alt: "Barber in a white shirt cutting a client's hair in a barbershop",
+        width: 1920,
+        height: 1280,
+        priority: true,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Why record in a studio if your shop is already visual",
+      },
+      {
+        type: "paragraph",
+        text: "Your shop has plenty to show, but recording during service brings problems: noise from dryers and clippers, clients on screen without permission, changing light and no room to repeat a take. In a studio you control sound, light and timing, and you record without interrupting your appointment book.",
+      },
+      {
+        type: "paragraph",
+        text: "Consistency is the other advantage. A beauty business lives on posting often, and that rhythm is easier to keep when one morning a month produces the material for the following weeks. You can bring your own models, with their written consent, to record the makeovers calmly.",
+      },
+      {
+        type: "paragraph",
+        text: "If you want to show the shop as it is, you can combine both: the spoken part and the makeovers in the studio, and a few ambience shots recorded separately at your business.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How to organise the recording session",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Start with the intro video",
+      },
+      {
+        type: "paragraph",
+        text: "It goes first, when the team has the most energy. Structure: who you are, what sets you apart (technique, products, service), who you work with and how to book. Use the teleprompter to keep the thread, but speak the way you would at the chair. If it is your first time, 4 or 5 takes are normal.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Record makeovers with one idea per clip",
+      },
+      {
+        type: "paragraph",
+        text: "Between 10 and 12 clips, each with a before, a process and an after: a fade, a colour change, a beard trim. With a Sony A7 in vertical and soft light, one clip every 10 minutes is a realistic pace with models ready. Add an opening line that hooks, such as the doubt clients usually have before a cut.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Set aside a block for the booking ad",
+      },
+      {
+        type: "paragraph",
+        text: "If you plan to invest in ads to win new appointments, record a 30 to 45 second piece with two different openings: a question and a direct statement. It adds 15 minutes. To split the hours well, see /en/blog/how-long-recording-session-lasts.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-peluquerias-barberias-madrid/mid.webp",
+        alt: "Person taking a photo with a phone of a woman during a makeover",
+        width: 1920,
+        height: 1272,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Common mistakes when recording salon and barbershop content",
+      },
+      {
+        type: "list",
+        items: [
+          "Recording during service, with background noise and clients who haven't agreed to appear on camera.",
+          "Showing only the final result, without the process that justifies the price.",
+          "Promising results that depend on hair type, such as a colour lasting a fixed time.",
+          "Using licensed music in clips that are later promoted with ads.",
+          "Making one long video instead of short clips you can publish over weeks.",
+          "Leaving out the price or how to book, which is what decides the appointment.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "It makes sense if your appointment book depends on people finding you on social media before booking. If you haven't yet decided which service you want to sell more of, settle that first and then record.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Frequently asked questions",
+      },
+      {
+        type: "faq",
+        question: "How long is a session for a hair salon or barbershop?",
+        answer:
+          "Between 2 and 3 hours for an intro video, 10 to 12 makeover clips and one ad with two openings. If you also want content to train your team, book a separate block.",
+      },
+      {
+        type: "faq",
+        question: "Can I bring models for the makeovers?",
+        answer:
+          "Yes, and it is the recommended way. You bring models with written consent to appear in video and advertising, and we work with controlled light and no shop noise.",
+      },
+      {
+        type: "faq",
+        question: "Do I need to bring my own equipment?",
+        answer:
+          "No. We provide Sony A7 cameras, microphones, lighting and a teleprompter. You bring your tools of the trade, your outfit and your ideas for the clips.",
+      },
+      {
+        type: "faq",
+        question: "Do you deliver the edited videos?",
+        answer:
+          "It depends on the service. With Recording Only you take the raw footage. With Recording + Editing we cut in DaVinci Resolve and CapCut with subtitles and platform formats. With Full Production we also handle the script and strategy.",
+      },
+      {
+        type: "paragraph",
+        text: "If you run a hair salon or barbershop and want to record in Madrid, write to us at /#contacto with your business and the type of pieces you need, and A0Studios will propose the session plan.",
+      },
+    ],
+  },
 }

@@ -17221,6 +17221,151 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "grabar-contenido-peluquerias-barberias-madrid",
+    title: "Grabar contenido para peluquerías y barberías en Madrid: cómo preparar la sesión",
+    description:
+      "Cómo grabar contenido para una peluquería o barbería en un estudio de Madrid: qué piezas grabar, cómo mostrar el antes y después y cómo preparar anuncios de captación.",
+    publishedAt: "2026-12-05",
+    readingTime: "5 min",
+    category: "Guía",
+    tags: ["peluquerías", "barberías", "estudio madrid", "contenido orgánico", "anuncios", "belleza"],
+    keyword: "grabar contenido para peluquerias y barberias en madrid",
+    intent: "informacional",
+    excerpt:
+      "Quien elige peluquería mira antes el resultado y el trato. Qué grabar en una sola sesión en Madrid para tener presentación, clips de cambios de look y un anuncio para captar clientes nuevos.",
+    seoTitle: "Grabar contenido para peluquerías y barberías en Madrid",
+    metaDescription:
+      "Grabar contenido para peluquerías y barberías en Madrid: qué piezas grabar en una sesión de 3 horas, cómo mostrar cambios de look y preparar anuncios.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        type: "paragraph",
+        text: "Si tienes una peluquería o una barbería y quieres grabar contenido en Madrid, lo que mejor funciona es una sesión de 3 horas con tres piezas: un vídeo de presentación del local y del equipo de 60 a 90 segundos, entre 10 y 12 clips verticales de cambios de look de 15 a 40 segundos y dos versiones de un anuncio para captar primeras citas. Con una mañana tienes material para un mes de redes y piezas listas para testear en Meta Ads.",
+      },
+      {
+        type: "paragraph",
+        text: "En A0Studios, en Ronda de Atocha 16, 7ª planta, trabajamos con negocios donde el resultado se ve y el trato se elige. Quien busca peluquería suele mirar Instagram antes de reservar. Dirigimos la sesión con mentalidad de anuncios y de venta: qué clip hace que alguien pida cita, no solo qué clip queda bonito.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-peluquerias-barberias-madrid/hero.webp",
+        alt: "Barbero con camisa blanca cortando el pelo a un cliente en una barbería",
+        width: 1920,
+        height: 1280,
+        priority: true,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Por qué grabar en un estudio si tu local ya es visual",
+      },
+      {
+        type: "paragraph",
+        text: "Tu local tiene mucho que enseñar, pero grabar en pleno servicio trae problemas: ruido de secadores y máquinas, clientes en pantalla sin permiso, luz cambiante y cero margen para repetir una toma. En un estudio controlas sonido, luz y tiempos, y grabas sin interrumpir la agenda.",
+      },
+      {
+        type: "paragraph",
+        text: "Otra ventaja es la constancia. Un negocio de belleza vive de publicar a menudo, y es más fácil sostener ese ritmo si una sola mañana al mes produce el material de las semanas siguientes. Puedes traer modelos propios, con su consentimiento por escrito, para grabar los cambios de look con calma.",
+      },
+      {
+        type: "paragraph",
+        text: "Si quieres enseñar el local tal cual es, se puede combinar: la parte hablada y los cambios de look en el estudio, y unos planos de ambiente grabados aparte en tu negocio.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Cómo organizar la sesión de grabación",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Empieza por el vídeo de presentación",
+      },
+      {
+        type: "paragraph",
+        text: "Va primero, cuando el equipo tiene más energía. Estructura: quién eres, qué te diferencia (técnica, producto, trato), a quién atiendes y cómo reservar. Con teleprompter para no perder el hilo, pero hablando como lo harías en el sillón. Si es la primera vez, 4 o 5 tomas son normales.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Graba cambios de look con una sola idea por clip",
+      },
+      {
+        type: "paragraph",
+        text: "Entre 10 y 12 clips, cada uno con un antes, un proceso y un después: un degradado, un cambio de color, un arreglo de barba. Con una Sony A7 en vertical y luz suave, un clip cada 10 minutos es un ritmo realista con modelos preparados. Añade una frase al principio que enganche, por ejemplo la duda que suele tener el cliente antes de cortarse.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Reserva un bloque para el anuncio de captación",
+      },
+      {
+        type: "paragraph",
+        text: "Si vas a invertir en anuncios para captar citas nuevas, graba una pieza de 30 a 45 segundos con dos aperturas distintas: una pregunta y una afirmación directa. Son 15 minutos más. Para repartir bien las horas, mira /blog/cuanto-dura-sesion-grabacion-aprovecharla.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-peluquerias-barberias-madrid/mid.webp",
+        alt: "Persona haciendo una foto con el móvil a una mujer durante un cambio de imagen",
+        width: 1920,
+        height: 1272,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Errores comunes al grabar contenido de peluquería y barbería",
+      },
+      {
+        type: "list",
+        items: [
+          "Grabar en pleno servicio, con ruido de ambiente y clientes que no han dado permiso para salir en cámara.",
+          "Enseñar solo el resultado final, sin el proceso que justifica el precio.",
+          "Prometer resultados que dependen del tipo de pelo, como que un color dure un tiempo fijo.",
+          "Usar música con derechos en clips que luego se promocionan con anuncios.",
+          "Grabar un único vídeo largo en lugar de clips cortos para publicar durante semanas.",
+          "Dejar fuera el precio o cómo reservar, que es lo que decide la cita.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Tiene sentido si tu agenda depende de que te encuentren en redes antes de reservar. Si todavía no tienes claro qué servicio quieres vender más, decide eso primero y después graba.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Preguntas frecuentes",
+      },
+      {
+        type: "faq",
+        question: "¿Cuánto dura una sesión para una peluquería o barbería?",
+        answer:
+          "Entre 2 y 3 horas para un vídeo de presentación, 10 a 12 clips de cambios de look y un anuncio con dos aperturas. Si además quieres contenido para formar a tu equipo, mejor reservar un bloque aparte.",
+      },
+      {
+        type: "faq",
+        question: "¿Puedo traer modelos para los cambios de look?",
+        answer:
+          "Sí, y es lo recomendable. Traes modelos con su consentimiento por escrito para salir en vídeo y publicidad, y los trabajamos con luz controlada y sin ruido de local.",
+      },
+      {
+        type: "faq",
+        question: "¿Hace falta traer equipo propio?",
+        answer:
+          "No. Ponemos cámaras Sony A7, micrófonos, iluminación y teleprompter. Tú traes tus herramientas de trabajo, el vestuario y las ideas de los clips.",
+      },
+      {
+        type: "faq",
+        question: "¿Entregáis los vídeos editados?",
+        answer:
+          "Depende del servicio. Con Solo Grabación te llevas el material en bruto. Con Grabación + Edición montamos en DaVinci Resolve y CapCut con subtítulos y formatos por plataforma. En Producción Completa nos encargamos también del guion y la estrategia.",
+      },
+      {
+        type: "paragraph",
+        text: "Si tienes una peluquería o una barbería y quieres grabar en Madrid, escríbenos en /#contacto con tu negocio y el tipo de piezas que necesitas, y en A0Studios te proponemos el plan de sesión.",
+      },
+    ],
+  },
 ];
 
 export function getAllPosts() {

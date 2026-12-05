@@ -1263,6 +1263,14 @@ export const blogMemory: BlogMemoryEntry[] = [
     status: "published",
     notes: "Auto-generado por blog-auto-a0studios. SC: sin datos (invalid_grant en API), fallback evergreen vertical (listas prioridad 1/2 y rotación agotadas; nuevo sector arte). Imágenes Unsplash (Jessica Pamp, Caroline Veronez).",
   },
+  {
+    slug: "grabar-contenido-peluquerias-barberias-madrid",
+    keyword: "grabar contenido para peluquerias y barberias en madrid",
+    intent: "informacional",
+    createdAt: "2026-12-05",
+    status: "published",
+    notes: "Auto-generado por blog-auto-a0studios. SC: sin datos (invalid_grant en API), fallback evergreen vertical (listas prioridad 1/2 y rotación agotadas; nuevo sector peluquería y barbería). Imágenes Unsplash (Michael DeMoya, Frederick Medina).",
+  },
 ];
 
 export function findSimilarTopic(term: string) {
