@@ -1271,6 +1271,14 @@ export const blogMemory: BlogMemoryEntry[] = [
     status: "published",
     notes: "Auto-generado por blog-auto-a0studios. SC: sin datos (invalid_grant en API), fallback evergreen vertical (listas prioridad 1/2 y rotación agotadas; nuevo sector peluquería y barbería). Imágenes Unsplash (Michael DeMoya, Frederick Medina).",
   },
+  {
+    slug: "grabar-contenido-tatuadores-estudios-tatuaje-madrid",
+    keyword: "grabar contenido para tatuadores y estudios de tatuaje en madrid",
+    intent: "informacional",
+    createdAt: "2026-12-06",
+    status: "published",
+    notes: "Auto-generado por blog-auto-a0studios. SC: sin datos (invalid_grant en API), fallback evergreen vertical (listas prioridad 1/2 y rotación agotadas; nuevo sector tatuadores y estudios de tatuaje). Imágenes Unsplash (Bradley Andrews, Ilya Godze).",
+  },
 ];
 
 export function findSimilarTopic(term: string) {

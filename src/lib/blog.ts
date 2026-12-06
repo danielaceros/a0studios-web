@@ -17366,6 +17366,151 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "grabar-contenido-tatuadores-estudios-tatuaje-madrid",
+    title: "Grabar contenido para tatuadores y estudios de tatuaje en Madrid: cómo preparar la sesión",
+    description:
+      "Cómo grabar contenido para un tatuador o estudio de tatuaje en un estudio de Madrid: qué piezas grabar, cómo enseñar el proceso y cómo preparar anuncios para captar citas.",
+    publishedAt: "2026-12-06",
+    readingTime: "5 min",
+    category: "Guía",
+    tags: ["tatuadores", "estudios de tatuaje", "estudio madrid", "contenido orgánico", "anuncios", "marca personal"],
+    keyword: "grabar contenido para tatuadores y estudios de tatuaje en madrid",
+    intent: "informacional",
+    excerpt:
+      "Quien elige tatuador mira antes su estilo y su forma de trabajar. Qué grabar en una sola sesión en Madrid para tener presentación, clips del proceso y un anuncio para captar clientes nuevos.",
+    seoTitle: "Grabar contenido para tatuadores y estudios en Madrid",
+    metaDescription:
+      "Grabar contenido para tatuadores y estudios de tatuaje en Madrid: qué piezas grabar en una sesión de 3 horas, cómo mostrar el proceso y preparar anuncios.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        type: "paragraph",
+        text: "Si eres tatuador o tienes un estudio de tatuaje y quieres grabar contenido en Madrid, lo que mejor funciona es una sesión de 3 horas con tres piezas: un vídeo de presentación de 60 a 90 segundos donde expliques tu estilo y cómo trabajas, entre 10 y 12 clips verticales del proceso de 15 a 40 segundos y dos versiones de un anuncio para captar consultas. Con una mañana tienes material para un mes de redes.",
+      },
+      {
+        type: "paragraph",
+        text: "En A0Studios, en Ronda de Atocha 16, 7ª planta, trabajamos con negocios donde el cliente elige a la persona antes que al local. Quien busca tatuador revisa Instagram y TikTok antes de escribir. Dirigimos la sesión con mentalidad de anuncios y de venta: qué clip hace que alguien pida cita, no solo qué clip queda bonito.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-tatuadores-estudios-tatuaje-madrid/hero.webp",
+        alt: "Tatuador trabajando sobre el brazo de un cliente",
+        width: 1920,
+        height: 1273,
+        priority: true,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Por qué grabar en un estudio si ya tienes tu propio estudio de tatuaje",
+      },
+      {
+        type: "paragraph",
+        text: "Grabar en plena sesión de tatuaje tiene límites: la máquina suena, la piel del cliente es privada, la luz de trabajo es dura y no puedes parar una sesión de cuatro horas para repetir una toma. En un estudio de grabación controlas sonido, luz y tiempos, y no interrumpes tu agenda.",
+      },
+      {
+        type: "paragraph",
+        text: "También ganas constancia. Un tatuador vive de que su estilo se vea a menudo, y es más fácil sostener ese ritmo si una mañana al mes produce las piezas de las semanas siguientes. Puedes traer a clientes o modelos con consentimiento por escrito para grabar el proceso con calma, o grabar solo la parte hablada y llevar tu trabajo en fotos y vídeos que ya tengas.",
+      },
+      {
+        type: "paragraph",
+        text: "Si quieres enseñar tu local tal cual es, se combina bien: la parte hablada y los clips en el estudio, y unos planos de ambiente grabados aparte en tu cabina.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Cómo organizar la sesión de grabación",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Empieza por el vídeo de presentación",
+      },
+      {
+        type: "paragraph",
+        text: "Va primero, cuando tienes más energía. Estructura: quién eres, qué estilo haces (y cuál no), cómo es el proceso desde la consulta hasta la cicatrización y cómo pedir cita. Con teleprompter para no perder el hilo, pero hablando como lo harías en la consulta. Si es la primera vez, 4 o 5 tomas son normales.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Graba el proceso con una sola idea por clip",
+      },
+      {
+        type: "paragraph",
+        text: "Entre 10 y 12 clips, cada uno con una idea: del boceto al diseño final, el stencil sobre la piel, un detalle de línea fina, un antes y después de un cover-up. Con una Sony A7 en vertical y luz suave, un clip cada 10 minutos es un ritmo realista con material preparado. Abre con una frase que enganche, por ejemplo la duda que suele tener alguien antes de su primer tatuaje.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Reserva un bloque para el anuncio de captación",
+      },
+      {
+        type: "paragraph",
+        text: "Si vas a invertir en anuncios para captar consultas, graba una pieza de 30 a 45 segundos con dos aperturas distintas: una pregunta y una afirmación directa. Son 15 minutos más. Para repartir bien las horas, mira /blog/cuanto-dura-sesion-grabacion-aprovecharla.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-tatuadores-estudios-tatuaje-madrid/mid.webp",
+        alt: "Mano con máquina de tatuar creando un diseño",
+        width: 1920,
+        height: 1080,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Errores comunes al grabar contenido de tatuaje",
+      },
+      {
+        type: "list",
+        items: [
+          "Grabar a un cliente sin su consentimiento escrito para salir en vídeo y publicidad.",
+          "Enseñar solo el resultado final, sin el proceso que justifica el precio.",
+          "Publicar tatuajes recientes sin aclarar que la piel aún está cicatrizando.",
+          "Usar música con derechos en clips que luego se promocionan con anuncios.",
+          "Grabar un único vídeo largo en lugar de clips cortos para publicar durante semanas.",
+          "Dejar fuera cómo pedir cita y cómo se calcula el presupuesto, que es lo que decide el mensaje.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Tiene sentido si tu agenda depende de que te encuentren en redes antes de escribirte. Si todavía no tienes claro qué estilo quieres vender más, decide eso primero y después graba.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Preguntas frecuentes",
+      },
+      {
+        type: "faq",
+        question: "¿Cuánto dura una sesión para un tatuador o estudio de tatuaje?",
+        answer:
+          "Entre 2 y 3 horas para un vídeo de presentación, 10 a 12 clips del proceso y un anuncio con dos aperturas. Si quieres además contenido para varios tatuadores del estudio, conviene reservar un bloque por persona.",
+      },
+      {
+        type: "faq",
+        question: "¿Se puede grabar un tatuaje real en el estudio?",
+        answer:
+          "Sí, si traes a un cliente con consentimiento por escrito para salir en vídeo y publicidad. Lo grabamos con luz controlada y sin ruido de local. También puedes traer tu trabajo ya grabado y centrar la sesión en lo hablado.",
+      },
+      {
+        type: "faq",
+        question: "¿Hace falta traer equipo propio?",
+        answer:
+          "No. Ponemos cámaras Sony A7, micrófonos, iluminación y teleprompter. Tú traes tus herramientas, el vestuario y las ideas de los clips.",
+      },
+      {
+        type: "faq",
+        question: "¿Entregáis los vídeos editados?",
+        answer:
+          "Depende del servicio. Con Solo Grabación te llevas el material en bruto. Con Grabación + Edición montamos en DaVinci Resolve y CapCut con subtítulos y formatos por plataforma. En Producción Completa nos encargamos también del guion y la estrategia.",
+      },
+      {
+        type: "paragraph",
+        text: "Si eres tatuador o tienes un estudio de tatuaje y quieres grabar en Madrid, escríbenos en /#contacto con tu estilo y el tipo de piezas que necesitas, y en A0Studios te proponemos el plan de sesión.",
+      },
+    ],
+  },
 ];
 
 export function getAllPosts() {

@@ -6299,4 +6299,146 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       },
     ],
   },
+  "grabar-contenido-tatuadores-estudios-tatuaje-madrid": {
+    title: "Recording Video Content for Tattoo Artists and Tattoo Studios in Madrid: How to Prepare the Session",
+    description:
+      "How to record content for a tattoo artist or tattoo studio in a Madrid studio: which pieces to shoot, how to show the process and how to prepare ads that book consultations.",
+    readingTime: "5 min read",
+    category: "Guide",
+    tags: ["tattoo artists", "tattoo studios", "Madrid studio", "organic content", "ads", "personal brand"],
+    keyword: "video content for tattoo artists madrid",
+    excerpt:
+      "People choose a tattoo artist by style and way of working first. What to record in a single Madrid session to leave with an intro video, process clips and one ad to win new clients.",
+    seoTitle: "Video Content for Tattoo Artists and Studios in Madrid",
+    metaDescription:
+      "Video content for tattoo artists and tattoo studios in Madrid: which pieces to record in a 3-hour session, how to show your process and prepare ads.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        type: "paragraph",
+        text: "If you are a tattoo artist or run a tattoo studio and want to record content in Madrid, a 3-hour session with three pieces works best: a 60 to 90 second intro video explaining your style and how you work, 10 to 12 vertical process clips of 15 to 40 seconds and two versions of an ad to win consultations. One morning gives you a month of social content.",
+      },
+      {
+        type: "paragraph",
+        text: "At A0Studios, at Ronda de Atocha 16, 7th floor, our team works with businesses where the client chooses the person before the shop. People looking for a tattoo artist check Instagram and TikTok before writing. We direct the session with an advertising and sales mindset: which clip makes someone book, not just which clip looks good.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-tatuadores-estudios-tatuaje-madrid/hero.webp",
+        alt: "Tattoo artist working on a client's arm",
+        width: 1920,
+        height: 1273,
+        priority: true,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Why record in a studio if you already have your own tattoo studio",
+      },
+      {
+        type: "paragraph",
+        text: "Recording during a live tattoo session has limits: the machine is loud, the client's skin is private, work lighting is harsh and you cannot stop a four-hour session to redo a take. In a recording studio you control sound, light and timing, and you do not interrupt your calendar.",
+      },
+      {
+        type: "paragraph",
+        text: "You also gain consistency. A tattoo artist lives on being seen often, and it is easier to keep that rhythm if one morning a month produces the pieces for the following weeks. You can bring clients or models with written consent to record the process calmly, or record only the spoken part and use footage of your work that you already have.",
+      },
+      {
+        type: "paragraph",
+        text: "If you want to show your shop as it is, the two combine well: the spoken part and clips in the studio, plus ambience shots recorded separately in your own booth.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How to organise the recording session",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Start with the intro video",
+      },
+      {
+        type: "paragraph",
+        text: "It goes first, when your energy is highest. Structure: who you are, which style you do (and which you do not), how the process runs from consultation to healing and how to book. Use a teleprompter to keep the thread, but talk as you would in a consultation. If it is your first time, 4 or 5 takes are normal.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Record the process with one idea per clip",
+      },
+      {
+        type: "paragraph",
+        text: "10 to 12 clips, each with one idea: from sketch to final design, the stencil on skin, a fine-line detail, a cover-up before and after. With a Sony A7 shooting vertical and soft light, one clip every 10 minutes is a realistic pace with prepared material. Open with a line that hooks, such as the doubt people usually have before a first tattoo.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Reserve a block for the lead-generation ad",
+      },
+      {
+        type: "paragraph",
+        text: "If you plan to spend on ads to win consultations, record a 30 to 45 second piece with two different openings: a question and a direct statement. It adds 15 minutes. To split the hours well, see /en/blog/how-long-recording-session-lasts.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-tatuadores-estudios-tatuaje-madrid/mid.webp",
+        alt: "Hand with tattoo machine creating a design",
+        width: 1920,
+        height: 1080,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Common mistakes when recording tattoo content",
+      },
+      {
+        type: "list",
+        items: [
+          "Recording a client without written consent to appear in video and advertising.",
+          "Showing only the final result, without the process that justifies the price.",
+          "Posting fresh tattoos without clarifying that the skin is still healing.",
+          "Using licensed music in clips that are later promoted with ads.",
+          "Recording one long video instead of short clips to publish over several weeks.",
+          "Leaving out how to book and how the quote is calculated, which is what decides the message.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "It makes sense if your calendar depends on people finding you on social media before they write to you. If you are not yet sure which style you want to sell most, decide that first and then record.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Frequently asked questions",
+      },
+      {
+        type: "faq",
+        question: "How long is a session for a tattoo artist or tattoo studio?",
+        answer:
+          "Between 2 and 3 hours for an intro video, 10 to 12 process clips and one ad with two openings. If you also want content for several artists in the studio, book one block per person.",
+      },
+      {
+        type: "faq",
+        question: "Can a real tattoo be recorded in the studio?",
+        answer:
+          "Yes, if you bring a client with written consent to appear in video and advertising. We record with controlled light and no shop noise. You can also bring your already recorded work and focus the session on the spoken pieces.",
+      },
+      {
+        type: "faq",
+        question: "Do I need to bring my own equipment?",
+        answer:
+          "No. We provide Sony A7 cameras, microphones, lighting and a teleprompter. You bring your tools, your outfit and your ideas for the clips.",
+      },
+      {
+        type: "faq",
+        question: "Do you deliver the edited videos?",
+        answer:
+          "It depends on the service. With Recording Only you take the raw footage. With Recording + Editing we cut in DaVinci Resolve and CapCut with subtitles and platform formats. With Full Production we also handle the script and strategy.",
+      },
+      {
+        type: "paragraph",
+        text: "If you are a tattoo artist or run a tattoo studio and want to record in Madrid, write to us at /#contacto with your style and the type of pieces you need, and A0Studios will propose the session plan.",
+      },
+    ],
+  },
 }
