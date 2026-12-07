@@ -1279,6 +1279,14 @@ export const blogMemory: BlogMemoryEntry[] = [
     status: "published",
     notes: "Auto-generado por blog-auto-a0studios. SC: sin datos (invalid_grant en API), fallback evergreen vertical (listas prioridad 1/2 y rotación agotadas; nuevo sector tatuadores y estudios de tatuaje). Imágenes Unsplash (Bradley Andrews, Ilya Godze).",
   },
+  {
+    slug: "grabar-contenido-escritores-autores-madrid",
+    keyword: "grabar contenido para escritores y autores en madrid",
+    intent: "informacional",
+    createdAt: "2026-12-07",
+    status: "published",
+    notes: "Auto-generado por blog-auto-a0studios. SC: sin datos (invalid_grant en API), fallback evergreen vertical (listas prioridad 1/2 y rotación agotadas; nuevo sector escritores y autores). Imágenes Unsplash (Jodie Cook, Araix Rand).",
+  },
 ];
 
 export function findSimilarTopic(term: string) {

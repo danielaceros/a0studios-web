@@ -6441,4 +6441,146 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       },
     ],
   },
+  "grabar-contenido-escritores-autores-madrid": {
+    title: "Recording Video Content for Writers and Authors in Madrid: How to Prepare the Session",
+    description:
+      "How to record content as a writer or author in a Madrid studio: which pieces to shoot to promote a book, how to talk about your work on camera and how to prepare ads.",
+    readingTime: "5 min read",
+    category: "Guide",
+    tags: ["writers", "authors", "Madrid studio", "organic content", "ads", "personal brand"],
+    keyword: "video content for authors madrid",
+    excerpt:
+      "A book sells when readers get to know the person who wrote it. What to record in a single Madrid session to leave with an intro video, clips about your work and one ad to sell copies.",
+    seoTitle: "Video Content for Writers and Authors in Madrid",
+    metaDescription:
+      "Video content for writers and authors in Madrid: which pieces to record in a 3-hour session, how to talk about your book on camera and prepare ads.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        type: "paragraph",
+        text: "If you are a writer or author and want to record content in Madrid, a 3-hour session with three pieces works best: a 2 minute intro video about you and your book, 8 to 10 vertical clips of 30 to 60 seconds with ideas from your work and a 30 to 45 second ad to sell copies. One morning gives you a month of social content and a piece to test on Meta Ads.",
+      },
+      {
+        type: "paragraph",
+        text: "At A0Studios, at Ronda de Atocha 16, 7th floor, our team works with authors, both those published by a publishing house and self-published ones. A book competes with thousands of others, and what decides the purchase is often the person behind it. We direct the session with an advertising and sales mindset: which line from your book makes someone stop and want to read more.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-escritores-autores-madrid/hero.webp",
+        alt: "Woman working on a laptop and writing in a notebook on a desk with coffee and a book",
+        width: 1920,
+        height: 1281,
+        priority: true,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Why video helps sell books",
+      },
+      {
+        type: "paragraph",
+        text: "The cover and the blurb explain what the book is, but not why a specific reader should care. On video you can say where the story comes from, who it will help and what the reader takes away by the last page. That closeness turns a stranger into someone who already knows how you think.",
+      },
+      {
+        type: "paragraph",
+        text: "Short video is also now a real way to discover books. If each clip tells one idea from the book in 40 seconds, each one works as a small entry point. And an author who already has a channel with steady presence also benefits for the next launch.",
+      },
+      {
+        type: "paragraph",
+        text: "It works the same for fiction, essays, business non-fiction or children's books. The tone changes, not the structure: one idea per clip and one clear request at the end.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How to organize the recording session",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Start with the intro video",
+      },
+      {
+        type: "paragraph",
+        text: "It goes first, when you have the most energy. Structure: who you are, what the book is about in one sentence, which reader it speaks to and where to get it. Use a teleprompter so you do not lose the thread, but do not read as if it were a speech. If it is your first time on camera, 5 or 6 takes are normal and the last one is usually the best.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Record clips with a single idea from your work",
+      },
+      {
+        type: "paragraph",
+        text: "Between 8 and 10 clips: a question the book raises, a passage read aloud, a curiosity about the writing process, a mistake you made while writing it. With a vertical Sony A7 and a lavalier microphone, one clip every 5 minutes is a realistic pace if you have prepared. Bring the physical book: on camera it builds trust.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Set aside a block for the book ad",
+      },
+      {
+        type: "paragraph",
+        text: "If you plan to invest in ads to sell copies, record a 30 to 45 second piece with two different openings: a question and a line from the book. It adds 10 minutes. End with one request only, such as going to the purchase page. To split the hours well, see /en/blog/how-long-recording-session-lasts.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-escritores-autores-madrid/mid.webp",
+        alt: "Shelves full of books in a bookstore",
+        width: 1920,
+        height: 1296,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Common mistakes when recording writer and author content",
+      },
+      {
+        type: "list",
+        items: [
+          "Summarizing the whole plot instead of sparking curiosity to read it.",
+          "Reading long passages on camera without cutting them into pieces under one minute.",
+          "Talking only about yourself and not about the reader and the problem or emotion the book addresses.",
+          "Using invented or exaggerated review quotes that cannot be proven.",
+          "Recording one long video instead of short pieces to publish over several weeks.",
+          "Forgetting to say where to buy the book and when it is available.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "It makes sense if your book is close to publication or has been on sale for a while and you want to give it a second life. If you are not yet clear about the reader you are addressing, define that first and then record.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Frequently asked questions",
+      },
+      {
+        type: "faq",
+        question: "How long is a session for a writer or author?",
+        answer:
+          "Between 2 and 3 hours for an intro video, 8 to 10 clips about your work and one ad with two openings. If you also want to record a talk or a course, book a separate 4-hour block.",
+      },
+      {
+        type: "faq",
+        question: "Can I record a presentation or a reading of my book?",
+        answer:
+          "Yes. We can record a reading in the studio with good lighting and clean audio, then cut it into short clips. For a presentation with an audience, a separate event coverage format is better.",
+      },
+      {
+        type: "faq",
+        question: "Do I need to bring my own equipment?",
+        answer:
+          "No. We provide Sony A7 cameras, microphones, lighting and a teleprompter. You bring the book, your outfit and your ideas for the clips.",
+      },
+      {
+        type: "faq",
+        question: "Do you deliver the edited videos?",
+        answer:
+          "It depends on the service. With Recording Only you take the raw footage. With Recording + Editing we cut in DaVinci Resolve and CapCut with subtitles and platform formats. With Full Production we also handle the script and strategy.",
+      },
+      {
+        type: "paragraph",
+        text: "If you are a writer or author and want to record in Madrid, write to us at /#contacto with your book and the type of pieces you need, and A0Studios will propose the session plan.",
+      },
+    ],
+  },
 }

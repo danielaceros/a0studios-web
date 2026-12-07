@@ -17511,6 +17511,151 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "grabar-contenido-escritores-autores-madrid",
+    title: "Grabar contenido para escritores y autores en Madrid: cómo preparar la sesión",
+    description:
+      "Cómo grabar contenido como escritor o autor en un estudio de Madrid: qué piezas grabar para dar a conocer un libro, cómo hablar de tu obra a cámara y cómo preparar anuncios.",
+    publishedAt: "2026-12-07",
+    readingTime: "5 min",
+    category: "Guía",
+    tags: ["escritores", "autores", "estudio madrid", "contenido orgánico", "anuncios", "marca personal"],
+    keyword: "grabar contenido para escritores y autores en madrid",
+    intent: "informacional",
+    excerpt:
+      "Un libro se vende cuando el lector conoce a quien lo escribió. Qué grabar en una sola sesión en Madrid para tener presentación, clips sobre tu obra y un anuncio para vender ejemplares.",
+    seoTitle: "Grabar contenido para escritores y autores en Madrid",
+    metaDescription:
+      "Grabar contenido para escritores y autores en Madrid: qué piezas grabar en una sesión de 3 horas, cómo hablar de tu libro a cámara y preparar anuncios.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        type: "paragraph",
+        text: "Si eres escritor o autor y quieres grabar contenido en Madrid, lo que mejor funciona es una sesión de 3 horas con tres piezas: un vídeo de presentación de 2 minutos sobre ti y tu libro, entre 8 y 10 clips verticales de 30 a 60 segundos con ideas de tu obra y un anuncio de 30 a 45 segundos para vender ejemplares. Con una mañana tienes material para un mes de redes y para probar en Meta Ads.",
+      },
+      {
+        type: "paragraph",
+        text: "En A0Studios, en Ronda de Atocha 16, 7ª planta, trabajamos con autores, tanto los que publican con editorial como los que se autopublican. Un libro compite con miles más, y lo que decide la compra suele ser la persona detrás. Dirigimos la sesión con mentalidad de anuncios y de venta: qué frase de tu libro hace que alguien se pare y quiera leer más.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-escritores-autores-madrid/hero.webp",
+        alt: "Mujer trabajando con portátil y escribiendo en un cuaderno sobre un escritorio con café y un libro",
+        width: 1920,
+        height: 1281,
+        priority: true,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Por qué el vídeo ayuda a vender libros",
+      },
+      {
+        type: "paragraph",
+        text: "La portada y la sinopsis explican qué es el libro, pero no por qué debería importarle a un lector concreto. En vídeo puedes contar de dónde sale la historia, a quién le va a servir y qué se va a llevar quien llegue a la última página. Esa cercanía convierte a un desconocido en alguien que ya sabe cómo piensas.",
+      },
+      {
+        type: "paragraph",
+        text: "Además, el vídeo corto es hoy una vía real para descubrir libros. Si cada clip cuenta una idea del libro en 40 segundos, cada uno funciona como una pequeña puerta de entrada. Y un autor que ya tiene su canal con presencia constante también lo aprovecha para su siguiente lanzamiento.",
+      },
+      {
+        type: "paragraph",
+        text: "Sirve igual para novela, ensayo, no ficción de negocios o libros infantiles. Cambia el tono, no la estructura: una idea por clip y una petición clara al final.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Cómo organizar la sesión de grabación",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Empieza por el vídeo de presentación",
+      },
+      {
+        type: "paragraph",
+        text: "Va primero, cuando tienes más energía. Estructura: quién eres, de qué trata el libro en una frase, a qué lector le habla y dónde conseguirlo. Con teleprompter para no perder el hilo, pero sin leer como si fuera un discurso. Si es tu primera vez delante de cámara, 5 o 6 tomas son normales y la última suele ser la mejor.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Graba clips con una sola idea de tu obra",
+      },
+      {
+        type: "paragraph",
+        text: "Entre 8 y 10 clips: una pregunta que plantea el libro, un fragmento leído en voz alta, una curiosidad sobre el proceso de escritura, un error que cometiste al escribirlo. Con una Sony A7 en vertical y un micrófono de solapa, un clip cada 5 minutos es un ritmo realista si lo tienes preparado. Lleva el libro físico: en cámara aporta confianza.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Reserva un bloque para el anuncio del libro",
+      },
+      {
+        type: "paragraph",
+        text: "Si vas a invertir en anuncios para vender ejemplares, graba una pieza de 30 a 45 segundos con dos aperturas distintas: una pregunta y una frase del libro. Son 10 minutos más. Termina con una sola petición, como ir a la página de compra. Para repartir bien las horas, mira /blog/cuanto-dura-sesion-grabacion-aprovecharla.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-escritores-autores-madrid/mid.webp",
+        alt: "Estantes llenos de libros en una librería",
+        width: 1920,
+        height: 1296,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Errores comunes al grabar contenido de escritores y autores",
+      },
+      {
+        type: "list",
+        items: [
+          "Resumir el argumento entero en vez de despertar curiosidad por leerlo.",
+          "Leer fragmentos largos en cámara sin cortarlos en piezas de menos de un minuto.",
+          "Hablar solo de ti y no del lector y del problema o la emoción que el libro le resuelve.",
+          "Usar frases de reseña inventadas o exageradas que no se pueden demostrar.",
+          "Grabar un único vídeo largo en lugar de piezas cortas para publicar durante semanas.",
+          "Olvidar indicar dónde comprar el libro y cuándo está disponible.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Tiene sentido si tu libro ya está cerca de publicarse o lleva tiempo en venta y quieres darle una segunda vida. Si aún no tienes claro a qué lector te diriges, defínelo primero y después graba.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Preguntas frecuentes",
+      },
+      {
+        type: "faq",
+        question: "¿Cuánto dura una sesión para un escritor o autor?",
+        answer:
+          "Entre 2 y 3 horas para un vídeo de presentación, 8 a 10 clips sobre tu obra y un anuncio con dos aperturas. Si quieres además grabar una charla o un curso, mejor reservar un bloque aparte de 4 horas.",
+      },
+      {
+        type: "faq",
+        question: "¿Puedo grabar una presentación o una lectura de mi libro?",
+        answer:
+          "Sí. Podemos grabar una lectura en el estudio con buena iluminación y audio limpio, y cortarla después en clips cortos. Para una presentación con público es mejor otro formato de cobertura de evento.",
+      },
+      {
+        type: "faq",
+        question: "¿Hace falta traer equipo propio?",
+        answer:
+          "No. Ponemos cámaras Sony A7, micrófonos, iluminación y teleprompter. Solo traes el libro, el vestuario y las ideas de los clips.",
+      },
+      {
+        type: "faq",
+        question: "¿Entregáis los vídeos editados?",
+        answer:
+          "Depende del servicio. Con Solo Grabación te llevas el material en bruto. Con Grabación + Edición montamos en DaVinci Resolve y CapCut con subtítulos y formatos por plataforma. En Producción Completa nos encargamos también del guion y la estrategia.",
+      },
+      {
+        type: "paragraph",
+        text: "Si eres escritor o autor y quieres grabar en Madrid, escríbenos en /#contacto con tu libro y el tipo de piezas que necesitas, y en A0Studios te proponemos el plan de sesión.",
+      },
+    ],
+  },
 ];
 
 export function getAllPosts() {

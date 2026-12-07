@@ -195,6 +195,7 @@ export const EN_BLOG_SLUGS: Record<string, string> = {
   "grabar-contenido-galerias-arte-artistas-madrid": "art-gallery-artist-video-content-madrid",
   "grabar-contenido-peluquerias-barberias-madrid": "hair-salon-barbershop-video-content-madrid",
   "grabar-contenido-tatuadores-estudios-tatuaje-madrid": "tattoo-artist-studio-video-content-madrid",
+  "grabar-contenido-escritores-autores-madrid": "writer-author-video-content-madrid",
 }
 
 const EN_PATH_TO_ES: Record<string, string> = Object.fromEntries([
