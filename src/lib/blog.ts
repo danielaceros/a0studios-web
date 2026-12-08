@@ -17656,6 +17656,151 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "grabar-contenido-chefs-obradores-panaderias-madrid",
+    title: "Grabar contenido para chefs, obradores y panaderías en Madrid: cómo preparar la sesión",
+    description:
+      "Cómo grabar contenido como chef, obrador o panadería en un estudio de Madrid: qué piezas grabar, cómo mostrar el producto y cómo preparar anuncios que llenen el local.",
+    publishedAt: "2026-12-08",
+    readingTime: "5 min",
+    category: "Guía",
+    tags: ["chefs", "panaderías", "gastronomía", "estudio madrid", "contenido orgánico", "anuncios"],
+    keyword: "grabar contenido para chefs obradores y panaderias en madrid",
+    intent: "informacional",
+    excerpt:
+      "La comida se vende con la vista antes que con el paladar. Qué grabar en una sola sesión en Madrid para tener presentación, clips de elaboración y un anuncio que traiga clientes al local.",
+    seoTitle: "Grabar contenido para chefs y panaderías en Madrid",
+    metaDescription:
+      "Grabar contenido para chefs, obradores y panaderías en Madrid: qué piezas grabar en una sesión de 3 horas, cómo mostrar el producto y preparar anuncios.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        type: "paragraph",
+        text: "Si eres chef, tienes un obrador o una panadería y quieres grabar contenido en Madrid, lo que mejor funciona es una sesión de 3 horas con tres piezas: un vídeo de presentación de 2 minutos sobre quién cocina y por qué, entre 8 y 10 clips verticales de 20 a 45 segundos de elaboración y un anuncio de 30 segundos para llenar mesas o vender por encargo. Con una mañana tienes material para un mes de redes.",
+      },
+      {
+        type: "paragraph",
+        text: "En A0Studios, en Ronda de Atocha 16, 7ª planta, trabajamos con negocios cuyo producto entra por los ojos. Un plato o un pan bien grabado vende más que mil palabras, pero solo si alguien dirige qué se enseña y en qué orden. Dirigimos la sesión con mentalidad de anuncios y de venta: qué plano hace que alguien guarde el vídeo y vaya a probarlo.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-chefs-obradores-panaderias-madrid/hero.webp",
+        alt: "Chef con chaquetilla blanca cortando verduras en una cocina profesional",
+        width: 1920,
+        height: 1080,
+        priority: true,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Por qué el vídeo funciona tan bien en gastronomía",
+      },
+      {
+        type: "paragraph",
+        text: "La gente decide dónde comer o qué pedir mirando el móvil. Una foto enseña el resultado, pero el vídeo enseña el proceso: la masa que se estira, la salsa que cae, el pan que se parte. Eso genera deseo y también confianza, porque ves que detrás hay oficio.",
+      },
+      {
+        type: "paragraph",
+        text: "El sector tiene un problema: casi todo el contenido es el mismo plano cenital de un plato con música de fondo. Si cuentas quién eres y por qué haces las cosas así, te diferencias. Y si la persona que cocina habla a cámara, la marca deja de ser un local más del barrio.",
+      },
+      {
+        type: "paragraph",
+        text: "Un matiz práctico: un estudio no es una cocina profesional. Lo que grabamos aquí son las piezas en las que hablas tú, el emplatado y las tomas de producto con luz controlada. Las escenas de servicio real se graban en tu local, y se pueden combinar después en la edición.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Cómo organizar la sesión de grabación",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Empieza por el vídeo de presentación",
+      },
+      {
+        type: "paragraph",
+        text: "Va primero, cuando tienes más energía. Estructura: quién eres, de dónde viene tu forma de cocinar, qué te hace distinto y cómo reservar o encargar. Con teleprompter para no perder el hilo, pero sin leer de corrido. Si es tu primera vez delante de cámara, 5 o 6 tomas son normales y la última suele ser la mejor.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Graba el producto con luz controlada",
+      },
+      {
+        type: "paragraph",
+        text: "Entre 8 y 10 clips de elaboración: amasar, cortar, emplatar, hornear, abrir un pan por la mitad. Con una Sony A7 en vertical y luz lateral, el vapor, la textura y el brillo se ven mejor que con la luz de un local. Trae el producto listo y alguna preparación a medias para grabar el antes y el después sin esperar al horno.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Reserva un bloque para el anuncio",
+      },
+      {
+        type: "paragraph",
+        text: "Si vas a invertir en anuncios locales en Meta, graba una pieza de 30 segundos con dos aperturas distintas: un primer plano del producto y una frase tuya a cámara. Son 10 minutos más. Para repartir bien las horas, mira /blog/cuanto-dura-sesion-grabacion-aprovecharla.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-chefs-obradores-panaderias-madrid/mid.webp",
+        alt: "Manos amasando masa de pan sobre una mesa de trabajo",
+        width: 1920,
+        height: 1280,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Errores comunes al grabar contenido gastronómico",
+      },
+      {
+        type: "list",
+        items: [
+          "Grabar solo el plato terminado y no el proceso, que es lo que más engancha.",
+          "Usar la luz del local, con sombras duras y reflejos, en lugar de luz controlada.",
+          "Hablar de ti como si fuera un currículum, en vez de contar por qué cocinas lo que cocinas.",
+          "Publicar clips de más de un minuto sin gancho en los primeros 3 segundos.",
+          "No grabar el precio, la dirección ni cómo reservar, que es lo que convierte la visita en cliente.",
+          "Mezclar en un mismo vídeo la carta, el local y la historia, sin una sola idea clara.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Tiene sentido si tu negocio depende de que te encuentren y te recuerden. Si aún no tienes claro qué producto quieres que sea tu estrella, decide eso primero y después graba.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Preguntas frecuentes",
+      },
+      {
+        type: "faq",
+        question: "¿Cuánto dura una sesión para un chef o una panadería?",
+        answer:
+          "Entre 2 y 3 horas para un vídeo de presentación, 8 a 10 clips de elaboración y un anuncio con dos aperturas. Si quieres además una serie de recetas o un curso, mejor reservar un bloque aparte de 4 horas.",
+      },
+      {
+        type: "faq",
+        question: "¿Se puede cocinar en el estudio?",
+        answer:
+          "No es una cocina profesional, así que no recomendamos elaboraciones con fuego ni fritos. Se graba el emplatado, el producto y las partes que no requieren cocinar. Trae las preparaciones listas y las terminamos en cámara.",
+      },
+      {
+        type: "faq",
+        question: "¿Hace falta traer equipo propio?",
+        answer:
+          "No. Ponemos cámaras Sony A7, micrófonos, iluminación y teleprompter. Solo traes el producto, el vestuario y las ideas de los clips.",
+      },
+      {
+        type: "faq",
+        question: "¿Entregáis los vídeos editados?",
+        answer:
+          "Depende del servicio. Con Solo Grabación te llevas el material en bruto. Con Grabación + Edición montamos en DaVinci Resolve y CapCut con subtítulos y formatos por plataforma. En Producción Completa nos encargamos también del guion y la estrategia.",
+      },
+      {
+        type: "paragraph",
+        text: "Si eres chef o tienes un obrador o una panadería y quieres grabar en Madrid, escríbenos en /#contacto con tu negocio y el tipo de piezas que necesitas, y en A0Studios te proponemos el plan de sesión.",
+      },
+    ],
+  },
 ];
 
 export function getAllPosts() {

@@ -1287,6 +1287,14 @@ export const blogMemory: BlogMemoryEntry[] = [
     status: "published",
     notes: "Auto-generado por blog-auto-a0studios. SC: sin datos (invalid_grant en API), fallback evergreen vertical (listas prioridad 1/2 y rotación agotadas; nuevo sector escritores y autores). Imágenes Unsplash (Jodie Cook, Araix Rand).",
   },
+  {
+    slug: "grabar-contenido-chefs-obradores-panaderias-madrid",
+    keyword: "grabar contenido para chefs obradores y panaderias en madrid",
+    intent: "informacional",
+    createdAt: "2026-12-08",
+    status: "published",
+    notes: "Auto-generado por blog-auto-a0studios. SC: sin datos (invalid_grant en API), fallback evergreen vertical (listas prioridad 1/2 y rotación agotadas; nuevo sector chefs, obradores y panaderías). Imágenes Unsplash (Pylyp Sukhenko, Theme Photos).",
+  },
 ];
 
 export function findSimilarTopic(term: string) {

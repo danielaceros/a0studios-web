@@ -6583,4 +6583,146 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       },
     ],
   },
+  "grabar-contenido-chefs-obradores-panaderias-madrid": {
+    title: "Recording Video Content for Chefs, Bakeries and Food Producers in Madrid: How to Prepare the Session",
+    description:
+      "How to record content as a chef, bakery or food producer in a Madrid studio: which pieces to shoot, how to show the product and how to prepare ads that fill the room.",
+    readingTime: "5 min read",
+    category: "Guide",
+    tags: ["chefs", "bakeries", "food", "Madrid studio", "organic content", "ads"],
+    keyword: "video content for chefs madrid",
+    excerpt:
+      "Food sells to the eyes before the palate. What to record in a single Madrid session to leave with an intro video, process clips and one ad that brings customers in.",
+    seoTitle: "Video Content for Chefs and Bakeries in Madrid",
+    metaDescription:
+      "Video content for chefs, bakeries and food producers in Madrid: which pieces to record in a 3-hour session, how to show the product and prepare ads.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        type: "paragraph",
+        text: "If you are a chef or run a bakery or food workshop and want to record content in Madrid, a 3-hour session with three pieces works best: a 2 minute intro video on who cooks and why, 8 to 10 vertical clips of 20 to 45 seconds showing the process and a 30 second ad to fill tables or sell pre-orders. One morning gives you a month of social content.",
+      },
+      {
+        type: "paragraph",
+        text: "At A0Studios, at Ronda de Atocha 16, 7th floor, our team works with businesses whose product sells through the eyes. A well-shot dish or loaf sells more than a thousand words, but only if someone directs what is shown and in what order. We direct the session with an advertising and sales mindset: which shot makes someone save the video and go and try it.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-chefs-obradores-panaderias-madrid/hero.webp",
+        alt: "Chef in a white jacket chopping vegetables in a professional kitchen",
+        width: 1920,
+        height: 1080,
+        priority: true,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Why video works so well for food businesses",
+      },
+      {
+        type: "paragraph",
+        text: "People decide where to eat or what to order by looking at their phone. A photo shows the result, but video shows the process: dough being stretched, sauce pouring, bread being torn open. That creates desire and also trust, because you can see the craft behind it.",
+      },
+      {
+        type: "paragraph",
+        text: "The sector has a problem: most content is the same overhead shot of a plate with background music. If you tell people who you are and why you do things your way, you stand out. And when the person who cooks speaks to camera, the brand stops being just another place in the neighbourhood.",
+      },
+      {
+        type: "paragraph",
+        text: "One practical note: a studio is not a professional kitchen. What we record here are the pieces where you speak, the plating and product shots under controlled light. Real service scenes are shot at your venue and combined in the edit.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How to organise the recording session",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Start with the intro video",
+      },
+      {
+        type: "paragraph",
+        text: "It goes first, when you have the most energy. Structure: who you are, where your way of cooking comes from, what makes you different and how to book or order. Use a teleprompter so you do not lose the thread, but do not read flat. If it is your first time on camera, 5 or 6 takes are normal and the last is usually the best.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Shoot the product under controlled light",
+      },
+      {
+        type: "paragraph",
+        text: "8 to 10 process clips: kneading, slicing, plating, baking, tearing a loaf in half. With a Sony A7 in vertical and side light, steam, texture and shine look better than under the lighting of a venue. Bring the product ready and a few half-prepared items so we can shoot the before and after without waiting for the oven.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Book a block for the ad",
+      },
+      {
+        type: "paragraph",
+        text: "If you plan to run local Meta ads, record a 30 second piece with two different openings: a close-up of the product and a line from you to camera. It adds 10 minutes. To split the hours well, see /en/blog/how-long-recording-session-lasts.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-chefs-obradores-panaderias-madrid/mid.webp",
+        alt: "Hands kneading bread dough on a work table",
+        width: 1920,
+        height: 1280,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Common mistakes when recording food content",
+      },
+      {
+        type: "list",
+        items: [
+          "Recording only the finished dish and not the process, which is what hooks viewers.",
+          "Using the venue lighting, with harsh shadows and reflections, instead of controlled light.",
+          "Talking about yourself like a CV instead of explaining why you cook what you cook.",
+          "Publishing clips longer than a minute with no hook in the first 3 seconds.",
+          "Not recording the price, the address or how to book, which turns a view into a customer.",
+          "Mixing the menu, the venue and the story in one video without a single clear idea.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "It makes sense if your business depends on being found and remembered. If you are not yet sure which product should be your star, decide that first and then record.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Frequently asked questions",
+      },
+      {
+        type: "faq",
+        question: "How long is a session for a chef or a bakery?",
+        answer:
+          "Between 2 and 3 hours for an intro video, 8 to 10 process clips and an ad with two openings. If you also want a recipe series or a course, book a separate 4 hour block.",
+      },
+      {
+        type: "faq",
+        question: "Can we cook in the studio?",
+        answer:
+          "It is not a professional kitchen, so we do not recommend open flame or frying. We record plating, product and the parts that do not need cooking. Bring the preparations ready and we finish them on camera.",
+      },
+      {
+        type: "faq",
+        question: "Do I need to bring my own equipment?",
+        answer:
+          "No. We provide Sony A7 cameras, microphones, lighting and a teleprompter. You only bring the product, your outfit and your clip ideas.",
+      },
+      {
+        type: "faq",
+        question: "Do you deliver edited videos?",
+        answer:
+          "It depends on the service. With Recording Only you get the raw footage. With Recording + Editing we cut in DaVinci Resolve and CapCut with subtitles and platform formats. Full Production also covers the script and strategy.",
+      },
+      {
+        type: "paragraph",
+        text: "If you are a chef or run a bakery or food workshop and want to record in Madrid, write to us at /#contacto with your business and the type of pieces you need, and A0Studios will propose the session plan.",
+      },
+    ],
+  },
 }
