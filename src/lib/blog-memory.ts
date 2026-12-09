@@ -1295,6 +1295,14 @@ export const blogMemory: BlogMemoryEntry[] = [
     status: "published",
     notes: "Auto-generado por blog-auto-a0studios. SC: sin datos (invalid_grant en API), fallback evergreen vertical (listas prioridad 1/2 y rotación agotadas; nuevo sector chefs, obradores y panaderías). Imágenes Unsplash (Pylyp Sukhenko, Theme Photos).",
   },
+  {
+    slug: "grabar-contenido-joyerias-marcas-joyeria-madrid",
+    keyword: "grabar contenido para joyerias y marcas de joyeria en madrid",
+    intent: "informacional",
+    createdAt: "2026-12-09",
+    status: "published",
+    notes: "Auto-generado por blog-auto-a0studios. SC: sin datos (invalid_grant en API), fallback evergreen vertical (listas prioridad 1/2 y rotación agotadas; nuevo sector joyerías y marcas de joyería). Imágenes Unsplash (Brooks Leibee, Tahlia Doyle).",
+  },
 ];
 
 export function findSimilarTopic(term: string) {

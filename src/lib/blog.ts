@@ -17801,6 +17801,151 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "grabar-contenido-joyerias-marcas-joyeria-madrid",
+    title: "Grabar contenido para joyerías y marcas de joyería en Madrid: cómo preparar la sesión",
+    description:
+      "Cómo grabar contenido como joyería o marca de joyería en un estudio de Madrid: qué piezas grabar, cómo mostrar el brillo y el detalle y cómo preparar anuncios que vendan.",
+    publishedAt: "2026-12-09",
+    readingTime: "5 min",
+    category: "Guía",
+    tags: ["joyerías", "marcas de joyería", "estudio madrid", "contenido orgánico", "anuncios", "producto"],
+    keyword: "grabar contenido para joyerias y marcas de joyeria en madrid",
+    intent: "informacional",
+    excerpt:
+      "Una joya se compra por deseo y por confianza. Qué grabar en una sola sesión en Madrid para tener presentación de marca, clips de producto y un anuncio que lleve clientes a la tienda o a la web.",
+    seoTitle: "Grabar contenido para joyerías y marcas en Madrid",
+    metaDescription:
+      "Grabar contenido para joyerías y marcas de joyería en Madrid: qué piezas grabar en una sesión de 3 horas, cómo mostrar el producto y preparar anuncios.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        type: "paragraph",
+        text: "Si tienes una joyería o una marca de joyería y quieres grabar contenido en Madrid, lo que mejor funciona es una sesión de 3 horas con tres piezas: un vídeo de presentación de 2 minutos sobre quién diseña y por qué, entre 10 y 12 clips verticales de 15 a 30 segundos de producto y un anuncio de 30 segundos para vender por web o llevar gente a la tienda. Con una mañana tienes material para un mes de redes.",
+      },
+      {
+        type: "paragraph",
+        text: "En A0Studios, en Ronda de Atocha 16, 7ª planta, trabajamos con negocios cuyo producto entra por los ojos y se decide por confianza. Una joya es pequeña, brilla y refleja todo, así que grabarla bien exige luz controlada y alguien que dirija qué se enseña. Dirigimos la sesión con mentalidad de anuncios y de venta: qué plano hace que alguien guarde el vídeo y acabe comprando.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-joyerias-marcas-joyeria-madrid/hero.webp",
+        alt: "Joyas expuestas sobre papel de seda blanco dentro de una caja",
+        width: 1920,
+        height: 1282,
+        priority: true,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Por qué el vídeo funciona tan bien en joyería",
+      },
+      {
+        type: "paragraph",
+        text: "Una foto enseña la pieza, pero el vídeo enseña cómo se mueve la luz sobre ella, cómo queda en una mano y qué tamaño tiene de verdad. Es justo lo que duda quien compra online algo que no puede probarse. Un clip de 15 segundos con la pieza girando reduce devoluciones y preguntas por mensaje privado.",
+      },
+      {
+        type: "paragraph",
+        text: "El sector tiene un problema: casi todo el contenido son fotos de catálogo con música genérica. Si cuentas quién diseña, de dónde sale cada pieza y cómo se hace, te diferencias. Y si la persona detrás de la marca habla a cámara, el cliente compra a alguien, no a un escaparate.",
+      },
+      {
+        type: "paragraph",
+        text: "Un matiz práctico: grabamos en estudio, con luz de softbox y fondos controlados, no en tu tienda. Las escenas del local o del taller se graban en tu espacio y se combinan después en la edición. Y si tienes piezas de alto valor, el traslado y el seguro los coordinas tú con antelación.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Cómo organizar la sesión de grabación",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Empieza por el vídeo de presentación",
+      },
+      {
+        type: "paragraph",
+        text: "Va primero, cuando tienes más energía. Estructura: quién eres, de dónde viene tu forma de diseñar, qué te hace distinto y cómo comprar o pedir cita. Con teleprompter para no perder el hilo, pero sin leer de corrido. Si es tu primera vez delante de cámara, 5 o 6 tomas son normales y la última suele ser la mejor.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Graba el producto con luz controlada",
+      },
+      {
+        type: "paragraph",
+        text: "Entre 10 y 12 clips: la pieza girando, un primer plano del detalle, la joya puesta en la mano o el cuello, la apertura de la caja. Con una Sony A7 con objetivo macro y luz difusa, el brillo se ve limpio sin reflejos duros. Trae las piezas limpias y con guantes para no dejar huellas, y agrupa por colección para no cambiar la luz cada vez.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Reserva un bloque para el anuncio",
+      },
+      {
+        type: "paragraph",
+        text: "Si vas a invertir en anuncios en Meta, graba una pieza de 30 segundos con dos aperturas distintas: un primer plano de la pieza y una frase tuya a cámara. Son 10 minutos más. Para repartir bien las horas, mira /blog/cuanto-dura-sesion-grabacion-aprovecharla.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-joyerias-marcas-joyeria-madrid/mid.webp",
+        alt: "Anillo de plata en el dedo de una persona en primer plano",
+        width: 1920,
+        height: 1280,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Errores comunes al grabar contenido de joyería",
+      },
+      {
+        type: "list",
+        items: [
+          "Grabar con la luz del local, que produce reflejos duros y apaga el brillo de la pieza.",
+          "Enseñar solo la joya sobre un fondo vacío, sin una mano o un cuello que den escala.",
+          "Hablar de ti como si fuera un currículum, en vez de contar por qué diseñas lo que diseñas.",
+          "Publicar clips de más de 30 segundos sin gancho en los primeros 3 segundos.",
+          "No grabar el precio, los materiales ni cómo comprar, que es lo que convierte el deseo en pedido.",
+          "Mezclar en un mismo vídeo toda la colección, sin una sola idea clara.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Tiene sentido si tu negocio depende de que te encuentren y te recuerden. Si aún no tienes claro qué colección quieres que sea tu estrella, decide eso primero y después graba.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Preguntas frecuentes",
+      },
+      {
+        type: "faq",
+        question: "¿Cuánto dura una sesión para una joyería o marca de joyería?",
+        answer:
+          "Entre 2 y 3 horas para un vídeo de presentación, 10 a 12 clips de producto y un anuncio con dos aperturas. Si tienes varias colecciones, mejor reservar un bloque aparte de 4 horas.",
+      },
+      {
+        type: "faq",
+        question: "¿Se puede grabar joyas pequeñas con buena calidad?",
+        answer:
+          "Sí. Con objetivo macro, luz difusa y fondos controlados, el brillo y el detalle se ven bien. La clave es traer las piezas limpias y agrupadas por colección para no rehacer la luz.",
+      },
+      {
+        type: "faq",
+        question: "¿Hace falta traer equipo propio?",
+        answer:
+          "No. Ponemos cámaras Sony A7, micrófonos, iluminación y teleprompter. Solo traes las piezas, el vestuario y las ideas de los clips.",
+      },
+      {
+        type: "faq",
+        question: "¿Entregáis los vídeos editados?",
+        answer:
+          "Depende del servicio. Con Solo Grabación te llevas el material en bruto. Con Grabación + Edición montamos en DaVinci Resolve y CapCut con subtítulos y formatos por plataforma. En Producción Completa nos encargamos también del guion y la estrategia.",
+      },
+      {
+        type: "paragraph",
+        text: "Si tienes una joyería o una marca de joyería y quieres grabar en Madrid, escríbenos en /#contacto con tu negocio y el tipo de piezas que necesitas, y en A0Studios te proponemos el plan de sesión.",
+      },
+    ],
+  },
 ];
 
 export function getAllPosts() {

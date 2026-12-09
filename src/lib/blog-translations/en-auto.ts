@@ -6725,4 +6725,146 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       },
     ],
   },
+  "grabar-contenido-joyerias-marcas-joyeria-madrid": {
+    title: "Recording Content for Jewelry Stores and Jewelry Brands in Madrid: How to Prepare the Session",
+    description:
+      "How to record content as a jewelry store or jewelry brand in a Madrid studio: which pieces to shoot, how to show shine and detail, and how to prepare ads that sell.",
+    readingTime: "5 min read",
+    category: "Guide",
+    tags: ["jewelry stores", "jewelry brands", "Madrid studio", "organic content", "ads", "product"],
+    keyword: "jewelry brand video content madrid",
+    excerpt:
+      "Jewelry is bought on desire and trust. What to record in a single Madrid session to get a brand intro, product clips and an ad that brings customers to the store or the website.",
+    seoTitle: "Video Content for Jewelry Brands and Stores in Madrid",
+    metaDescription:
+      "Video content for jewelry stores and brands in Madrid: what to record in a 3-hour session, how to show the product and how to prepare ads that convert.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        type: "paragraph",
+        text: "If you run a jewelry store or a jewelry brand and want to record content in Madrid, a 3-hour session with three pieces works best: a 2-minute brand intro on who designs and why, 10 to 12 vertical product clips of 15 to 30 seconds, and a 30-second ad to sell online or bring people to the store. One morning gives you a month of social content.",
+      },
+      {
+        type: "paragraph",
+        text: "At A0Studios, at Ronda de Atocha 16, 7th floor, our team works with businesses whose product is bought with the eyes and decided on trust. Jewelry is small, shiny and reflects everything, so filming it well takes controlled light and someone directing what is shown. We direct the session with an ads and sales mindset: which shot makes someone save the video and end up buying.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-joyerias-marcas-joyeria-madrid/hero.webp",
+        alt: "Jewelry pieces displayed on white tissue paper inside a box",
+        width: 1920,
+        height: 1282,
+        priority: true,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Why video works so well for jewelry",
+      },
+      {
+        type: "paragraph",
+        text: "A photo shows the piece, but video shows how light moves across it, how it looks on a hand and how big it really is. That is exactly what someone buying online something they cannot try on is unsure about. A 15-second clip of the piece turning cuts returns and private-message questions.",
+      },
+      {
+        type: "paragraph",
+        text: "The sector has a problem: most content is catalog photos with generic music. If you tell people who designs, where each piece comes from and how it is made, you stand out. And when the person behind the brand speaks to camera, the customer buys from someone, not from a shop window.",
+      },
+      {
+        type: "paragraph",
+        text: "One practical note: we record in the studio, with softbox light and controlled backgrounds, not in your store. Scenes from the shop or workshop are filmed at your space and combined later in the edit. If you have high-value pieces, you arrange transport and insurance in advance.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How to organize the recording session",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Start with the brand intro video",
+      },
+      {
+        type: "paragraph",
+        text: "It goes first, while you have the most energy. Structure: who you are, where your design approach comes from, what makes you different and how to buy or book an appointment. Use the teleprompter so you keep the thread, but do not read flat. If it is your first time on camera, 5 or 6 takes are normal and the last one is usually the best.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Film the product under controlled light",
+      },
+      {
+        type: "paragraph",
+        text: "10 to 12 clips: the piece turning, a close-up of the detail, the jewel worn on a hand or neck, the box opening. With a Sony A7 and a macro lens under diffused light, the shine looks clean without harsh reflections. Bring clean pieces and wear gloves to avoid fingerprints, and group by collection so we do not rebuild the lighting each time.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Reserve a block for the ad",
+      },
+      {
+        type: "paragraph",
+        text: "If you plan to invest in Meta ads, record a 30-second piece with two different openings: a close-up of the piece and a line from you to camera. It adds 10 minutes. To split the hours well, see /en/blog/how-long-recording-session-lasts.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-joyerias-marcas-joyeria-madrid/mid.webp",
+        alt: "Close-up of a silver ring on a person's finger",
+        width: 1920,
+        height: 1280,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Common mistakes when recording jewelry content",
+      },
+      {
+        type: "list",
+        items: [
+          "Filming under store lighting, which creates harsh reflections and kills the shine of the piece.",
+          "Showing only the jewel on an empty background, with no hand or neck to give scale.",
+          "Talking about yourself like a résumé instead of explaining why you design what you design.",
+          "Publishing clips longer than 30 seconds with no hook in the first 3 seconds.",
+          "Not recording the price, the materials or how to buy, which is what turns desire into an order.",
+          "Mixing the whole collection into one video with no single clear idea.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "It makes sense if your business depends on being found and remembered. If you are not yet sure which collection should be your star, decide that first and then record.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Frequently asked questions",
+      },
+      {
+        type: "faq",
+        question: "How long is a session for a jewelry store or brand?",
+        answer:
+          "2 to 3 hours for a brand intro, 10 to 12 product clips and an ad with two openings. If you have several collections, it is better to book a separate 4-hour block.",
+      },
+      {
+        type: "faq",
+        question: "Can small jewelry be filmed in good quality?",
+        answer:
+          "Yes. With a macro lens, diffused light and controlled backgrounds, shine and detail look good. The key is bringing clean pieces grouped by collection so the lighting does not need rebuilding.",
+      },
+      {
+        type: "faq",
+        question: "Do I need to bring my own equipment?",
+        answer:
+          "No. We provide Sony A7 cameras, microphones, lighting and a teleprompter. You only bring the pieces, your outfit and your clip ideas.",
+      },
+      {
+        type: "faq",
+        question: "Do you deliver edited videos?",
+        answer:
+          "It depends on the service. With Recording Only you get the raw footage. With Recording + Editing we cut in DaVinci Resolve and CapCut with subtitles and platform formats. Full Production also covers the script and strategy.",
+      },
+      {
+        type: "paragraph",
+        text: "If you run a jewelry store or brand and want to record in Madrid, write to us at /#contacto with your business and the type of pieces you need, and A0Studios will propose the session plan.",
+      },
+    ],
+  },
 }
