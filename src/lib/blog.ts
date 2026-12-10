@@ -17946,6 +17946,151 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "grabar-contenido-estudios-yoga-pilates-madrid",
+    title: "Grabar contenido para estudios de yoga y pilates en Madrid: cómo preparar la sesión",
+    description: "Cómo grabar contenido como estudio de yoga o pilates en un estudio de Madrid: qué piezas grabar, cómo mostrar los ejercicios y cómo preparar anuncios que llenen clases.",
+    publishedAt: "2026-12-10",
+    readingTime: "5 min",
+    category: "Guía",
+    tags: [
+      "yoga",
+      "pilates",
+      "estudio madrid",
+      "contenido orgánico",
+      "anuncios",
+      "bienestar",
+    ],
+    keyword: "grabar contenido para estudios de yoga y pilates en madrid",
+    intent: "informacional",
+    excerpt: "Un alumno elige clase por quien la da. Qué grabar en una sola sesión en Madrid para tener presentación del estudio, clips de ejercicios y un anuncio que llene la clase de prueba.",
+    seoTitle: "Grabar contenido para estudios de yoga y pilates en Madrid",
+    metaDescription: "Grabar contenido para estudios de yoga y pilates en Madrid: qué piezas grabar en una sesión de 3 horas, cómo mostrar ejercicios y preparar anuncios.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        type: "paragraph",
+        text: "Si tienes un estudio de yoga o pilates y quieres grabar contenido en Madrid, lo que mejor funciona es una sesión de 3 horas con tres piezas: un vídeo de presentación de 2 minutos sobre quién da las clases y cómo trabajáis, entre 10 y 12 clips verticales de 15 a 30 segundos con ejercicios y consejos, y un anuncio de 30 segundos para llenar la clase de prueba. Con una mañana tienes material para un mes de redes.",
+      },
+      {
+        type: "paragraph",
+        text: "En A0Studios, en Ronda de Atocha 16, 7ª planta, trabajamos con negocios donde el alumno elige profesor antes que local. Quien busca clase de pilates en Madrid compara estudios por Instagram y quiere ver cómo hablas, cómo corriges y qué ambiente hay. Dirigimos la sesión con mentalidad de anuncios y de venta: qué clip hace que alguien reserve una clase de prueba, no solo que te dé un me gusta.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-estudios-yoga-pilates-madrid/hero.webp",
+        alt: "Mujer con ropa deportiva negra haciendo una postura de yoga",
+        width: 1920,
+        height: 1409,
+        priority: true,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Por qué el vídeo llena clases en un estudio de yoga o pilates",
+      },
+      {
+        type: "paragraph",
+        text: "Una foto enseña la sala, pero el vídeo enseña el ritmo de la clase, el tono de voz de quien la da y si una persona sin experiencia se sentiría cómoda. Esa duda frena la primera reserva más que el precio. Un clip de 20 segundos corrigiendo una postura de forma clara resuelve preguntas que nadie se atreve a hacer por mensaje.",
+      },
+      {
+        type: "paragraph",
+        text: "El sector tiene un problema: casi todo es música relajante, planos de la sala vacía y frases de bienestar genéricas. Si enseñas un ejercicio concreto, desmontas un mito (por ejemplo, que hay que ser flexible para empezar) o cuentas a quién va dirigida cada clase, te diferencias. Y si el profesor habla a cámara, el alumno reserva con una persona.",
+      },
+      {
+        type: "paragraph",
+        text: "Un matiz práctico: grabamos en estudio, con luz suave y fondo controlado, no en tu sala. Para el ambiente real de tus clases, grábalo tú en tu espacio y lo combinamos después en la edición. Si usáis máquinas como el reformer, avísanos antes: el espacio y el traslado se coordinan con antelación. Y si en el clip salen alumnos, necesitas su autorización por escrito.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Cómo organizar la sesión de grabación",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Empieza por el vídeo de presentación",
+      },
+      {
+        type: "paragraph",
+        text: "Va primero, cuando tienes más energía. Estructura: quién eres, cómo llegaste a enseñar, a quién ayudas y cómo reservar una clase de prueba. Con teleprompter para no perder el hilo, pero sin leer de corrido. Si es tu primera vez delante de cámara, 5 o 6 tomas son normales y la última suele ser la mejor.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Graba los ejercicios y los consejos",
+      },
+      {
+        type: "paragraph",
+        text: "Entre 10 y 12 clips: un ejercicio explicado en 20 segundos, un error típico y cómo corregirlo, una rutina de 5 minutos para la oficina, una respuesta a la pregunta que más te hacen. Con una Sony A7 en vertical y dos planos, cuerpo entero y primer plano, se entiende la técnica. Trae ropa lisa, sin logos grandes, y la esterilla o el material que uses.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Reserva un bloque para el anuncio",
+      },
+      {
+        type: "paragraph",
+        text: "Si vas a invertir en anuncios en Meta para captar alumnos del barrio, graba una pieza de 30 segundos con dos aperturas distintas: una pregunta directa a cámara y un plano del ejercicio. Son 10 minutos más. Para repartir bien las horas, mira /blog/cuanto-dura-sesion-grabacion-aprovecharla.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-estudios-yoga-pilates-madrid/mid.webp",
+        alt: "Mujer haciendo pilates en una máquina dentro de un estudio",
+        width: 1920,
+        height: 1080,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Errores comunes al grabar contenido de yoga y pilates",
+      },
+      {
+        type: "list",
+        items: [
+          "Grabar la sala vacía con música de fondo, sin que se vea ni se oiga a quien da la clase.",
+          "Enseñar posturas avanzadas que asustan a quien nunca ha hecho yoga y que no se animará a reservar.",
+          "Usar solo frases de bienestar genéricas en vez de un ejercicio o un consejo concreto.",
+          "Publicar clips de más de 30 segundos sin gancho en los primeros 3 segundos.",
+          "No decir el precio de la clase de prueba, el horario ni cómo reservar.",
+          "Grabar alumnos sin autorización escrita para usar su imagen en redes y anuncios.",
+        ]
+      },
+      {
+        type: "paragraph",
+        text: "Tiene sentido si tu negocio depende de que el vecindario te encuentre y te elija. Si aún no tienes claro qué clase quieres llenar primero, decide eso antes y después graba.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Preguntas frecuentes",
+      },
+      {
+        type: "faq",
+        question: "¿Cuánto dura una sesión para un estudio de yoga o pilates?",
+        answer: "Entre 2 y 3 horas para un vídeo de presentación, 10 a 12 clips de ejercicios y un anuncio con dos aperturas. Si tienes varios profesores, mejor reservar un bloque aparte de 4 horas.",
+      },
+      {
+        type: "faq",
+        question: "¿Se pueden grabar ejercicios con buena calidad en un estudio?",
+        answer: "Sí. Con dos planos en vertical, luz suave y fondo limpio se ve la técnica con claridad. La clave es traer ropa lisa y tener el ejercicio decidido antes de grabar.",
+      },
+      {
+        type: "faq",
+        question: "¿Hace falta traer equipo propio?",
+        answer: "No. Ponemos cámaras Sony A7, micrófonos, iluminación y teleprompter. Solo traes la esterilla o el material, el vestuario y las ideas de los clips.",
+      },
+      {
+        type: "faq",
+        question: "¿Entregáis los vídeos editados?",
+        answer: "Depende del servicio. Con Solo Grabación te llevas el material en bruto. Con Grabación + Edición montamos en DaVinci Resolve y CapCut con subtítulos y formatos por plataforma. En Producción Completa nos encargamos también del guion y la estrategia.",
+      },
+      {
+        type: "paragraph",
+        text: "Si tienes un estudio de yoga o pilates y quieres grabar en Madrid, escríbenos en /#contacto con tu negocio y las clases que quieres llenar, y en A0Studios te proponemos el plan de sesión.",
+      }
+    ],
+  },
 ];
 
 export function getAllPosts() {

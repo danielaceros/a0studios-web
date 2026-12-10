@@ -6867,4 +6867,146 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       },
     ],
   },
+  "grabar-contenido-estudios-yoga-pilates-madrid": {
+    title: "Recording Content for Yoga and Pilates Studios in Madrid: How to Prepare the Session",
+    description: "How to record content as a yoga or pilates studio in a Madrid studio: which pieces to shoot, how to show exercises and how to prepare ads that fill classes.",
+    readingTime: "5 min read",
+    category: "Guide",
+    tags: [
+      "yoga",
+      "pilates",
+      "Madrid studio",
+      "organic content",
+      "ads",
+      "wellness",
+    ],
+    keyword: "yoga pilates studio video content madrid",
+    excerpt: "Students choose a class by who teaches it. What to record in a single Madrid session to get a studio intro, exercise clips and an ad that fills your trial class.",
+    seoTitle: "Video Content for Yoga and Pilates Studios in Madrid",
+    metaDescription: "Video content for yoga and pilates studios in Madrid: what to record in a 3-hour session, how to show exercises and how to prepare ads that convert.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        type: "paragraph",
+        text: "If you run a yoga or pilates studio and want to record content in Madrid, a 3-hour session with three pieces works best: a 2-minute intro on who teaches and how you work, 10 to 12 vertical clips of 15 to 30 seconds with exercises and tips, and a 30-second ad to fill your trial class. One morning gives you a month of social content.",
+      },
+      {
+        type: "paragraph",
+        text: "At A0Studios, at Ronda de Atocha 16, 7th floor, our team works with businesses where people pick the teacher before the venue. Anyone searching for a pilates class in Madrid compares studios on Instagram and wants to see how you speak, how you correct and what the atmosphere is like. We direct the session with an ads and sales mindset: which clip makes someone book a trial class, not just leave a like.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-estudios-yoga-pilates-madrid/hero.webp",
+        alt: "Woman in black sportswear doing a yoga pose",
+        width: 1920,
+        height: 1409,
+        priority: true,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Why video fills classes at a yoga or pilates studio",
+      },
+      {
+        type: "paragraph",
+        text: "A photo shows the room, but video shows the pace of the class, the teacher's tone of voice and whether a beginner would feel comfortable. That doubt delays a first booking more than the price does. A 20-second clip correcting a posture clearly answers questions nobody dares to ask by message.",
+      },
+      {
+        type: "paragraph",
+        text: "The sector has a problem: most content is relaxing music, shots of an empty room and generic wellness lines. If you show a specific exercise, bust a myth (for example, that you need to be flexible to start) or explain who each class is for, you stand out. And when the teacher speaks to camera, the student books with a person.",
+      },
+      {
+        type: "paragraph",
+        text: "A practical point: we record in the studio, with soft light and a controlled background, not in your room. For the real atmosphere of your classes, film it yourself in your space and we combine it later in editing. If you use machines such as the reformer, tell us beforehand: space and transport are arranged in advance. And if students appear in a clip, you need their written consent.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How to organise the recording session",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Start with the intro video",
+      },
+      {
+        type: "paragraph",
+        text: "It goes first, when your energy is highest. Structure: who you are, how you came to teach, who you help and how to book a trial class. We use a teleprompter so you keep the thread, without reading word for word. If it is your first time on camera, 5 or 6 takes are normal and the last is usually the best.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Record the exercises and the tips",
+      },
+      {
+        type: "paragraph",
+        text: "10 to 12 clips: one exercise explained in 20 seconds, a typical mistake and how to fix it, a 5-minute desk routine, an answer to the question you get asked most. With a Sony A7 in vertical and two shots, full body and close-up, the technique is clear. Bring plain clothes without big logos, plus your mat or the equipment you use.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Book a block for the ad",
+      },
+      {
+        type: "paragraph",
+        text: "If you will invest in Meta ads to attract students from your neighbourhood, record a 30-second piece with two different openings: a direct question to camera and a shot of the exercise. It takes 10 extra minutes. To split the hours well, see /en/blog/how-long-recording-session-lasts.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-estudios-yoga-pilates-madrid/mid.webp",
+        alt: "Woman doing pilates on a machine in a studio",
+        width: 1920,
+        height: 1080,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Common mistakes when recording yoga and pilates content",
+      },
+      {
+        type: "list",
+        items: [
+          "Recording the empty room with background music, without showing or hearing the person teaching.",
+          "Showing advanced poses that scare people who have never done yoga and will not dare to book.",
+          "Using only generic wellness lines instead of a specific exercise or tip.",
+          "Publishing clips longer than 30 seconds with no hook in the first 3 seconds.",
+          "Not stating the trial class price, the schedule or how to book.",
+          "Filming students without written consent to use their image on social media and in ads.",
+        ]
+      },
+      {
+        type: "paragraph",
+        text: "It makes sense if your business depends on the neighbourhood finding and choosing you. If you are not yet sure which class you want to fill first, decide that and then record.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Frequently asked questions",
+      },
+      {
+        type: "faq",
+        question: "How long is a session for a yoga or pilates studio?",
+        answer: "2 to 3 hours for an intro video, 10 to 12 exercise clips and an ad with two openings. If you have several teachers, it is better to book a separate 4-hour block.",
+      },
+      {
+        type: "faq",
+        question: "Can exercises be filmed in good quality in a studio?",
+        answer: "Yes. With two vertical shots, soft light and a clean background the technique is clearly visible. The key is to bring plain clothes and decide the exercise before recording.",
+      },
+      {
+        type: "faq",
+        question: "Do I need to bring my own equipment?",
+        answer: "No. We provide Sony A7 cameras, microphones, lighting and a teleprompter. You only bring your mat or equipment, your outfit and your clip ideas.",
+      },
+      {
+        type: "faq",
+        question: "Do you deliver edited videos?",
+        answer: "It depends on the service. With Recording Only you get the raw footage. With Recording + Editing we cut in DaVinci Resolve and CapCut with subtitles and platform formats. Full Production also covers the script and strategy.",
+      },
+      {
+        type: "paragraph",
+        text: "If you run a yoga or pilates studio and want to record in Madrid, write to us at /#contacto with your business and the classes you want to fill, and A0Studios will propose the session plan.",
+      }
+    ],
+  },
 }
