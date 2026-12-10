@@ -12,16 +12,19 @@
 <meta name="theme-color" content="#0B0A09">
 <link rel="icon" href="/favicon.ico">
 <script>document.documentElement.classList.add('js')</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="/optimized/hero-poster-v3.webp">
+<link rel="preload" href="/enero/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="/enero/media/hero-m.webp" media="(max-aspect-ratio: 1/1)" fetchpriority="high">
+<link rel="preload" as="image" href="/enero/media/hero-d.webp" media="(min-aspect-ratio: 1/1)" fetchpriority="high">
 <style>
+@font-face{font-family:"Manrope";font-style:normal;font-weight:200 800;font-display:swap;src:url(/enero/fonts/manrope-latin.woff2) format("woff2")}
+@font-face{font-family:"Playfair Display";font-style:italic;font-weight:400 900;font-display:swap;src:url(/enero/fonts/playfair-italic-latin.woff2) format("woff2")}
+@font-face{font-family:"Manrope fb";src:local("Arial"),local("Helvetica Neue"),local("Roboto");size-adjust:104%;ascent-override:102%;descent-override:29%;line-gap-override:0%}
 :root{--bg:#0B0A09;--fg:#F2EEE7;--card:#15120F;--card2:#1D1915;--mut:#8F877C;--soft:rgba(242,238,231,.68);--line:rgba(242,238,231,.13);--line2:rgba(242,238,231,.28);
---sans:"Manrope","Helvetica Neue",Arial,sans-serif;--acc:"Playfair Display","Times New Roman",serif;--ease:cubic-bezier(.16,1,.3,1);--pad:clamp(20px,5vw,64px)}
+--sans:"Manrope","Manrope fb","Helvetica Neue",Arial,sans-serif;--acc:"Playfair Display","Times New Roman",serif;--ease:cubic-bezier(.16,1,.3,1);--pad:clamp(20px,5vw,64px)}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{overflow-x:clip}
 body{background:var(--bg);color:var(--fg);font-family:var(--sans);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+@media (max-width:899px),(hover:none){html body::after{display:none}}
 body::after{content:"";position:fixed;inset:-50%;z-index:90;pointer-events:none;opacity:.05;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E");background-size:140px}
 ::selection{background:var(--fg);color:var(--bg)}
 img,video{display:block;max-width:100%}
@@ -53,7 +56,8 @@ p{text-wrap:pretty}
 
 /* hero */
 .hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;isolation:isolate}
-.hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero video,.hero .poster,.hero .poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero video{opacity:0;transition:opacity .8s}.hero video.on{opacity:1}
 .hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,10,9,.55) 0%,rgba(11,10,9,.1) 28%,rgba(11,10,9,.35) 52%,rgba(11,10,9,.94) 80%,var(--bg) 100%)}
 .hero .w{width:100%;padding-top:110px;padding-bottom:28px}
 .chip{display:inline-flex;align-items:center;gap:10px;padding:8px 14px 8px 12px;border:1px solid var(--line2);border-radius:999px;background:rgba(11,10,9,.5);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font-size:12.5px;font-weight:500;color:var(--soft)}
@@ -141,6 +145,23 @@ p{text-wrap:pretty}
 .railnav button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line2);background:transparent;color:var(--fg);cursor:pointer;display:grid;place-items:center;transition:border-color .3s}
 .railnav button:hover{border-color:var(--fg)}
 @media (min-width:900px){.ig{flex-basis:320px}.railnav{display:flex}}
+/* raíl 3D (solo con JS y sin reduced-motion: clase .r3d) */
+.ig{position:relative;backface-visibility:hidden}
+.ig .gl,.ig .dm{position:absolute;inset:0;pointer-events:none;border-radius:inherit}
+.ig .dm{background:#0B0A09;opacity:0}
+.ig .gl{background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.16) 48%,rgba(255,255,255,.05) 54%,transparent 66%);opacity:0}
+.r3d .ig{flex-basis:70vw}
+.r3d .rail{padding-inline:calc(50% + var(--pad) - min(35vw,170px));gap:6px;padding-block:30px 40px;scroll-padding-inline:0}
+.r3d .ig{will-change:transform;transition:border-color .3s,box-shadow .45s var(--ease);transform-origin:50% 50%}
+.r3d .ig:hover{transform:none}
+.r3d .ig.c{border-color:rgba(255,255,255,.26);box-shadow:0 40px 80px -36px rgba(0,0,0,.95),0 0 0 1px rgba(255,255,255,.04)}
+.r3d .rail.drag{scroll-snap-type:none;cursor:grabbing}
+.r3d .rail.drag .ig{pointer-events:none}
+@media (min-width:900px){.r3d .ig{flex-basis:320px}.r3d .rail{padding-inline:calc(50% + var(--pad) - 160px);cursor:grab}}
+.dots{display:none;justify-content:center;gap:8px;margin-top:4px}
+.r3d .dots{display:flex}
+.dots i{width:6px;height:6px;border-radius:3px;background:var(--line2);transition:width .4s var(--ease),background .4s}
+.dots i.on{width:22px;background:var(--fg)}
 
 /* 2 horas */
 .two{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
@@ -185,9 +206,10 @@ p{text-wrap:pretty}
 /* resultados */
 .wall{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:clamp(44px,6vw,72px)}
 .wall .v{position:relative;aspect-ratio:9/16;overflow:hidden;background:var(--card)}
-.wall .v:nth-child(even){transform:translateY(56px)}
-.wall video{width:100%;height:100%;object-fit:cover}
-@media (min-width:900px){.wall{grid-template-columns:repeat(6,1fr);gap:14px}.wall .v:nth-child(even){transform:translateY(80px)}}
+.wall .v:nth-child(even){translate:0 56px}
+.wall video,.wall img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.wall video{opacity:0;transition:opacity .6s}.wall video.on{opacity:1}
+@media (min-width:900px){.wall{grid-template-columns:repeat(6,1fr);gap:14px}.wall .v:nth-child(even){translate:0 80px}}
 .sec.res{padding-bottom:clamp(84px,11vw,140px)}
 @media (min-width:900px){.wall{margin-inline:calc(var(--pad) * -.5)}}
 
@@ -236,9 +258,13 @@ footer a:hover{color:var(--fg)}
 @media (min-width:900px){.fab{left:auto;right:28px;bottom:28px;padding:0 22px;border-radius:999px;font-size:14px}}
 
 /* reveal */
-.js .rv{opacity:0;transform:translateY(28px);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease)}
+.js .rv{opacity:0;transform:perspective(1200px) translate3d(0,34px,0) rotateX(8deg);transform-origin:50% 100%;transition:opacity .9s var(--ease),transform 1.15s var(--ease);transition-delay:calc(var(--i,0) * 80ms)}
 .js .rv.on{opacity:1;transform:none}
-.hero .rv{transition-delay:.1s}
+.js figure.rv{transform:perspective(1400px) translate3d(0,24px,0) rotateX(5deg) scale(.97)}
+.js figure.rv.on{transform:none}
+.js .hero .rv{opacity:1;transform:perspective(1200px) translate3d(0,18px,0) rotateX(5deg)}
+.js .hero .rv.on{transform:none}
+.paused,.paused *{animation-play-state:paused!important}
 html.pv .rv{opacity:1!important;transform:none!important;transition:none}
 :focus-visible{outline:2px solid var(--fg);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){
@@ -248,22 +274,20 @@ html.pv .rv{opacity:1!important;transform:none!important;transition:none}
  .studio .strips{overflow-x:auto}
  .hero video,.two video{display:none}
  .ig,.btn,.fab{transition:none}
+ .wall video{display:none}
 }
 </style>
 </head>
 <body>
 <nav class="nav" aria-label="principal"><div class="w">
-  <a class="logo" href="/" aria-label="A0 Studios, web del estudio"><img src="/optimized/logo.webp" alt="A0 Studios" width="95" height="19"></a>
+  <a class="logo" href="/" aria-label="A0 Studios, web del estudio"><img src="/enero/img/logo-285.webp" alt="A0 Studios" width="95" height="19"></a>
   <a class="btn btn-solid js-wa" href="https://wa.me/34711255496?text=Hola%2C%20he%20visto%20la%20p%C3%A1gina%20de%20enero%20de%20A0%20Studios%20y%20quiero%20reservar%20una%20de%20las%2010%20plazas." target="_blank" rel="noopener">reservar sesión</a>
 </div></nav>
 
 <main>
 <header class="hero" id="top">
-  <img class="poster" src="/optimized/hero-poster-v3.webp" alt="" aria-hidden="true">
-  <video autoplay muted loop playsinline preload="metadata" poster="/optimized/hero-poster-v3.webp" aria-hidden="true">
-    <source src="/optimized/hero-mobile-v2.mp4" type="video/mp4" media="(orientation: portrait)">
-    <source src="/optimized/hero-desktop-v2.mp4" type="video/mp4">
-  </video>
+  <picture class="poster" aria-hidden="true"><source media="(max-aspect-ratio: 1/1)" srcset="/enero/media/hero-m.webp" width="540" height="960"><img src="/enero/media/hero-d.webp" alt="" width="1280" height="720" fetchpriority="high" decoding="async"></picture>
+  <video muted loop playsinline preload="none" data-m="/enero/media/hero-m.mp4" data-d="/enero/media/hero-d.mp4" aria-hidden="true"></video>
   <div class="visor" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
   <div class="w rv">
     <span class="chip"><i class="dot" aria-hidden="true"></i>solo <b>10 sesiones</b> antes del 31 de diciembre</span>
@@ -289,7 +313,7 @@ html.pv .rv{opacity:1!important;transform:none!important;transition:none}
 <section class="sec" id="dani"><div class="w">
   <div class="lbl meta"><span class="n">01</span> quién graba</div>
   <div class="auth">
-    <figure class="rv"><img src="/dani-camara.webp" alt="Dani Acero con su cámara" loading="lazy" width="1000" height="1500">
+    <figure class="rv"><img src="/enero/img/dani-640.webp" srcset="/enero/img/dani-640.webp 640w, /dani-camara.webp 1000w" sizes="(min-width:900px) 40vw, 100vw" alt="Dani Acero con su cámara" loading="lazy" decoding="async" width="1000" height="1500">
       <div class="ov"><div class="big num" aria-label="más de 6"><span class="js-count" data-to="6">6</span><sup>+</sup></div><span class="meta">años · Dani Acero, filmmaker</span></div>
     </figure>
     <div class="rv">
@@ -305,59 +329,61 @@ html.pv .rv{opacity:1!important;transform:none!important;transition:none}
         <div class="top"><span class="ring"><img src="/enero/ig/av-culturadegym.jpg" alt="" loading="lazy" width="78" height="78"></span><div class="who"><b>Cultura de Gym</b><span>ver perfil en Instagram</span></div></div>
         <div class="acts"><span class="f">Seguir</span><span>Mensaje</span></div>
         <div class="tabs"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M9 3v18M15 3v18M3 9h18M3 15h18"/></svg></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M3 8h18M8 3l3 5M14 3l3 5"/><path d="M10 11.5v5l4.5-2.5z" fill="currentColor"/></svg></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="12" cy="10" r="3"/><path d="M6.5 19c1.2-2.6 3.2-4 5.5-4s4.3 1.4 5.5 4"/></svg></span></div>
-        <div class="grid"><img src="/enero/ig/cg1.jpg" alt="" loading="lazy" width="160" height="213"><img src="/enero/ig/cg2.jpg" alt="" loading="lazy" width="160" height="213"><img src="/enero/ig/cg3.jpg" alt="" loading="lazy" width="160" height="213"></div>
+        <div class="grid"><img src="/enero/ig/g-cg1.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><img src="/enero/ig/g-cg2.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><img src="/enero/ig/g-cg3.webp" alt="" loading="lazy" decoding="async" width="240" height="320"></div>
       </a>
       <a class="ig" href="https://www.instagram.com/jesusgallego.pt/" target="_blank" rel="noopener" aria-label="Ver el perfil de jesusgallego.pt en Instagram">
         <div class="bar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg><span>jesusgallego.pt</span><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg></div>
         <div class="top"><span class="ring"><img src="/enero/ig/av-jesusgallego.pt.jpg" alt="" loading="lazy" width="78" height="78"></span><div class="who"><b>jesusgallego.pt</b><span>ver perfil en Instagram</span></div></div>
         <div class="acts"><span class="f">Seguir</span><span>Mensaje</span></div>
         <div class="tabs"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M9 3v18M15 3v18M3 9h18M3 15h18"/></svg></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M3 8h18M8 3l3 5M14 3l3 5"/><path d="M10 11.5v5l4.5-2.5z" fill="currentColor"/></svg></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="12" cy="10" r="3"/><path d="M6.5 19c1.2-2.6 3.2-4 5.5-4s4.3 1.4 5.5 4"/></svg></span></div>
-        <div class="grid"><img src="/enero/ig/jg1.jpg" alt="" loading="lazy" width="160" height="213"><img src="/enero/ig/jg2c.jpg" alt="" loading="lazy" width="160" height="213"><img src="/enero/ig/jg3.jpg" alt="" loading="lazy" width="160" height="213"></div>
+        <div class="grid"><img src="/enero/ig/g-jg1.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><img src="/enero/ig/g-jg2c.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><img src="/enero/ig/g-jg3.webp" alt="" loading="lazy" decoding="async" width="240" height="320"></div>
       </a>
       <a class="ig" href="https://www.instagram.com/alber.thor/" target="_blank" rel="noopener" aria-label="Ver el perfil de alber.thor en Instagram">
         <div class="bar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg><span>alber.thor</span><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg></div>
         <div class="top"><span class="ring"><img src="/enero/ig/av-alber.thor.jpg" alt="" loading="lazy" width="78" height="78"></span><div class="who"><b>alber.thor</b><span>ver perfil en Instagram</span></div></div>
         <div class="acts"><span class="f">Seguir</span><span>Mensaje</span></div>
         <div class="tabs"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M9 3v18M15 3v18M3 9h18M3 15h18"/></svg></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M3 8h18M8 3l3 5M14 3l3 5"/><path d="M10 11.5v5l4.5-2.5z" fill="currentColor"/></svg></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="12" cy="10" r="3"/><path d="M6.5 19c1.2-2.6 3.2-4 5.5-4s4.3 1.4 5.5 4"/></svg></span></div>
-        <div class="grid"><img src="/enero/ig/at1.jpg" alt="" loading="lazy" width="160" height="213"><img src="/enero/ig/at2.jpg" alt="" loading="lazy" width="160" height="213"><img src="/enero/ig/at3.jpg" alt="" loading="lazy" width="160" height="213"></div>
+        <div class="grid"><img src="/enero/ig/g-at1.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><img src="/enero/ig/g-at2.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><img src="/enero/ig/g-at3.webp" alt="" loading="lazy" decoding="async" width="240" height="320"></div>
       </a>
       <a class="ig" href="https://www.instagram.com/brianzaballxs/" target="_blank" rel="noopener" aria-label="Ver el perfil de brianzaballxs en Instagram">
         <div class="bar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg><span>brianzaballxs</span><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg></div>
         <div class="top"><span class="ring"><img src="/enero/ig/av-brianzaballxs.jpg" alt="" loading="lazy" width="78" height="78"></span><div class="who"><b>brianzaballxs</b><span>ver perfil en Instagram</span></div></div>
         <div class="acts"><span class="f">Seguir</span><span>Mensaje</span></div>
         <div class="tabs"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M9 3v18M15 3v18M3 9h18M3 15h18"/></svg></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M3 8h18M8 3l3 5M14 3l3 5"/><path d="M10 11.5v5l4.5-2.5z" fill="currentColor"/></svg></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="12" cy="10" r="3"/><path d="M6.5 19c1.2-2.6 3.2-4 5.5-4s4.3 1.4 5.5 4"/></svg></span></div>
-        <div class="grid"><img src="/enero/ig/bz2.jpg" alt="" loading="lazy" width="160" height="213"><img src="/enero/ig/bz3.jpg" alt="" loading="lazy" width="160" height="213"><img src="/enero/ig/bz1c.jpg" alt="" loading="lazy" width="160" height="213"></div>
+        <div class="grid"><img src="/enero/ig/g-bz2.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><img src="/enero/ig/g-bz3.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><img src="/enero/ig/g-bz1c.webp" alt="" loading="lazy" decoding="async" width="240" height="320"></div>
       </a>
       <a class="ig" href="https://www.instagram.com/flex4lifee/" target="_blank" rel="noopener" aria-label="Ver el perfil de flex4lifee en Instagram">
         <div class="bar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg><span>flex4lifee</span><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg></div>
         <div class="top"><span class="ring"><img src="/enero/ig/av-flex4lifee.jpg" alt="" loading="lazy" width="78" height="78"></span><div class="who"><b>flex4lifee</b><span>ver perfil en Instagram</span></div></div>
         <div class="acts"><span class="f">Seguir</span><span>Mensaje</span></div>
         <div class="tabs"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M9 3v18M15 3v18M3 9h18M3 15h18"/></svg></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M3 8h18M8 3l3 5M14 3l3 5"/><path d="M10 11.5v5l4.5-2.5z" fill="currentColor"/></svg></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="12" cy="10" r="3"/><path d="M6.5 19c1.2-2.6 3.2-4 5.5-4s4.3 1.4 5.5 4"/></svg></span></div>
-        <div class="grid"><img src="/enero/ig/fl2.jpg" alt="" loading="lazy" width="160" height="213"><img src="/enero/ig/fl3.jpg" alt="" loading="lazy" width="160" height="213"><img src="/enero/ig/fl1c.jpg" alt="" loading="lazy" width="160" height="213"></div>
+        <div class="grid"><img src="/enero/ig/g-fl2.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><img src="/enero/ig/g-fl3.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><img src="/enero/ig/g-fl1c.webp" alt="" loading="lazy" decoding="async" width="240" height="320"></div>
       </a>
       <a class="ig" href="https://www.instagram.com/razovitornutricoach/" target="_blank" rel="noopener" aria-label="Ver el perfil de razovitornutricoach en Instagram">
         <div class="bar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg><span>razovitornutricoach</span><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg></div>
         <div class="top"><span class="ring"><img src="/enero/ig/av-razovitornutricoach.jpg" alt="" loading="lazy" width="78" height="78"></span><div class="who"><b>razovitornutricoach</b><span>ver perfil en Instagram</span></div></div>
         <div class="acts"><span class="f">Seguir</span><span>Mensaje</span></div>
         <div class="tabs"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="1"/><path d="M9 3v18M15 3v18M3 9h18M3 15h18"/></svg></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M3 8h18M8 3l3 5M14 3l3 5"/><path d="M10 11.5v5l4.5-2.5z" fill="currentColor"/></svg></span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="12" cy="10" r="3"/><path d="M6.5 19c1.2-2.6 3.2-4 5.5-4s4.3 1.4 5.5 4"/></svg></span></div>
-        <div class="grid"><img src="/enero/ig/rz2.jpg" alt="" loading="lazy" width="160" height="213"><img src="/enero/ig/rz3.jpg" alt="" loading="lazy" width="160" height="213"><img src="/enero/ig/rz1c.jpg" alt="" loading="lazy" width="160" height="213"></div>
+        <div class="grid"><img src="/enero/ig/g-rz2.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><img src="/enero/ig/g-rz3.webp" alt="" loading="lazy" decoding="async" width="240" height="320"><img src="/enero/ig/g-rz1c.webp" alt="" loading="lazy" decoding="async" width="240" height="320"></div>
       </a>
     </div>
+    <div class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
   </div>
 </div></section>
 
 <section class="two" id="como">
-  <video muted loop playsinline preload="none" class="js-lazyvid" data-src="https://dhhlvt4j8kklwk3i.public.blob.vercel-storage.com/formatos/bts/bts-set-3.mp4" poster="/enero/img/set-3.webp" aria-hidden="true"></video>
+  <img class="bgimg" src="/enero/img/set-3.webp" srcset="/enero/img/set-3-s.webp 360w, /enero/img/set-3.webp 720w" sizes="100vw" alt="" loading="lazy" decoding="async" width="720" height="1280" aria-hidden="true">
+  <video muted loop playsinline preload="none" class="js-lazyvid" data-src="https://dhhlvt4j8kklwk3i.public.blob.vercel-storage.com/formatos/bts/bts-set-3.mp4" aria-hidden="true"></video>
   <div class="w">
     <div class="lbl meta"><span class="n">02</span> cómo funciona</div>
     <div class="rv">
       <div class="big num"><span>2</span><sup>h</sup></div>
       <h2>para grabar enero <em>y&nbsp;los meses siguientes.</em></h2>
     </div>
-    <ol class="steps rv">
-      <li><span class="meta">01</span><b>el guion lo escribo yo</b><small>sé qué decir para que te escriban</small></li>
-      <li><span class="meta">02</span><b>vienes y grabas</b><small>luz, cámara, sonido y teleprompter montados</small></li>
-      <li><span class="meta">03</span><b>te lo entrego editado</b><small>listo para publicar el 1 de enero</small></li>
+    <ol class="steps">
+      <li class="rv"><span class="meta">01</span><b>el guion lo escribo yo</b><small>sé qué decir para que te escriban</small></li>
+      <li class="rv"><span class="meta">02</span><b>vienes y grabas</b><small>luz, cámara, sonido y teleprompter montados</small></li>
+      <li class="rv"><span class="meta">03</span><b>te lo entrego editado</b><small>listo para publicar el 1 de enero</small></li>
     </ol>
     <p class="close rv">tú solo te centras en <em>cerrar clientes.</em></p>
   </div>
@@ -383,12 +409,12 @@ html.pv .rv{opacity:1!important;transform:none!important;transition:none}
   <div class="lbl meta"><span class="n">04</span> resultados</div>
   <h2 class="h2 rv">así sale <em>del estudio</em></h2>
   <div class="wall">
-    <div class="v rv"><video muted loop playsinline preload="none" data-src="https://dhhlvt4j8kklwk3i.public.blob.vercel-storage.com/formatos/resultados/resultado-reel-1.mp4" poster="https://dhhlvt4j8kklwk3i.public.blob.vercel-storage.com/formatos/resultados/resultado-reel-1-poster.jpg" aria-hidden="true"></video></div>
-    <div class="v rv"><video muted loop playsinline preload="none" data-src="https://dhhlvt4j8kklwk3i.public.blob.vercel-storage.com/formatos/resultados/resultado-reel-6.mp4" poster="https://dhhlvt4j8kklwk3i.public.blob.vercel-storage.com/formatos/resultados/resultado-reel-6-poster.jpg" aria-hidden="true"></video></div>
-    <div class="v rv"><video muted loop playsinline preload="none" data-src="https://dhhlvt4j8kklwk3i.public.blob.vercel-storage.com/formatos/resultados/resultado-reel-5.mp4" poster="https://dhhlvt4j8kklwk3i.public.blob.vercel-storage.com/formatos/resultados/resultado-reel-5-poster.jpg" aria-hidden="true"></video></div>
-    <div class="v rv"><video muted loop playsinline preload="none" data-src="https://dhhlvt4j8kklwk3i.public.blob.vercel-storage.com/formatos/resultados/resultado-reel-7.mp4" poster="https://dhhlvt4j8kklwk3i.public.blob.vercel-storage.com/formatos/resultados/resultado-reel-7-poster.jpg" aria-hidden="true"></video></div>
-    <div class="v rv"><video muted loop playsinline preload="none" data-src="https://dhhlvt4j8kklwk3i.public.blob.vercel-storage.com/formatos/resultados/resultado-vertical-ad-1.mp4" poster="https://dhhlvt4j8kklwk3i.public.blob.vercel-storage.com/formatos/resultados/resultado-vertical-ad-1-poster.jpg" aria-hidden="true"></video></div>
-    <div class="v rv"><video muted loop playsinline preload="none" data-src="https://dhhlvt4j8kklwk3i.public.blob.vercel-storage.com/formatos/resultados/resultado-reel-3.mp4" poster="https://dhhlvt4j8kklwk3i.public.blob.vercel-storage.com/formatos/resultados/resultado-reel-3-poster.jpg" aria-hidden="true"></video></div>
+    <div class="v rv"><img src="/enero/media/res-reel-1.webp" alt="" loading="lazy" decoding="async" width="432" height="768"><video muted loop playsinline preload="none" data-src="/enero/media/res-reel-1.mp4" aria-hidden="true"></video></div>
+    <div class="v rv"><img src="/enero/media/res-reel-6.webp" alt="" loading="lazy" decoding="async" width="432" height="768"><video muted loop playsinline preload="none" data-src="/enero/media/res-reel-6.mp4" aria-hidden="true"></video></div>
+    <div class="v rv"><img src="/enero/media/res-reel-5.webp" alt="" loading="lazy" decoding="async" width="432" height="768"><video muted loop playsinline preload="none" data-src="/enero/media/res-reel-5.mp4" aria-hidden="true"></video></div>
+    <div class="v rv"><img src="/enero/media/res-reel-7.webp" alt="" loading="lazy" decoding="async" width="432" height="768"><video muted loop playsinline preload="none" data-src="/enero/media/res-reel-7.mp4" aria-hidden="true"></video></div>
+    <div class="v rv"><img src="/enero/media/res-vertical-ad-1.webp" alt="" loading="lazy" decoding="async" width="432" height="768"><video muted loop playsinline preload="none" data-src="/enero/media/res-vertical-ad-1.mp4" aria-hidden="true"></video></div>
+    <div class="v rv"><img src="/enero/media/res-reel-3.webp" alt="" loading="lazy" decoding="async" width="432" height="768"><video muted loop playsinline preload="none" data-src="/enero/media/res-reel-3.mp4" aria-hidden="true"></video></div>
   </div>
 </div></section>
 
@@ -396,10 +422,10 @@ html.pv .rv{opacity:1!important;transform:none!important;transition:none}
   <div class="w"><div class="lbl meta"><span class="n">05</span> el estudio</div></div>
   <div class="strips" aria-hidden="true">
     <div class="strip">
-      <img src="/enero/img/foto-3.webp" alt="" loading="lazy" style="--ar:4/3"><img src="/enero/img/set-6.webp" alt="" loading="lazy" style="--ar:9/16"><img src="/enero/img/dron-1.webp" alt="" loading="lazy" style="--ar:16/9"><img src="/enero/img/set-9.webp" alt="" loading="lazy" style="--ar:16/9"><img src="/enero/img/set-5.webp" alt="" loading="lazy" style="--ar:9/16"><img src="/enero/img/foto-1.webp" alt="" loading="lazy" style="--ar:4/3"><img src="/enero/img/set-2.webp" alt="" loading="lazy" style="--ar:9/16"><img src="/enero/img/foto-3.webp" alt="" loading="lazy" style="--ar:4/3"><img src="/enero/img/set-6.webp" alt="" loading="lazy" style="--ar:9/16"><img src="/enero/img/dron-1.webp" alt="" loading="lazy" style="--ar:16/9"><img src="/enero/img/set-9.webp" alt="" loading="lazy" style="--ar:16/9"><img src="/enero/img/set-5.webp" alt="" loading="lazy" style="--ar:9/16"><img src="/enero/img/foto-1.webp" alt="" loading="lazy" style="--ar:4/3"><img src="/enero/img/set-2.webp" alt="" loading="lazy" style="--ar:9/16">
+      <img src="/enero/img/foto-3.webp" srcset="/enero/img/foto-3-s.webp 600w, /enero/img/foto-3.webp 1200w" sizes="(min-width:900px) 560px, 300px" alt="" loading="lazy" decoding="async" width="1200" height="900" style="--ar:4/3"><img src="/enero/img/set-6.webp" srcset="/enero/img/set-6-s.webp 360w, /enero/img/set-6.webp 720w" sizes="(min-width:900px) 240px, 130px" alt="" loading="lazy" decoding="async" width="720" height="1280" style="--ar:9/16"><img src="/enero/img/dron-1.webp" srcset="/enero/img/dron-1-s.webp 640w, /enero/img/dron-1.webp 1280w" sizes="(min-width:900px) 750px, 400px" alt="" loading="lazy" decoding="async" width="1280" height="720" style="--ar:16/9"><img src="/enero/img/set-9.webp" srcset="/enero/img/set-9-s.webp 640w, /enero/img/set-9.webp 1280w" sizes="(min-width:900px) 750px, 400px" alt="" loading="lazy" decoding="async" width="1280" height="720" style="--ar:16/9"><img src="/enero/img/set-5.webp" srcset="/enero/img/set-5-s.webp 360w, /enero/img/set-5.webp 720w" sizes="(min-width:900px) 240px, 130px" alt="" loading="lazy" decoding="async" width="720" height="1280" style="--ar:9/16"><img src="/enero/img/foto-1.webp" srcset="/enero/img/foto-1-s.webp 600w, /enero/img/foto-1.webp 1200w" sizes="(min-width:900px) 560px, 300px" alt="" loading="lazy" decoding="async" width="1200" height="900" style="--ar:4/3"><img src="/enero/img/set-2.webp" srcset="/enero/img/set-2-s.webp 360w, /enero/img/set-2.webp 720w" sizes="(min-width:900px) 240px, 130px" alt="" loading="lazy" decoding="async" width="720" height="1280" style="--ar:9/16"><img src="/enero/img/foto-3.webp" srcset="/enero/img/foto-3-s.webp 600w, /enero/img/foto-3.webp 1200w" sizes="(min-width:900px) 560px, 300px" alt="" loading="lazy" decoding="async" width="1200" height="900" style="--ar:4/3"><img src="/enero/img/set-6.webp" srcset="/enero/img/set-6-s.webp 360w, /enero/img/set-6.webp 720w" sizes="(min-width:900px) 240px, 130px" alt="" loading="lazy" decoding="async" width="720" height="1280" style="--ar:9/16"><img src="/enero/img/dron-1.webp" srcset="/enero/img/dron-1-s.webp 640w, /enero/img/dron-1.webp 1280w" sizes="(min-width:900px) 750px, 400px" alt="" loading="lazy" decoding="async" width="1280" height="720" style="--ar:16/9"><img src="/enero/img/set-9.webp" srcset="/enero/img/set-9-s.webp 640w, /enero/img/set-9.webp 1280w" sizes="(min-width:900px) 750px, 400px" alt="" loading="lazy" decoding="async" width="1280" height="720" style="--ar:16/9"><img src="/enero/img/set-5.webp" srcset="/enero/img/set-5-s.webp 360w, /enero/img/set-5.webp 720w" sizes="(min-width:900px) 240px, 130px" alt="" loading="lazy" decoding="async" width="720" height="1280" style="--ar:9/16"><img src="/enero/img/foto-1.webp" srcset="/enero/img/foto-1-s.webp 600w, /enero/img/foto-1.webp 1200w" sizes="(min-width:900px) 560px, 300px" alt="" loading="lazy" decoding="async" width="1200" height="900" style="--ar:4/3"><img src="/enero/img/set-2.webp" srcset="/enero/img/set-2-s.webp 360w, /enero/img/set-2.webp 720w" sizes="(min-width:900px) 240px, 130px" alt="" loading="lazy" decoding="async" width="720" height="1280" style="--ar:9/16">
     </div>
     <div class="strip r">
-      <img src="/enero/img/set-4.webp" alt="" loading="lazy" style="--ar:9/16"><img src="/enero/img/set-7.webp" alt="" loading="lazy" style="--ar:16/9"><img src="/enero/img/dron-2.webp" alt="" loading="lazy" style="--ar:9/16"><img src="/enero/img/set-8.webp" alt="" loading="lazy" style="--ar:9/16"><img src="/enero/img/set-3.webp" alt="" loading="lazy" style="--ar:9/16"><img src="/enero/img/dron-3.webp" alt="" loading="lazy" style="--ar:9/16"><img src="/enero/img/set-4.webp" alt="" loading="lazy" style="--ar:9/16"><img src="/enero/img/set-7.webp" alt="" loading="lazy" style="--ar:16/9"><img src="/enero/img/dron-2.webp" alt="" loading="lazy" style="--ar:9/16"><img src="/enero/img/set-8.webp" alt="" loading="lazy" style="--ar:9/16"><img src="/enero/img/set-3.webp" alt="" loading="lazy" style="--ar:9/16"><img src="/enero/img/dron-3.webp" alt="" loading="lazy" style="--ar:9/16">
+      <img src="/enero/img/set-4.webp" srcset="/enero/img/set-4-s.webp 360w, /enero/img/set-4.webp 720w" sizes="(min-width:900px) 240px, 130px" alt="" loading="lazy" decoding="async" width="720" height="1280" style="--ar:9/16"><img src="/enero/img/set-7.webp" srcset="/enero/img/set-7-s.webp 640w, /enero/img/set-7.webp 1280w" sizes="(min-width:900px) 750px, 400px" alt="" loading="lazy" decoding="async" width="1280" height="720" style="--ar:16/9"><img src="/enero/img/dron-2.webp" srcset="/enero/img/dron-2-s.webp 360w, /enero/img/dron-2.webp 720w" sizes="(min-width:900px) 240px, 130px" alt="" loading="lazy" decoding="async" width="720" height="1280" style="--ar:9/16"><img src="/enero/img/set-8.webp" srcset="/enero/img/set-8-s.webp 360w, /enero/img/set-8.webp 720w" sizes="(min-width:900px) 240px, 130px" alt="" loading="lazy" decoding="async" width="720" height="1280" style="--ar:9/16"><img src="/enero/img/set-3.webp" srcset="/enero/img/set-3-s.webp 360w, /enero/img/set-3.webp 720w" sizes="(min-width:900px) 240px, 130px" alt="" loading="lazy" decoding="async" width="720" height="1280" style="--ar:9/16"><img src="/enero/img/dron-3.webp" srcset="/enero/img/dron-3-s.webp 360w, /enero/img/dron-3.webp 720w" sizes="(min-width:900px) 240px, 130px" alt="" loading="lazy" decoding="async" width="720" height="1280" style="--ar:9/16"><img src="/enero/img/set-4.webp" srcset="/enero/img/set-4-s.webp 360w, /enero/img/set-4.webp 720w" sizes="(min-width:900px) 240px, 130px" alt="" loading="lazy" decoding="async" width="720" height="1280" style="--ar:9/16"><img src="/enero/img/set-7.webp" srcset="/enero/img/set-7-s.webp 640w, /enero/img/set-7.webp 1280w" sizes="(min-width:900px) 750px, 400px" alt="" loading="lazy" decoding="async" width="1280" height="720" style="--ar:16/9"><img src="/enero/img/dron-2.webp" srcset="/enero/img/dron-2-s.webp 360w, /enero/img/dron-2.webp 720w" sizes="(min-width:900px) 240px, 130px" alt="" loading="lazy" decoding="async" width="720" height="1280" style="--ar:9/16"><img src="/enero/img/set-8.webp" srcset="/enero/img/set-8-s.webp 360w, /enero/img/set-8.webp 720w" sizes="(min-width:900px) 240px, 130px" alt="" loading="lazy" decoding="async" width="720" height="1280" style="--ar:9/16"><img src="/enero/img/set-3.webp" srcset="/enero/img/set-3-s.webp 360w, /enero/img/set-3.webp 720w" sizes="(min-width:900px) 240px, 130px" alt="" loading="lazy" decoding="async" width="720" height="1280" style="--ar:9/16"><img src="/enero/img/dron-3.webp" srcset="/enero/img/dron-3-s.webp 360w, /enero/img/dron-3.webp 720w" sizes="(min-width:900px) 240px, 130px" alt="" loading="lazy" decoding="async" width="720" height="1280" style="--ar:9/16">
     </div>
   </div>
   <div class="w addr">
@@ -415,18 +441,18 @@ html.pv .rv{opacity:1!important;transform:none!important;transition:none}
 
 <section class="sec" id="incluye" style="padding-top:0"><div class="w">
   <div class="lbl meta"><span class="n">06</span> qué incluye</div>
-  <ul class="inc rv">
-    <li><span class="meta">01</span>guion y estrategia</li>
-    <li><span class="meta">02</span>dirección en el plató</li>
-    <li><span class="meta">03</span>teleprompter</li>
-    <li><span class="meta">04</span>luz, cámara y sonido</li>
-    <li><span class="meta">05</span>edición y subtítulos</li>
-    <li><span class="meta">06</span>anuncios y orgánico</li>
+  <ul class="inc">
+    <li class="rv"><span class="meta">01</span>guion y estrategia</li>
+    <li class="rv"><span class="meta">02</span>dirección en el plató</li>
+    <li class="rv"><span class="meta">03</span>teleprompter</li>
+    <li class="rv"><span class="meta">04</span>luz, cámara y sonido</li>
+    <li class="rv"><span class="meta">05</span>edición y subtítulos</li>
+    <li class="rv"><span class="meta">06</span>anuncios y orgánico</li>
   </ul>
 </div></section>
 
 <section class="fin" id="reservar">
-  <img src="/enero/img/set-8.webp" alt="" loading="lazy" aria-hidden="true">
+  <img src="/enero/img/set-8.webp" alt="" loading="lazy" decoding="async" width="720" height="1280" aria-hidden="true">
   <div class="w rv">
     <span class="meta">reserva</span>
     <div class="big num"><span>10</span></div>
@@ -450,22 +476,96 @@ html.pv .rv{opacity:1!important;transform:none!important;transition:none}
 (()=>{
 if(location.hash==='#preview')document.documentElement.classList.add('pv');
 const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const cn=navigator.connection||{};const slow=!!cn.saveData||/2g|3g/.test(cn.effectiveType||'');
 const nav=document.querySelector('.nav'),fab=document.querySelector('.fab'),hero=document.querySelector('.hero'),fin=document.querySelector('.fin');
 let heroOut=false,finIn=false;const upd=()=>fab.classList.toggle('on',heroOut&&!finIn);
 new IntersectionObserver(([e])=>{heroOut=!e.isIntersecting;upd()},{threshold:.15}).observe(hero);
 new IntersectionObserver(([e])=>{finIn=e.isIntersecting;upd()},{threshold:.3}).observe(fin);
-addEventListener('scroll',()=>nav.classList.toggle('solid',scrollY>40),{passive:true});
+let navS=false;addEventListener('scroll',()=>{const s=scrollY>40;if(s!==navS){navS=s;nav.classList.toggle('solid',s)}},{passive:true});
+/* entradas: escalonado entre hermanos */
+document.querySelectorAll('.rv').forEach(el=>{const sib=[...el.parentElement.children].filter(c=>c.classList.contains('rv'));if(sib.length>1)el.style.setProperty('--i',Math.min(sib.indexOf(el),5))});
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -6% 0px'});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
-const vio=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){if(!v.src&&v.dataset.src)v.src=v.dataset.src;if(!rm)v.play().catch(()=>{})}else v.pause()}),{threshold:.2,rootMargin:'120px 0px'});
+/* vídeos: solo se cargan cerca del viewport, se pausan fuera */
+const onPlay=v=>v.addEventListener('playing',()=>v.classList.add('on'),{once:true});
+const hv=hero.querySelector('video');
+const vio=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){if(rm||slow)return;if(!v.src&&v.dataset.src){onPlay(v);v.src=v.dataset.src}if(v.src)v.play().catch(()=>{})}else if(v.src)v.pause()}),{threshold:.25,rootMargin:'100px 0px'});
 document.querySelectorAll('.wall video,.js-lazyvid').forEach(v=>vio.observe(v));
+if(!rm&&!slow){const go=()=>{hv.dataset.src=matchMedia('(max-aspect-ratio: 1/1)').matches?hv.dataset.m:hv.dataset.d;vio.unobserve(hv);vio.observe(hv)};
+ const later=()=>('requestIdleCallback'in window?requestIdleCallback(go,{timeout:1200}):setTimeout(go,300));
+ document.readyState==='complete'?later():addEventListener('load',later,{once:true})}
+/* marquees y tiras: pausa fuera de pantalla */
+const pio=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('paused',!e.isIntersecting)),{rootMargin:'80px 0px'});
+document.querySelectorAll('.mq,.strips').forEach(el=>pio.observe(el));
 /* contador */
 const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);const el=e.target,to=+el.dataset.to;if(rm)return;let s=null;const d=1400;el.textContent='0';const f=t=>{s??=t;const p=Math.min((t-s)/d,1);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)}),{threshold:.5});
 document.querySelectorAll('.js-count').forEach(el=>cio.observe(el));
-/* raíl */
-const rail=document.getElementById('rail');const step=()=>rail.querySelector('.ig').offsetWidth+14;
-document.querySelector('.js-prev').onclick=()=>rail.scrollBy({left:-step(),behavior:'smooth'});
-document.querySelector('.js-next').onclick=()=>rail.scrollBy({left:step(),behavior:'smooth'});
+
+/* ===== raíl de perfiles con perspectiva 3D ===== */
+const wrap=document.querySelector('.igwrap'),rail=document.getElementById('rail'),cards=[...rail.querySelectorAll('.ig')],dots=[...document.querySelectorAll('.dots i')];
+const center=i=>{const c=cards[i];return c.offsetLeft+c.offsetWidth/2-rail.clientWidth/2};
+const goTo=(i,smooth=true)=>{i=Math.max(0,Math.min(cards.length-1,i));rail.scrollTo({left:center(i),behavior:smooth&&!rm?'smooth':'auto'})};
+let cur=0;
+const nearest=()=>{const x=rail.scrollLeft;let b=0,bd=1e9;cards.forEach((c,i)=>{const d=Math.abs(center(i)-x);if(d<bd){bd=d;b=i}});return b};
+document.querySelector('.js-prev').onclick=()=>goTo(nearest()-1);
+document.querySelector('.js-next').onclick=()=>goTo(nearest()+1);
+rail.addEventListener('keydown',e=>{if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;const i=cards.indexOf(document.activeElement);if(i<0)return;e.preventDefault();const n=cards[Math.max(0,Math.min(cards.length-1,i+(e.key==='ArrowRight'?1:-1)))];n.focus({preventScroll:true});goTo(cards.indexOf(n))});
+rail.addEventListener('focusin',e=>{const i=cards.indexOf(e.target);if(i>=0)goTo(i)});
+if(!rm){
+ document.documentElement.classList.add('r3d');
+ cards.forEach(c=>{c.insertAdjacentHTML('beforeend','<span class="dm" aria-hidden="true"></span><span class="gl" aria-hidden="true"></span>')});
+ const dm=cards.map(c=>c.querySelector('.dm')),gl=cards.map(c=>c.querySelector('.gl'));
+ let W=0,G=0,cx=[];const measure=()=>{W=cards[0].offsetWidth;G=(cards[1].offsetLeft-cards[0].offsetLeft)||W;cx=cards.map(c=>c.offsetLeft+c.offsetWidth/2)};
+ let tiltX=0,tiltY=0,tx=0,ty=0,enter=0,vis=false,raf=0;
+ const clamp=(v,a,b)=>v<a?a:v>b?b:v;
+ const frame=()=>{raf=0;
+  const r=wrap.getBoundingClientRect(),vh=innerHeight;
+  // progreso de entrada de la sección (0 = asomando por abajo, 1 = centrada)
+  const target=clamp((vh-r.top)/(vh*.75),0,1);enter+=(target-enter)*.18;
+  tiltX+=(tx-tiltX)*.12;tiltY+=(ty-tiltY)*.12;
+  const mid=rail.scrollLeft+rail.clientWidth/2,e=1-enter,ease=e*e;
+  let ci=0,cb=1e9;
+  for(let i=0;i<cards.length;i++){
+   const d=(cx[i]-mid)/G,a=Math.abs(d),dc=clamp(d,-1.6,1.6),ac=Math.abs(dc);
+   if(a<cb){cb=a;ci=i}
+   const ry=dc*34+tiltY*(1-Math.min(a,1)*.5);
+   const rx=ease*22+tiltX;
+   const tz=-ac*150-ease*260;
+   const sx=-Math.sign(d)*(Math.min(a,1)*.16+clamp(a-1,0,1.5)*.34)*W;
+   const sy=ease*(60+a*40);
+   cards[i].style.transform=`perspective(1100px) translate3d(${sx.toFixed(1)}px,${sy.toFixed(1)}px,${tz.toFixed(1)}px) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg)`;
+   cards[i].style.zIndex=10-Math.round(a);
+   dm[i].style.opacity=Math.min(ac*.42,.62).toFixed(3);
+   gl[i].style.opacity=(1-Math.min(a,1)).toFixed(3);
+   gl[i].style.transform=`translate3d(${(-d*60-tiltY*4).toFixed(1)}%,0,0)`;
+  }
+  if(ci!==cur){cards[cur].classList.remove('c');cards[ci].classList.add('c');dots[cur]&&dots[cur].classList.remove('on');dots[ci]&&dots[ci].classList.add('on');cur=ci}
+  if(vis&&(Math.abs(target-enter)>.002||Math.abs(tx-tiltX)>.02||Math.abs(ty-tiltY)>.02))kick();
+ };
+ const kick=()=>{if(!raf)raf=requestAnimationFrame(frame)};
+ measure();cards[0].classList.add('c');dots[0]&&dots[0].classList.add('on');
+ // arranca en la 2ª tarjeta (móvil) o en la del medio (escritorio) para que se vea que hay más a cada lado
+ rail.scrollLeft=center(innerWidth>=900?2:1);
+ frame();
+ new IntersectionObserver(([e])=>{vis=e.isIntersecting;if(vis)kick()},{rootMargin:'200px 0px'}).observe(wrap);
+ rail.addEventListener('scroll',kick,{passive:true});
+ addEventListener('scroll',()=>{if(vis)kick()},{passive:true});
+ addEventListener('resize',()=>{measure();kick()});
+ // inclinación con el ratón (escritorio)
+ wrap.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const r=wrap.getBoundingClientRect();ty=((e.clientX-r.left)/r.width-.5)*10;tx=-((e.clientY-r.top)/r.height-.5)*8;kick()});
+ wrap.addEventListener('pointerleave',()=>{tx=ty=0;kick()});
+ // inclinación del móvil (Android; en iOS haría falta pedir permiso, no lo pedimos)
+ if(typeof DeviceOrientationEvent!=='undefined'&&typeof DeviceOrientationEvent.requestPermission!=='function'&&matchMedia('(hover:none)').matches){
+  let g0=null;addEventListener('deviceorientation',e=>{if(!vis||e.gamma==null)return;g0??=e.gamma;ty=clamp(e.gamma-g0,-20,20)*.3;kick()},{passive:true});
+ }
+ // arrastrar con el ratón
+ let down=null,moved=false;
+ rail.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'||e.button!==0)return;down={x:e.clientX,s:rail.scrollLeft};moved=false});
+ addEventListener('pointermove',e=>{if(!down)return;const dx=e.clientX-down.x;if(!moved&&Math.abs(dx)>6){moved=true;rail.classList.add('drag')}if(moved)rail.scrollLeft=down.s-dx});
+ addEventListener('pointerup',()=>{if(!down)return;down=null;if(moved){rail.classList.remove('drag');goTo(nearest())}});
+ rail.addEventListener('click',e=>{if(moved){e.preventDefault();moved=false}},true);
+ rail.addEventListener('dragstart',e=>e.preventDefault());
+}
 })();
 </script>
 </body>
