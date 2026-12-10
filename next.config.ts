@@ -42,7 +42,7 @@ const nextConfig: NextConfig = {
   // dependa de firebasestorage.googleapis.com.
   // /podcast: sublanding del servicio «C(R)EO para empresas» (HTML estático en public/podcast, generado desde CEO_O_ESO_CREO/landing/src/build.py).
   async rewrites() {
-    return { beforeFiles: [{ source: "/podcast", destination: "/podcast/index.html" }] };
+    return { beforeFiles: [{ source: "/podcast", destination: "/podcast/index.html" }, { source: "/enero", destination: "/enero/index.html" }] };
   },
   async headers() {
     return [
