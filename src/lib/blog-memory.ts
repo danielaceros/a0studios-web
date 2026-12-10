@@ -1303,6 +1303,14 @@ export const blogMemory: BlogMemoryEntry[] = [
     status: "published",
     notes: "Auto-generado por blog-auto-a0studios. SC: sin datos (invalid_grant en API), fallback evergreen vertical (listas prioridad 1/2 y rotación agotadas; nuevo sector joyerías y marcas de joyería). Imágenes Unsplash (Brooks Leibee, Tahlia Doyle).",
   },
+  {
+    slug: "grabar-contenido-estudios-yoga-pilates-madrid",
+    keyword: "grabar contenido para estudios de yoga y pilates en madrid",
+    intent: "informacional",
+    createdAt: "2026-12-10",
+    status: "published",
+    notes: "Auto-generado por blog-auto-a0studios. SC: sin datos (invalid_grant en API), fallback evergreen vertical (listas prioridad 1/2 y rotación agotadas; nuevo sector estudios de yoga y pilates). Imágenes Unsplash (Alex Shaw, Roxana Popovici).",
+  },
 ];
 
 export function findSimilarTopic(term: string) {
