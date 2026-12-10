@@ -136,6 +136,6 @@ export const config = {
     // Todo salvo: internals de Next, API, y cualquier ruta con extensión
     // (sitemap.xml, robots.txt, favicon.ico, llms.txt, imágenes de public/…).
     // /podcast: sublanding estática del servicio C(R)EO para empresas (public/podcast, sin i18n).
-    "/((?!_next|_vercel|api|podcast|.*\\..*).*)",
+    "/((?!_next|_vercel|api|podcast|enero|.*\\..*).*)",
   ],
 }
