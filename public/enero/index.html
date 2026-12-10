@@ -158,6 +158,10 @@ p{text-wrap:pretty}
 .r3d .rail.drag{scroll-snap-type:none;cursor:grabbing}
 .r3d .rail.drag .ig{pointer-events:none}
 @media (min-width:900px){.r3d .ig{flex-basis:320px}.r3d .rail{padding-inline:calc(50% + var(--pad) - 160px);cursor:grab}}
+@media (min-width:900px) and (max-height:820px){.hero h1{font-size:clamp(52px,min(14.2vw,15.5vh),130px)}}
+@media (min-width:1500px){.r3d .rail{-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent)}}
+.ig:focus-visible{outline-offset:-4px}
+.cnt,.n{font-variant-numeric:tabular-nums}
 .dots{display:none;justify-content:center;gap:8px;margin-top:4px}
 .r3d .dots{display:flex}
 .dots i{width:6px;height:6px;border-radius:3px;background:var(--line2);transition:width .4s var(--ease),background .4s}
