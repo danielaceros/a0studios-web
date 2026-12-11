@@ -7009,4 +7009,146 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       }
     ],
   },
+  "grabar-contenido-musicos-artistas-madrid": {
+    title: "Recording Content for Musicians and Artists in Madrid: How to Prepare the Session",
+    description:
+      "How to record content as a musician or artist in a Madrid studio: which pieces to shoot, how to cut clips from your music and how to prepare ads to fill a venue.",
+    readingTime: "5 min read",
+    category: "Guide",
+    tags: ["musicians", "artists", "Madrid studio", "organic content", "ads", "personal brand"],
+    keyword: "video content for musicians madrid",
+    excerpt:
+      "An artist competes on presence as much as on music. What to record in one Madrid session to leave with an intro, social clips and an ad that sells tickets.",
+    seoTitle: "Video Content for Musicians and Artists in Madrid",
+    metaDescription:
+      "Video content for musicians and artists in Madrid: which pieces to record in a 3-hour session, how to cut clips from your music and prepare ads.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        type: "paragraph",
+        text: "If you are a musician or artist and want to record content in Madrid, the best-working format is a 3-hour session with three pieces: a 1 to 2 minute intro video, 10 to 12 vertical clips of 15 to 45 seconds and one short ad to sell tickets or streams. One morning gives you a month of social content and a piece ready to test on Meta Ads.",
+      },
+      {
+        type: "paragraph",
+        text: "At A0Studios, at Ronda de Atocha 16, 7th floor, we don't record the album or the live show: we record the part that makes you sell. Our team directs the session with an advertising mindset, with judgement on what stops the scroll and what gets people to buy a ticket, not just an aesthetic eye.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-musicos-artistas-madrid/hero.webp",
+        alt: "Condenser microphone with a blurred background in a studio",
+        width: 1920,
+        height: 1280,
+        priority: true,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Why video is key for a musician or artist",
+      },
+      {
+        type: "paragraph",
+        text: "Today almost nobody discovers an artist on an album. They discover them in a 20-second clip and then decide whether a ticket is worth it. Someone watching you on video looks for three things: how you sound, who you are and what they will find if they come to see you.",
+      },
+      {
+        type: "paragraph",
+        text: "The usual problem is filming on a phone in the rehearsal room, with poor sound and bad light. The music is good, but the piece doesn't show it. In the studio you control the light, the vocal sound and the background, and you can repeat until it works.",
+      },
+      {
+        type: "paragraph",
+        text: "One distinction: if you want release-quality music recording, that is a different job for a music studio. Here we mean promotional content: short acoustic takes, talking to camera and ads.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How to organise the recording session",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Record the intro video first",
+      },
+      {
+        type: "paragraph",
+        text: "It goes first, while your voice is fresh. Structure: who you are, what style you play, what someone can expect when they come to see you and where to get tickets. Use a teleprompter so you don't lose the thread, but speak as you would to a friend. If it is your first time talking to camera, 4 or 5 takes are normal.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Cut clips from your songs designed for vertical",
+      },
+      {
+        type: "paragraph",
+        text: "Between 10 and 12 clips: an acoustic chorus, a fragment of a new song, a story about how a track was born. With a Sony A7 in vertical and a condenser microphone, one clip every 10 minutes is a realistic pace. You bring the instruments you want to play, we provide cameras, light and direction.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Set aside a block for the ad",
+      },
+      {
+        type: "paragraph",
+        text: "If you plan to invest in ads to fill a gig or launch a single, record a 20 to 30 second piece with two different openings: a direct question and a song fragment with the date. That is 15 extra minutes. To split the hours well, see /en/blog/how-long-recording-session-lasts.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-musicos-artistas-madrid/mid.webp",
+        alt: "Professional microphone with headphones in a recording setup",
+        width: 1920,
+        height: 1280,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Common mistakes when recording music and art content",
+      },
+      {
+        type: "list",
+        items: [
+          "Recording the whole song instead of a 20-second fragment that hooks.",
+          "Showing only the music without the person being seen or heard speaking.",
+          "Forgetting the date, the venue and how to buy a ticket in the clip or caption.",
+          "Using other artists' songs as background without holding the rights.",
+          "Publishing all clips on the same day instead of spreading them over weeks.",
+          "Leaving the ad without a second opening to compare which one works better.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "It makes sense if your income depends on tickets, commissions or streams. If you are not yet sure which audience you want to fill your next date with, decide that first and then record.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Frequently asked questions",
+      },
+      {
+        type: "faq",
+        question: "How long is a session for a musician or artist?",
+        answer:
+          "Between 2 and 3 hours for an intro video, 10 to 12 clips and one ad with two openings. With a full band, it is better to book a 4-hour block.",
+      },
+      {
+        type: "faq",
+        question: "Can music be recorded in the studio?",
+        answer:
+          "We record acoustic takes and promo clips with good voice and instrument sound. For an album recording or a release with professional mixing you need a separate music studio.",
+      },
+      {
+        type: "faq",
+        question: "Can I bring my own instruments?",
+        answer:
+          "Yes. We provide Sony A7 cameras, microphones, lighting and a teleprompter. You bring the instruments, your outfit and the clip ideas. If they are very large, let us know beforehand.",
+      },
+      {
+        type: "faq",
+        question: "Do you deliver edited videos?",
+        answer:
+          "It depends on the service. With Recording Only you get the raw footage. With Recording + Editing we cut in DaVinci Resolve and CapCut with subtitles and platform formats. Full Production also covers the script and strategy.",
+      },
+      {
+        type: "paragraph",
+        text: "If you are a musician or artist and want to record in Madrid, write to us at /#contacto with your style and the date you want to fill, and A0Studios will propose the session plan.",
+      },
+    ],
+  },
 }

@@ -1311,6 +1311,14 @@ export const blogMemory: BlogMemoryEntry[] = [
     status: "published",
     notes: "Auto-generado por blog-auto-a0studios. SC: sin datos (invalid_grant en API), fallback evergreen vertical (listas prioridad 1/2 y rotación agotadas; nuevo sector estudios de yoga y pilates). Imágenes Unsplash (Alex Shaw, Roxana Popovici).",
   },
+  {
+    slug: "grabar-contenido-musicos-artistas-madrid",
+    keyword: "grabar contenido para musicos y artistas en madrid",
+    intent: "informacional",
+    createdAt: "2026-12-11",
+    status: "published",
+    notes: "Auto-generado por blog-auto-a0studios. SC: sin datos (invalid_grant en API), fallback evergreen vertical (listas prioridad 1/2 y rotación agotadas; nuevo sector músicos y artistas). Imágenes Unsplash (Austin Neill, Jonathan Farber).",
+  },
 ];
 
 export function findSimilarTopic(term: string) {

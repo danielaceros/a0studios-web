@@ -199,6 +199,7 @@ export const EN_BLOG_SLUGS: Record<string, string> = {
   "grabar-contenido-chefs-obradores-panaderias-madrid": "chef-bakery-food-video-content-madrid",
   "grabar-contenido-joyerias-marcas-joyeria-madrid": "jewelry-brand-video-content-madrid",
   "grabar-contenido-estudios-yoga-pilates-madrid": "yoga-pilates-studio-video-content-madrid",
+  "grabar-contenido-musicos-artistas-madrid": "musician-artist-video-content-madrid",
 }
 
 const EN_PATH_TO_ES: Record<string, string> = Object.fromEntries([

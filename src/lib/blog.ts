@@ -18091,6 +18091,151 @@ export const blogPosts: BlogPost[] = [
       }
     ],
   },
+  {
+    slug: "grabar-contenido-musicos-artistas-madrid",
+    title: "Grabar contenido para músicos y artistas en Madrid: cómo preparar la sesión",
+    description:
+      "Cómo grabar contenido como músico o artista en un estudio de Madrid: qué piezas grabar, cómo sacar clips de tu música y cómo preparar anuncios para llenar una sala.",
+    publishedAt: "2026-12-11",
+    readingTime: "5 min",
+    category: "Guía",
+    tags: ["músicos", "artistas", "estudio madrid", "contenido orgánico", "anuncios", "marca personal"],
+    keyword: "grabar contenido para musicos y artistas en madrid",
+    intent: "informacional",
+    excerpt:
+      "Un artista no solo compite con su música, compite con su presencia. Qué grabar en una sola sesión en Madrid para tener presentación, clips para redes y un anuncio que venda entradas.",
+    seoTitle: "Grabar contenido para músicos y artistas en Madrid",
+    metaDescription:
+      "Grabar contenido para músicos y artistas en Madrid: qué piezas grabar en una sesión de 3 horas, cómo sacar clips de tu música y preparar anuncios.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        type: "paragraph",
+        text: "Si eres músico o artista y quieres grabar contenido en Madrid, lo que mejor funciona es una sesión de 3 horas con tres piezas: un vídeo de presentación de 1 a 2 minutos, entre 10 y 12 clips verticales de 15 a 45 segundos y un anuncio corto para vender entradas o escuchas. Con una mañana tienes material para un mes de redes y una pieza lista para probar en Meta Ads.",
+      },
+      {
+        type: "paragraph",
+        text: "En A0Studios, en Ronda de Atocha 16, 7ª planta, no grabamos el disco ni el directo: grabamos la parte que te hace vender. Dirigimos la sesión con mentalidad de anuncios, con criterio de qué detiene el scroll y qué lleva a la gente a comprar una entrada, no solo con criterio estético.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-musicos-artistas-madrid/hero.webp",
+        alt: "Micrófono de condensador con fondo desenfocado en un estudio",
+        width: 1920,
+        height: 1280,
+        priority: true,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Por qué el vídeo es clave para un músico o artista",
+      },
+      {
+        type: "paragraph",
+        text: "Hoy casi nadie descubre a un artista en un disco. Lo descubre en un clip de 20 segundos y después decide si merece una entrada. Quien te ve en vídeo busca tres cosas: cómo suenas, cómo eres y qué va a encontrar si viene a verte.",
+      },
+      {
+        type: "paragraph",
+        text: "El problema habitual es grabar el móvil en el local de ensayo, con sonido pobre y luz mala. La música es buena, pero la pieza no lo transmite. En el estudio controlas la luz, el sonido de la voz y el fondo, y puedes repetir hasta que salga bien.",
+      },
+      {
+        type: "paragraph",
+        text: "Un matiz: si quieres grabar música con calidad de lanzamiento, eso es otro trabajo de estudio musical. Aquí hablamos de contenido para promocionarte: acústicos cortos, mensajes a cámara y anuncios.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Cómo organizar la sesión de grabación",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Graba primero el vídeo de presentación",
+      },
+      {
+        type: "paragraph",
+        text: "Va primero, con la voz fresca. Estructura: quién eres, qué estilo haces, qué puede esperar alguien que viene a verte y dónde conseguir entradas. Con teleprompter para no perder el hilo, pero hablando como a un amigo. Si es la primera vez que hablas a cámara, 4 o 5 tomas son normales.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Saca clips de tus canciones pensados para vertical",
+      },
+      {
+        type: "paragraph",
+        text: "Entre 10 y 12 clips: un estribillo en acústico, un fragmento de una canción nueva, una anécdota sobre cómo nació un tema. Con una Sony A7 en vertical y un micrófono de condensador, un clip cada 10 minutos es un ritmo realista. Traes los instrumentos que quieras tocar, nosotros ponemos cámaras, luz y dirección.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Reserva un bloque para el anuncio",
+      },
+      {
+        type: "paragraph",
+        text: "Si vas a invertir en anuncios para llenar un concierto o lanzar un single, graba una pieza de 20 a 30 segundos con dos aperturas distintas: una pregunta directa y un fragmento de la canción con la fecha. Son 15 minutos más. Para repartir bien las horas, mira /blog/cuanto-dura-sesion-grabacion-aprovecharla.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-musicos-artistas-madrid/mid.webp",
+        alt: "Micrófono profesional con auriculares en un montaje de grabación",
+        width: 1920,
+        height: 1280,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Errores comunes al grabar contenido de música y arte",
+      },
+      {
+        type: "list",
+        items: [
+          "Grabar la canción entera en vez de un fragmento de 20 segundos que enganche.",
+          "Poner solo la música sin que se vea ni se oiga a la persona hablando.",
+          "Olvidar la fecha, el lugar y cómo comprar la entrada en el clip o en el texto.",
+          "Usar canciones de otros artistas como fondo sin tener los derechos.",
+          "Publicar todos los clips el mismo día en lugar de repartirlos durante semanas.",
+          "Dejar el anuncio sin una segunda apertura para comparar cuál funciona mejor.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Tiene sentido si tu caja depende de entradas, encargos o escuchas. Si todavía no tienes claro qué tipo de público quieres llenar en tu próxima fecha, decide eso primero y luego graba.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Preguntas frecuentes",
+      },
+      {
+        type: "faq",
+        question: "¿Cuánto dura una sesión para un músico o artista?",
+        answer:
+          "Entre 2 y 3 horas para un vídeo de presentación, 10 a 12 clips y un anuncio con dos aperturas. Si hay banda completa, mejor reservar un bloque de 4 horas.",
+      },
+      {
+        type: "faq",
+        question: "¿Se puede grabar música en el estudio?",
+        answer:
+          "Grabamos acústicos y clips para promoción con buen sonido de voz y de instrumento. Para una grabación de disco o un lanzamiento con mezcla profesional hace falta un estudio musical aparte.",
+      },
+      {
+        type: "faq",
+        question: "¿Puedo traer mis instrumentos?",
+        answer:
+          "Sí. Ponemos cámaras Sony A7, micrófonos, iluminación y teleprompter. Tú traes los instrumentos, el vestuario y las ideas de los clips. Si son muy grandes, avísanos antes.",
+      },
+      {
+        type: "faq",
+        question: "¿Entregáis los vídeos editados?",
+        answer:
+          "Depende del servicio. Con Solo Grabación te llevas el material en bruto. Con Grabación + Edición montamos en DaVinci Resolve y CapCut con subtítulos y formatos por plataforma. En Producción Completa nos encargamos también del guion y la estrategia.",
+      },
+      {
+        type: "paragraph",
+        text: "Si eres músico o artista y quieres grabar en Madrid, escríbenos en /#contacto con tu estilo y la fecha que quieres llenar, y en A0Studios te proponemos el plan de sesión.",
+      },
+    ],
+  },
 ];
 
 export function getAllPosts() {
