@@ -18236,6 +18236,147 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "grabar-contenido-bodegas-vinotecas-bebidas-madrid",
+    title: "Grabar contenido para bodegas, vinotecas y marcas de bebidas en Madrid: cómo preparar la sesión",
+    description:
+      "Cómo grabar contenido para una bodega, vinoteca o marca de bebidas en un estudio de Madrid: qué piezas grabar, cómo mostrar el producto y cómo preparar anuncios que vendan.",
+    publishedAt: "2026-12-12",
+    readingTime: "5 min",
+    category: "Guía",
+    tags: ["bodegas", "vinotecas", "bebidas", "estudio madrid", "contenido orgánico", "anuncios"],
+    keyword: "grabar contenido para bodegas vinotecas y marcas de bebidas en madrid",
+    intent: "informacional",
+    excerpt:
+      "El vino y las bebidas se venden por historia y por deseo antes que por ficha técnica. Qué grabar en una sola sesión en Madrid para tener presentación, clips de producto y un anuncio que venda.",
+    seoTitle: "Grabar contenido para bodegas y marcas de bebidas en Madrid",
+    metaDescription:
+      "Grabar contenido para bodegas, vinotecas y marcas de bebidas en Madrid: qué piezas grabar en una sesión de 3 horas y cómo preparar anuncios que vendan.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        type: "paragraph",
+        text: "Si tienes una bodega, una vinoteca o una marca de bebidas y quieres grabar contenido en Madrid, lo que mejor funciona es una sesión de 3 horas con tres piezas: un vídeo de presentación de 1 a 2 minutos, entre 10 y 12 clips verticales de 15 a 40 segundos del producto y un anuncio corto para vender botellas o llenar catas. Con una mañana tienes material para un mes de redes y una pieza lista para Meta Ads.",
+      },
+      {
+        type: "paragraph",
+        text: "En A0Studios, en Ronda de Atocha 16, 7ª planta, no grabamos solo botellas bonitas: dirigimos la sesión con criterio de anuncios y de venta. Sabemos qué plano detiene el scroll, qué frase hace que alguien pida una cata y qué enseñar para que el producto se desee. Funciona igual para orgánico y para paid.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-bodegas-vinotecas-bebidas-madrid/hero.webp",
+        alt: "Grupo de personas brindando con copas de vino en una mesa",
+        width: 1920,
+        height: 1080,
+        priority: true,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Por qué el vídeo funciona tan bien en vino y bebidas",
+      },
+      {
+        type: "paragraph",
+        text: "Una botella en una foto es igual que otra. Lo que diferencia a una marca es quién la hace, de dónde viene y cómo se disfruta. Eso se explica mejor en 40 segundos de vídeo que en una ficha de producto, y es lo que lleva a alguien de ver el clip a comprar la primera caja.",
+      },
+      {
+        type: "paragraph",
+        text: "Hay un límite que conviene respetar: las bebidas alcohólicas tienen reglas de publicidad estrictas, también en Meta Ads. Sin menores, sin asociar el alcohol a conducir ni a rendimiento, sin prometer efectos. Lo revisamos en el guion antes de grabar, no después.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Cómo organizar la sesión de grabación",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Graba primero el vídeo de presentación",
+      },
+      {
+        type: "paragraph",
+        text: "Va primero, con la voz fresca. Estructura: quién eres, qué haces diferente, de dónde viene el producto y cómo comprarlo o reservar una cata. Si hablas a cámara con teleprompter, 90 segundos se graban en 3 o 4 tomas.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Clips de producto y de servicio",
+      },
+      {
+        type: "paragraph",
+        text: "Con una Sony A7 y una mesa con buena luz, grabamos escanciado, brindis, apertura de botella, maridaje y una cata guiada. Un clip cada 10 minutos es un ritmo realista. Traes las botellas, las copas y el atrezo; ponemos cámaras, luz y dirección.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Reserva un bloque para el anuncio",
+      },
+      {
+        type: "paragraph",
+        text: "Si vas a invertir en anuncios, graba una pieza de 20 a 30 segundos con dos aperturas distintas: una pregunta directa y un plano de producto con oferta. Son 15 minutos más. Para repartir bien las horas, mira /blog/cuanto-dura-sesion-grabacion-aprovecharla.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-bodegas-vinotecas-bebidas-madrid/mid.webp",
+        alt: "Estantería de madera con botellas en una vinoteca",
+        width: 1920,
+        height: 1280,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Errores comunes al grabar contenido de bebidas",
+      },
+      {
+        type: "list",
+        items: [
+          "Grabar solo la botella sin que se vea ni se oiga a la persona detrás de la marca.",
+          "Planos de producto de 10 segundos que no dicen cómo se disfruta ni dónde se compra.",
+          "Ignorar las normas de publicidad de alcohol y que el anuncio sea rechazado.",
+          "No incluir precio, formato o enlace de reserva en el clip o en el pie.",
+          "Publicar todos los clips el mismo día en lugar de repartirlos en semanas.",
+          "Dejar el anuncio sin una segunda apertura para comparar cuál funciona mejor.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Tiene sentido si vendes botellas, cajas, catas o eventos y quieres que el vídeo cargue con parte de la venta. Si aún no sabes a qué cliente quieres llegar, decídelo primero y graba después.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Preguntas frecuentes",
+      },
+      {
+        type: "faq",
+        question: "¿Cuánto dura una sesión para una bodega o marca de bebidas?",
+        answer:
+          "Entre 2 y 3 horas para un vídeo de presentación, 10 a 12 clips y un anuncio con dos aperturas. Si quieres grabar varias referencias o una cata completa, reserva un bloque de 4 horas.",
+      },
+      {
+        type: "faq",
+        question: "¿Puedo traer mis propias botellas y copas?",
+        answer:
+          "Sí. Nosotros ponemos cámaras Sony A7, micrófonos, iluminación y teleprompter. Tú traes producto, copas, atrezo y la ropa. Si es mucho volumen, avísanos antes de la sesión.",
+      },
+      {
+        type: "faq",
+        question: "¿Se puede anunciar alcohol en Meta Ads?",
+        answer:
+          "Sí, con restricciones: sin menores, sin vincular el alcohol con conducción o rendimiento y respetando la normativa local. Revisamos esos puntos en el guion antes de grabar.",
+      },
+      {
+        type: "faq",
+        question: "¿Entregáis los vídeos editados?",
+        answer:
+          "Depende del servicio. Con Solo Grabación recibes el material en bruto. Con Grabación + Edición montamos en DaVinci Resolve y CapCut con subtítulos y formatos por plataforma. Producción Completa añade guion y estrategia.",
+      },
+      {
+        type: "paragraph",
+        text: "Si tienes una bodega, una vinoteca o una marca de bebidas y quieres grabar en Madrid, escríbenos en /#contacto con tu producto y lo que quieres vender, y desde A0Studios te proponemos el plan de sesión.",
+      },
+    ],
+  },
 ];
 
 export function getAllPosts() {

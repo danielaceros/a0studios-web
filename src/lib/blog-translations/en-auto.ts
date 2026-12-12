@@ -7151,4 +7151,142 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       },
     ],
   },
+  "grabar-contenido-bodegas-vinotecas-bebidas-madrid": {
+    title: "Recording Video Content for Wineries, Wine Shops and Drink Brands in Madrid: How to Prepare the Session",
+    description:
+      "How to record content for a winery, wine shop or drink brand in a Madrid studio: which pieces to shoot, how to show the product and how to prepare ads that sell.",
+    readingTime: "5 min read",
+    category: "Guide",
+    tags: ["wineries", "wine shops", "drinks", "Madrid studio", "organic content", "ads"],
+    keyword: "video content for wineries madrid",
+    excerpt:
+      "Wine and drinks sell on story and desire before spec sheets. What to record in a single Madrid session to leave with an intro video, product clips and one ad that sells.",
+    seoTitle: "Video Content for Wineries and Drink Brands in Madrid",
+    metaDescription:
+      "Video content for wineries, wine shops and drink brands in Madrid: which pieces to record in a 3-hour session and how to prepare ads that sell.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        type: "paragraph",
+        text: "If you run a winery, a wine shop or a drinks brand and want to record content in Madrid, a 3-hour session with three pieces works best: a 1 to 2 minute intro video, 10 to 12 vertical product clips of 15 to 40 seconds and a short ad to sell bottles or fill tastings. One morning gives you a month of social content and a piece ready for Meta Ads.",
+      },
+      {
+        type: "paragraph",
+        text: "At A0Studios, at Ronda de Atocha 16, 7th floor, our team does not just film nice bottles: we direct the session with an ads-and-sales mindset. We know which shot stops the scroll, which line makes someone book a tasting and what to show so the product is wanted. It works the same for organic and paid.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-bodegas-vinotecas-bebidas-madrid/hero.webp",
+        alt: "Group of people toasting with wine glasses around a table",
+        width: 1920,
+        height: 1080,
+        priority: true,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Why video works so well for wine and drinks",
+      },
+      {
+        type: "paragraph",
+        text: "A bottle in a photo looks like any other. What sets a brand apart is who makes it, where it comes from and how it is enjoyed. That is explained better in 40 seconds of video than in a product sheet, and it is what moves someone from watching the clip to buying a first case.",
+      },
+      {
+        type: "paragraph",
+        text: "One limit is worth respecting: alcoholic drinks have strict advertising rules, including on Meta Ads. No minors, no linking alcohol to driving or performance, no promised effects. We check this in the script before recording, not after.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How to organise the recording session",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Record the intro video first",
+      },
+      {
+        type: "paragraph",
+        text: "It goes first, while your voice is fresh. Structure: who you are, what you do differently, where the product comes from and how to buy it or book a tasting. With a teleprompter, 90 seconds take 3 or 4 takes.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Product and service clips",
+      },
+      {
+        type: "paragraph",
+        text: "With a Sony A7 and a well-lit table, we record pouring, toasts, opening a bottle, pairings and a guided tasting. One clip every 10 minutes is a realistic pace. You bring the bottles, glasses and props; we provide cameras, light and direction.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Set aside a block for the ad",
+      },
+      {
+        type: "paragraph",
+        text: "If you plan to invest in ads, record a 20 to 30 second piece with two different openings: a direct question and a product shot with an offer. That is 15 extra minutes. To split the hours well, see /en/blog/how-long-recording-session-lasts.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-bodegas-vinotecas-bebidas-madrid/mid.webp",
+        alt: "Wooden shelf with bottles in a wine shop",
+        width: 1920,
+        height: 1280,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Common mistakes when recording drinks content",
+      },
+      {
+        type: "list",
+        items: [
+          "Filming only the bottle without the person behind the brand being seen or heard.",
+          "10-second product shots that do not say how it is enjoyed or where to buy it.",
+          "Ignoring alcohol advertising rules and getting the ad rejected.",
+          "Leaving price, format or booking link out of the clip or caption.",
+          "Publishing all clips on the same day instead of spreading them over weeks.",
+          "Leaving the ad without a second opening to compare which one works better.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "It makes sense if you sell bottles, cases, tastings or events and want video to carry part of the sale. If you are not yet sure which customer you want to reach, decide that first and then record.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Frequently asked questions",
+      },
+      {
+        type: "faq",
+        question: "How long is a session for a winery or drinks brand?",
+        answer:
+          "Between 2 and 3 hours for an intro video, 10 to 12 clips and one ad with two openings. If you want several references or a full tasting, book a 4-hour block.",
+      },
+      {
+        type: "faq",
+        question: "Can I bring my own bottles and glasses?",
+        answer:
+          "Yes. We provide Sony A7 cameras, microphones, lighting and a teleprompter. You bring the product, glasses, props and your outfit. If it is a lot of volume, let us know before the session.",
+      },
+      {
+        type: "faq",
+        question: "Can alcohol be advertised on Meta Ads?",
+        answer:
+          "Yes, with restrictions: no minors, no linking alcohol to driving or performance and respecting local regulations. We review those points in the script before recording.",
+      },
+      {
+        type: "faq",
+        question: "Do you deliver edited videos?",
+        answer:
+          "It depends on the service. With Recording Only you get the raw footage. With Recording + Editing we cut in DaVinci Resolve and CapCut with subtitles and platform formats. Full Production also covers the script and strategy.",
+      },
+      {
+        type: "paragraph",
+        text: "If you have a winery, a wine shop or a drinks brand and want to record in Madrid, write to us at /#contacto with your product and what you want to sell, and A0Studios will propose the session plan.",
+      },
+    ],
+  },
 }

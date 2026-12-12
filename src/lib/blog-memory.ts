@@ -1319,6 +1319,14 @@ export const blogMemory: BlogMemoryEntry[] = [
     status: "published",
     notes: "Auto-generado por blog-auto-a0studios. SC: sin datos (invalid_grant en API), fallback evergreen vertical (listas prioridad 1/2 y rotación agotadas; nuevo sector músicos y artistas). Imágenes Unsplash (Austin Neill, Jonathan Farber).",
   },
+  {
+    slug: "grabar-contenido-bodegas-vinotecas-bebidas-madrid",
+    keyword: "grabar contenido para bodegas vinotecas y marcas de bebidas en madrid",
+    intent: "informacional",
+    createdAt: "2026-12-12",
+    status: "published",
+    notes: "Auto-generado por blog-auto-a0studios. SC: sin datos (invalid_grant en API), fallback evergreen vertical (listas prioridad 1/2 y rotación agotadas; nuevo sector bodegas, vinotecas y bebidas). Imágenes Unsplash (Caroline Attwood, Javier Balseiro).",
+  },
 ];
 
 export function findSimilarTopic(term: string) {
