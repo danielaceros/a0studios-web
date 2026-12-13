@@ -18377,6 +18377,143 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "grabar-contenido-decoracion-muebles-hogar-madrid",
+    title: "Grabar contenido para marcas de decoración, muebles y hogar en Madrid: cómo preparar la sesión",
+    description:
+      "Cómo grabar contenido para una marca de decoración, muebles u hogar en un estudio de Madrid: qué piezas grabar, cómo mostrar el producto en uso y cómo preparar anuncios que vendan.",
+    publishedAt: "2026-12-13",
+    readingTime: "4 min",
+    category: "Guía",
+    tags: ["decoración", "muebles", "hogar", "estudio madrid", "contenido orgánico", "anuncios"],
+    keyword: "grabar contenido para marcas de decoracion muebles y hogar en madrid",
+    intent: "informacional",
+    excerpt:
+      "El mueble se compra imaginándolo en casa. Qué grabar en una sola sesión en Madrid para tener vídeo de marca, clips de producto en uso y un anuncio que venda.",
+    seoTitle: "Grabar contenido para marcas de decoración y hogar en Madrid",
+    metaDescription:
+      "Grabar contenido para marcas de decoración, muebles y hogar en Madrid: qué piezas grabar en una sesión de 3 horas y cómo preparar anuncios que vendan.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        type: "paragraph",
+        text: "Si tienes una marca de decoración, muebles o textil de hogar y quieres grabar contenido en Madrid, lo que mejor funciona es una sesión de 3 horas con tres piezas: un vídeo de marca de 1 a 2 minutos, entre 10 y 12 clips verticales de 15 a 30 segundos de producto en uso y un anuncio de 20 a 30 segundos con dos aperturas distintas.",
+      },
+      {
+        type: "paragraph",
+        text: "En A0Studios, en Ronda de Atocha 16, 7ª planta, no grabamos solo sofás bonitos: dirigimos la sesión con criterio de anuncios y de venta. Sabemos qué plano hace que alguien se imagine el mueble en su salón y qué frase lo lleva a pinchar en la ficha de producto, tanto en orgánico como en Meta Ads.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-decoracion-muebles-hogar-madrid/hero.webp",
+        alt: "Salón con sofá gris y blanco y decoración minimalista",
+        width: 1920,
+        height: 1080,
+        priority: true,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Por qué el vídeo funciona tan bien en decoración y hogar",
+      },
+      {
+        type: "paragraph",
+        text: "Una foto de catálogo enseña el producto, pero no cómo se vive con él. El vídeo muestra escala, textura, luz y uso real: cómo se abre una mesa extensible, cómo cae una cortina, cuánto ocupa una estantería. Eso reduce dudas y devoluciones, que en mobiliario son caras.",
+      },
+      {
+        type: "paragraph",
+        text: "Además, el vídeo corto de producto en uso es el formato que más se reaprovecha: el mismo clip sirve para Reels, TikTok, la ficha de producto y un anuncio de catálogo. Una sola sesión de 3 horas cubre varias semanas de publicación.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Cómo organizar la sesión de grabación",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Graba primero el vídeo de marca",
+      },
+      {
+        type: "paragraph",
+        text: "Va primero, con la voz fresca. Estructura: quién eres, cómo se fabrica o selecciona lo que vendes, qué te diferencia y dónde comprarlo. Si hablas a cámara con teleprompter, 90 segundos se graban en 3 o 4 tomas.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Producto en uso, no en fondo blanco",
+      },
+      {
+        type: "paragraph",
+        text: "Con una Sony A7 y luz natural del ático, montamos pequeñas escenas: una mesa puesta, una esquina de lectura, una cama hecha. Un clip cada 10 minutos es un ritmo realista. Traes producto, textiles y atrezo; nosotros ponemos cámaras, luz y dirección. Si el mueble es grande, avísanos antes para organizar el acceso.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Reserva un bloque para el anuncio",
+      },
+      {
+        type: "paragraph",
+        text: "Si vas a invertir en anuncios, graba una pieza de 20 a 30 segundos con dos aperturas: una pregunta directa y un plano de transformación antes y después. Son 15 minutos más. Para repartir el presupuesto entre ambas necesitas ver cuál retiene mejor.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-decoracion-muebles-hogar-madrid/mid.webp",
+        alt: "Planta verde en una maceta blanca sobre una estantería",
+        width: 1920,
+        height: 1280,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Errores comunes al grabar contenido de decoración",
+      },
+      {
+        type: "list",
+        items: [
+          "Grabar el producto aislado, sin mostrar escala ni contexto de uso.",
+          "Escenas tan cargadas de atrezo que el producto se pierde.",
+          "No enseñar medidas, materiales o precio en el clip o en el pie.",
+          "Publicar todos los clips el mismo día en lugar de repartirlos en semanas.",
+          "Dejar el anuncio sin una segunda apertura para comparar cuál funciona mejor.",
+          "Grabar solo en horizontal cuando casi todo el consumo es vertical.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Tiene sentido si vendes online o en tienda y quieres que el vídeo cargue con parte de la venta. Si aún no tienes claro a quién te diriges, decídelo primero y graba después con ese cliente en mente.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Preguntas frecuentes",
+      },
+      {
+        type: "faq",
+        question: "¿Cuánto dura una sesión para una marca de decoración o muebles?",
+        answer: "Entre 2 y 3 horas para un vídeo de marca, 10 a 12 clips de producto en uso y un anuncio con dos aperturas. Si tienes varias colecciones, reserva un bloque de 4 horas.",
+      },
+      {
+        type: "faq",
+        question: "¿Puedo traer muebles grandes al estudio?",
+        answer: "Sí, con aviso previo. Estamos en una 7ª planta con ascensor, así que conviene confirmar medidas antes. Nosotros ponemos cámaras Sony A7, micrófonos, iluminación y teleprompter; tú traes producto y atrezo.",
+      },
+      {
+        type: "faq",
+        question: "¿Sirve el mismo vídeo para Reels y para anuncios?",
+        answer: "Sí. Grabamos en formato vertical y montamos versiones por plataforma. El anuncio lleva su propia estructura con gancho en los primeros 3 segundos y llamada a la acción clara.",
+      },
+      {
+        type: "faq",
+        question: "¿Entregáis los vídeos editados?",
+        answer: "Depende del servicio. Con Solo Grabación recibes el material en bruto. Con Grabación + Edición montamos en DaVinci Resolve y CapCut con subtítulos y formatos por plataforma. Producción Completa incluye guion y dirección.",
+      },
+      {
+        type: "paragraph",
+        text: "Si tienes una marca de decoración, muebles u hogar y quieres grabar en Madrid, escríbenos en /#contacto con tu producto y lo que quieres vender, y desde A0Studios te proponemos la sesión.",
+      },
+    ],
+  },
 ];
 
 export function getAllPosts() {

@@ -7289,4 +7289,138 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       },
     ],
   },
+  "grabar-contenido-decoracion-muebles-hogar-madrid": {
+    title: "Recording Video Content for Home Decor and Furniture Brands in Madrid: How to Prepare the Session",
+    description:
+      "How to record content for a home decor or furniture brand in a Madrid studio: which pieces to shoot, how to show products in use and how to prepare ads that sell.",
+    readingTime: "4 min read",
+    category: "Guide",
+    tags: ["home decor", "furniture", "home brands", "Madrid studio", "organic content", "ads"],
+    keyword: "home decor video content madrid",
+    excerpt:
+      "Furniture is bought by imagining it at home. What to record in a single Madrid session to leave with a brand video, in-use product clips and an ad that sells.",
+    seoTitle: "Video Content for Home Decor and Furniture Brands in Madrid",
+    metaDescription:
+      "Video content for home decor and furniture brands in Madrid: which pieces to record in a 3-hour session and how to prepare ads that sell.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        type: "paragraph",
+        text: "If you run a home decor, furniture or home textile brand and want to record content in Madrid, a 3-hour session with three pieces works best: a 1 to 2 minute brand video, 10 to 12 vertical clips of 15 to 30 seconds showing products in use, and a 20 to 30 second ad with two different openings.",
+      },
+      {
+        type: "paragraph",
+        text: "At A0Studios, at Ronda de Atocha 16, 7th floor, our team doesn't just film pretty sofas: we direct the session with ads and sales in mind. We know which shot makes someone picture the piece in their living room and which line gets them to click the product page, organically and in Meta Ads.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-decoracion-muebles-hogar-madrid/hero.webp",
+        alt: "Living room with a grey and white sofa and minimalist decor",
+        width: 1920,
+        height: 1080,
+        priority: true,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Why video works so well for home decor",
+      },
+      {
+        type: "paragraph",
+        text: "A catalogue photo shows the product, not what it is like to live with it. Video shows scale, texture, light and real use: how an extendable table opens, how a curtain falls, how much space a shelf takes. That reduces doubts and returns, which are expensive in furniture.",
+      },
+      {
+        type: "paragraph",
+        text: "Short in-use product video is also the most reusable format: the same clip works for Reels, TikTok, the product page and a catalogue ad. One 3-hour session covers several weeks of publishing.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How to organise the recording session",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Record the brand video first",
+      },
+      {
+        type: "paragraph",
+        text: "It goes first, while your voice is fresh. Structure: who you are, how what you sell is made or selected, what sets you apart and where to buy. With a teleprompter, 90 seconds take 3 or 4 takes.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Products in use, not on a white background",
+      },
+      {
+        type: "paragraph",
+        text: "With a Sony A7 and the natural light of our penthouse, we build small scenes: a set table, a reading corner, a made bed. One clip every 10 minutes is a realistic pace. You bring products, textiles and props; we bring cameras, lighting and direction. If the piece is large, tell us beforehand so we can plan access.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Reserve a block for the ad",
+      },
+      {
+        type: "paragraph",
+        text: "If you plan to invest in ads, record a 20 to 30 second piece with two openings: a direct question and a before-and-after shot. It adds about 15 minutes. To split budget between them you need to see which one holds attention better.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-decoracion-muebles-hogar-madrid/mid.webp",
+        alt: "Green plant in a white pot on a shelf",
+        width: 1920,
+        height: 1280,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Common mistakes when recording home decor content",
+      },
+      {
+        type: "list",
+        items: [
+          "Filming the product in isolation, with no scale or context of use.",
+          "Scenes so full of props that the product gets lost.",
+          "Not showing dimensions, materials or price in the clip or caption.",
+          "Publishing all clips on the same day instead of spreading them over weeks.",
+          "Leaving the ad without a second opening to compare which works better.",
+          "Recording only horizontally when most viewing is vertical.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "It makes sense if you sell online or in a shop and want video to carry part of the sale. If you are not yet clear on who you are addressing, decide that first and record with that customer in mind.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Frequently asked questions",
+      },
+      {
+        type: "faq",
+        question: "How long is a session for a home decor or furniture brand?",
+        answer: "Between 2 and 3 hours for a brand video, 10 to 12 in-use product clips and an ad with two openings. If you have several collections, book a 4-hour block.",
+      },
+      {
+        type: "faq",
+        question: "Can I bring large furniture to the studio?",
+        answer: "Yes, with advance notice. We are on a 7th floor with a lift, so please confirm dimensions first. We provide Sony A7 cameras, microphones, lighting and a teleprompter; you bring the products and props.",
+      },
+      {
+        type: "faq",
+        question: "Can the same video be used for Reels and ads?",
+        answer: "Yes. We record vertically and cut versions per platform. The ad gets its own structure with a hook in the first 3 seconds and a clear call to action.",
+      },
+      {
+        type: "faq",
+        question: "Do you deliver edited videos?",
+        answer: "It depends on the service. With Solo Grabación you receive raw footage. With Grabación + Edición we edit in DaVinci Resolve and CapCut with subtitles and platform formats. Producción Completa includes scripting and direction.",
+      },
+      {
+        type: "paragraph",
+        text: "If you run a home decor, furniture or home brand and want to record in Madrid, write to us at /#contacto with your product and what you want to sell, and A0Studios will propose the session.",
+      },
+    ],
+  },
 }

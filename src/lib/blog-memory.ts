@@ -1327,6 +1327,14 @@ export const blogMemory: BlogMemoryEntry[] = [
     status: "published",
     notes: "Auto-generado por blog-auto-a0studios. SC: sin datos (invalid_grant en API), fallback evergreen vertical (listas prioridad 1/2 y rotación agotadas; nuevo sector bodegas, vinotecas y bebidas). Imágenes Unsplash (Caroline Attwood, Javier Balseiro).",
   },
+  {
+    slug: "grabar-contenido-decoracion-muebles-hogar-madrid",
+    keyword: "grabar contenido para marcas de decoracion muebles y hogar en madrid",
+    intent: "informacional",
+    createdAt: "2026-12-13",
+    status: "published",
+    notes: "Auto-generado por blog-auto-a0studios. SC: sin datos (invalid_grant en API), fallback evergreen vertical (abogados ya cubierto; nuevo sector decoración, muebles y hogar). Imágenes Unsplash (Spacejoy, Annie Spratt).",
+  },
 ];
 
 export function findSimilarTopic(term: string) {
