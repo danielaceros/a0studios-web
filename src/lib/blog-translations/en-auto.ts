@@ -7423,4 +7423,142 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       },
     ],
   },
+  "grabar-contenido-empresas-industriales-b2b-madrid": {
+    title: "Recording Video Content for Industrial and B2B Companies in Madrid: How to Prepare the Session",
+    description:
+      "How to record content for an industrial or B2B company in a Madrid studio: which pieces to shoot, how to explain product and process and how to prepare lead generation ads.",
+    readingTime: "5 min read",
+    category: "Guide",
+    tags: ["industrial companies", "B2B", "Madrid studio", "company video", "LinkedIn", "ads"],
+    keyword: "b2b video content madrid",
+    excerpt:
+      "In B2B, trust is sold before product. What to record in a single Madrid session to leave with a company video, product clips and an ad that wins sales meetings.",
+    seoTitle: "Video Content for Industrial and B2B Companies in Madrid",
+    metaDescription:
+      "Video content for industrial and B2B companies in Madrid: which pieces to record in a 3-hour session and how to prepare ads that win meetings.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        "type": "paragraph",
+        "text": "If your company is industrial or B2B and you want to record content in Madrid, what works best is a 3-hour session with three pieces: a 2 to 3 minute company video, 8 to 10 clips of 30 to 60 seconds explaining a product or process, and one ad to win sales meetings. One morning gives your sales team, LinkedIn and website material for months."
+      },
+      {
+        "type": "paragraph",
+        "text": "At A0Studios, on the 7th floor at Ronda de Atocha 16, we work with teams that have long sales cycles and several people involved in each decision. We direct the session with an ads and sales mindset: the video is not decoration, it is the piece your salesperson sends before a meeting so the client arrives already convinced. Our team applies that approach to organic content, Meta Ads and LinkedIn Ads alike."
+      },
+      {
+        "type": "image",
+        "src": "/blog/grabar-contenido-empresas-industriales-b2b-madrid/hero.webp",
+        "alt": "Workers walking through an industrial warehouse aisle",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Why video works for industrial and B2B companies"
+      },
+      {
+        "type": "paragraph",
+        "text": "A datasheet explains what a product does, but it does not show how your team works or why a client can trust your lead times. In B2B you sell trust, and a two-minute video with the face of the person who will answer the client shortens many early conversations."
+      },
+      {
+        "type": "paragraph",
+        "text": "Most competitors in the sector also have identical websites and drone shots of the factory with stock music. If you record a person explaining a real client problem, you already stand out. You do not need to be spectacular, you need to be specific."
+      },
+      {
+        "type": "paragraph",
+        "text": "One practical point: the studio does not replace the plant. What we record at A0Studios are explanations, interviews and product demos with clean sound and controlled lighting. If you need footage of the factory, it is shot separately on your premises and edited in afterwards."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How to organise the recording session"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Start with the company video"
+      },
+      {
+        "type": "paragraph",
+        "text": "It goes first, while energy is high. Structure: which problem you solve, for what kind of company, how you work and how to get in touch. Use a teleprompter so you do not lose the thread, but leave pauses. If the spokesperson has never recorded before, 5 or 6 takes are normal and the last one is usually the best. More on this in /en/blog/startup-saas-video-content-madrid."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Record product or process clips with a single idea"
+      },
+      {
+        "type": "paragraph",
+        "text": "Record 8 to 10 clips, each answering a question your sales team really gets: delivery times, certifications, minimum order sizes, differences between two ranges. With a Sony A7 shooting vertically and a lavalier microphone, one clip every 6 minutes is a realistic pace if you bring the products or samples with you."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Reserve a block for a lead generation ad"
+      },
+      {
+        "type": "paragraph",
+        "text": "If you plan to invest in LinkedIn or Meta Ads, record a 30 to 45 second piece with two openings: a question about the client's problem and a concrete result. It adds about 15 minutes. With two openings you can see which holds attention better before splitting the budget. To plan the hours, see /en/blog/how-long-recording-session-lasts."
+      },
+      {
+        "type": "image",
+        "src": "/blog/grabar-contenido-empresas-industriales-b2b-madrid/mid.webp",
+        "alt": "Man standing presenting to a team seated around a table with laptops",
+        "width": 1920,
+        "height": 1280
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common mistakes when recording industrial and B2B content"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Talking about the company instead of the client's problem, in a catalogue tone.",
+          "Using acronyms and technical jargon without explaining them to the person who approves the purchase.",
+          "Having the CEO read a long text instead of recording the person who knows the product.",
+          "Recording one 8-minute video instead of short pieces the sales team can send.",
+          "Promising savings or lead times you cannot later back up with a document.",
+          "Ignoring subtitles when most people watch LinkedIn without sound."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "It makes sense if your sales cycle runs through meetings and proposals and you want video to work before the first call. If you are not yet clear on which type of client you address, define that profile first and then record."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "question": "How long is a session for an industrial or B2B company?",
+        "answer": "Between 2 and 3 hours for a company video, 8 to 10 clips and an ad with two openings. If there are several spokespeople or product lines, book a 4-hour block."
+      },
+      {
+        "type": "faq",
+        "question": "Can I bring machinery or products to the studio?",
+        "answer": "Yes, as long as they fit in the lift and you tell us beforehand. We are on a 7th floor. For very large pieces, it is better to record the demo on your premises and the explanation in the studio."
+      },
+      {
+        "type": "faq",
+        "question": "Can the same video work for LinkedIn and ads?",
+        "answer": "Yes. We record vertically and cut versions per platform. The ad gets its own structure with a hook in the first 3 seconds and a clear call to action."
+      },
+      {
+        "type": "faq",
+        "question": "Do you deliver edited videos?",
+        "answer": "It depends on the service. With Solo Grabación you receive raw footage. With Grabación + Edición we edit in DaVinci Resolve and CapCut with subtitles and platform formats. Producción Completa includes scripting and direction."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you run an industrial or B2B company and want to record in Madrid, write to us at /#contacto with your product and who you sell to, and A0Studios will propose the session."
+      }
+    ],
+  },
 }

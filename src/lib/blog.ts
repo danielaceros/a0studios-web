@@ -18514,6 +18514,147 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "grabar-contenido-empresas-industriales-b2b-madrid",
+    title: "Grabar contenido para empresas industriales y B2B en Madrid: cómo preparar la sesión",
+    description:
+      "Cómo grabar contenido para una empresa industrial o B2B en un estudio de Madrid: qué piezas grabar, cómo explicar producto y proceso y cómo preparar anuncios de captación.",
+    publishedAt: "2026-12-14",
+    readingTime: "5 min",
+    category: "Guía",
+    tags: ["empresas industriales", "B2B", "estudio madrid", "vídeo corporativo", "LinkedIn", "anuncios"],
+    keyword: "grabar contenido para empresas industriales y b2b en madrid",
+    intent: "informacional",
+    excerpt:
+      "En B2B se compra confianza antes que producto. Qué grabar en una sola sesión en Madrid para tener vídeo corporativo, clips de producto y un anuncio que consiga reuniones.",
+    seoTitle: "Grabar contenido para empresas industriales y B2B en Madrid",
+    metaDescription:
+      "Grabar contenido para empresas industriales y B2B en Madrid: qué piezas grabar en una sesión de 3 horas y cómo preparar anuncios que consigan reuniones.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        "type": "paragraph",
+        "text": "Si tu empresa es industrial o B2B y quieres grabar contenido en Madrid, lo que mejor funciona es una sesión de 3 horas con tres piezas: un vídeo corporativo de 2 a 3 minutos, entre 8 y 10 clips de 30 a 60 segundos que expliquen producto o proceso y un anuncio para captar reuniones comerciales. Con una mañana tienes material para el comercial, LinkedIn y la web durante meses."
+      },
+      {
+        "type": "paragraph",
+        "text": "En A0Studios, en Ronda de Atocha 16, 7ª planta, trabajamos con equipos cuyo ciclo de venta es largo y la decisión la toman varias personas. Dirigimos la sesión con mentalidad de anuncios y de venta: el vídeo no es decoración, es la pieza que el comercial manda antes de una reunión para que el cliente llegue ya convencido. Nuestro equipo trabaja con ese criterio, tanto en orgánico como en Meta Ads y LinkedIn Ads."
+      },
+      {
+        "type": "image",
+        "src": "/blog/grabar-contenido-empresas-industriales-b2b-madrid/hero.webp",
+        "alt": "Operarios caminando por un pasillo de almacén industrial",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Por qué el vídeo funciona en empresas industriales y B2B"
+      },
+      {
+        "type": "paragraph",
+        "text": "Una ficha técnica explica qué hace un producto, pero no transmite cómo trabaja tu equipo ni por qué un cliente puede confiar en tus plazos. En B2B se compra confianza, y un vídeo de dos minutos con la cara de quien responderá al cliente acorta muchas conversaciones previas."
+      },
+      {
+        "type": "paragraph",
+        "text": "Además, casi todos los competidores del sector tienen webs idénticas y vídeos de dron sobre la nave con música genérica. Si grabas a una persona explicando un problema real de un cliente, ya te diferencias. No hace falta ser espectacular, hace falta ser concreto."
+      },
+      {
+        "type": "paragraph",
+        "text": "Un matiz práctico: el estudio no sustituye a la planta. Lo que grabamos en A0Studios son explicaciones, entrevistas y demostraciones de producto con buen sonido y luz controlada. Si necesitas imágenes de la fábrica, se graban aparte en tu sede y se montan después."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cómo organizar la sesión de grabación"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Empieza por el vídeo corporativo"
+      },
+      {
+        "type": "paragraph",
+        "text": "Va primero, con la energía de la mañana. Estructura: qué problema resuelves, para qué tipo de empresa, cómo trabajas y cómo contactar. Con teleprompter para no perder el hilo, pero con pausas. Si el portavoz nunca ha grabado, 5 o 6 tomas son normales y la última suele ser la buena. Más detalles en /blog/grabar-contenido-startups-saas-madrid."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Graba clips de producto o proceso con una sola idea"
+      },
+      {
+        "type": "paragraph",
+        "text": "Entre 8 y 10 clips, cada uno respondiendo una pregunta que el comercial recibe de verdad: plazos de entrega, certificaciones, mínimos de pedido, diferencias entre dos gamas. Con una Sony A7 en vertical y micrófono de solapa, un clip cada 6 minutos es un ritmo realista si traes los productos o muestras a mano."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Reserva un bloque para un anuncio de captación"
+      },
+      {
+        "type": "paragraph",
+        "text": "Si vas a invertir en LinkedIn o Meta Ads, graba una pieza de 30 a 45 segundos con dos aperturas: una pregunta sobre el problema del cliente y un dato concreto de resultado. Son unos 15 minutos más. Con dos aperturas puedes comprobar cuál retiene mejor antes de repartir presupuesto. Para repartir bien las horas, mira /blog/cuanto-dura-sesion-grabacion-aprovecharla."
+      },
+      {
+        "type": "image",
+        "src": "/blog/grabar-contenido-empresas-industriales-b2b-madrid/mid.webp",
+        "alt": "Hombre de pie presentando a un equipo sentado alrededor de una mesa con portátiles",
+        "width": 1920,
+        "height": 1280
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Errores comunes al grabar contenido industrial y B2B"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Hablar de la empresa en lugar del problema del cliente, con un tono de catálogo.",
+          "Usar siglas y jerga técnica sin explicarlas a quien decide la compra.",
+          "Poner al director general a leer un texto largo en lugar de grabar a quien conoce el producto.",
+          "Grabar un único vídeo de 8 minutos en vez de piezas cortas que el comercial pueda enviar.",
+          "Prometer cifras de ahorro o plazos que luego no puedes justificar con un documento.",
+          "No pensar en el subtitulado, cuando la mayoría ve LinkedIn sin sonido."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Tiene sentido si tu ciclo de venta pasa por reuniones y propuestas y quieres que el vídeo trabaje antes de la primera llamada. Si aún no tienes claro a qué tipo de cliente te diriges, define primero ese perfil y después graba."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Preguntas frecuentes"
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto dura una sesión para una empresa industrial o B2B?",
+        "answer": "Entre 2 y 3 horas para un vídeo corporativo, 8 a 10 clips y un anuncio con dos aperturas. Si hay varios portavoces o líneas de producto, reserva un bloque de 4 horas."
+      },
+      {
+        "type": "faq",
+        "question": "¿Puedo traer maquinaria o productos al estudio?",
+        "answer": "Sí, siempre que quepan en el ascensor y nos avises antes. Estamos en una 7ª planta. Para piezas muy grandes, lo mejor es grabar la demostración en tu sede y la explicación en el estudio."
+      },
+      {
+        "type": "faq",
+        "question": "¿Puede el mismo vídeo servir para LinkedIn y para anuncios?",
+        "answer": "Sí. Grabamos en vertical y cortamos versiones por plataforma. El anuncio lleva su propia estructura con gancho en los primeros 3 segundos y llamada a la acción clara."
+      },
+      {
+        "type": "faq",
+        "question": "¿Entregáis los vídeos editados?",
+        "answer": "Depende del servicio. Con Solo Grabación recibes el material en bruto. Con Grabación + Edición montamos en DaVinci Resolve y CapCut con subtítulos y formatos por plataforma. Producción Completa incluye guion y dirección."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si tienes una empresa industrial o B2B y quieres grabar en Madrid, escríbenos en /#contacto con tu producto y a quién vendes, y desde A0Studios te proponemos la sesión."
+      }
+    ],
+  },
 ];
 
 export function getAllPosts() {

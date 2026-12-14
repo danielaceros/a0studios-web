@@ -1335,6 +1335,14 @@ export const blogMemory: BlogMemoryEntry[] = [
     status: "published",
     notes: "Auto-generado por blog-auto-a0studios. SC: sin datos (invalid_grant en API), fallback evergreen vertical (abogados ya cubierto; nuevo sector decoración, muebles y hogar). Imágenes Unsplash (Spacejoy, Annie Spratt).",
   },
+  {
+    slug: "grabar-contenido-empresas-industriales-b2b-madrid",
+    keyword: "grabar contenido para empresas industriales y b2b en madrid",
+    intent: "informacional",
+    createdAt: "2026-12-14",
+    status: "published",
+    notes: "Auto-generado por blog-auto-a0studios. SC: sin datos (invalid_grant en API), fallback evergreen vertical (nuevo sector empresas industriales y B2B, distinto de startups-saas y asesorias-consultoras). Imágenes Unsplash (Adrian Sulyok, Campaign Creators).",
+  },
 ];
 
 export function findSimilarTopic(term: string) {
