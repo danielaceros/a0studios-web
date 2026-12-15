@@ -7561,4 +7561,142 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       }
     ],
   },
+  "grabar-contenido-youtubers-streamers-madrid": {
+    title: "Recording Content for YouTubers, Streamers and Creators in Madrid: How to Prepare the Session",
+    description:
+      "How to record content for YouTubers, streamers and creators in a Madrid studio: which pieces to shoot in one session, how to pull vertical clips and prepare ads.",
+    readingTime: "5 min read",
+    category: "Guide",
+    tags: ["YouTubers", "streamers", "content creators", "Madrid studio", "vertical clips", "ads"],
+    keyword: "creator studio madrid",
+    excerpt:
+      "A 3-hour session in Madrid covers one long video, a dozen vertical clips and an ad piece. How to organise it if your channel is your living.",
+    seoTitle: "Studio for YouTubers and Creators in Madrid",
+    metaDescription:
+      "Recording studio for YouTubers, streamers and creators in Madrid: which pieces to shoot in 3 hours, how to pull vertical clips and prepare ads.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        "type": "paragraph",
+        "text": "If you are a YouTuber, streamer or creator who wants to record in a Madrid studio, what pays off most is a 3-hour session with three blocks: one long video of 8 to 12 minutes, 10 to 12 vertical clips for Shorts, Reels and TikTok, and one 30 to 45 second piece you can use as an ad. One morning leaves you with two or three weeks of publishing material without recording at home."
+      },
+      {
+        "type": "paragraph",
+        "text": "At A0Studios, at Ronda de Atocha 16, 7th floor, we don't just rent you a nice wall. Our team directs the session with an advertising and sales mindset: which hook holds the first 3 seconds, which clip shows your product or channel and which piece deserves a budget on Meta Ads or TikTok Ads."
+      },
+      {
+        "type": "image",
+        "src": "/blog/grabar-contenido-youtubers-streamers-madrid/hero.webp",
+        "alt": "Studio microphone with headphones on a content creator's desk",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Why record in a studio if you already have a home setup"
+      },
+      {
+        "type": "paragraph",
+        "text": "A home setup works until the video has to carry a brand or a campaign. The usual problems are room echo, light that changes through the day and a background that looks like thousands of other channels. In the studio you control sound and light, and it shows in retention."
+      },
+      {
+        "type": "paragraph",
+        "text": "Recording away from home also changes the rhythm: you arrive with a script, you have three hours and you leave with everything done. No washing machine in the background, no neighbours. And if you work with brands, delivering studio-quality video lets you raise your rates."
+      },
+      {
+        "type": "paragraph",
+        "text": "One caveat: if your content is live with chat, the studio is for the edited pieces, intros and channel videos, not for replacing your daily live stream."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How to organise the recording session"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Record the long video first"
+      },
+      {
+        "type": "paragraph",
+        "text": "It goes first, with the morning energy. Arrive with a bullet-point script, not a read-out text, and with the title and thumbnail already in mind. With a Sony A7 and a lavalier mic, a 10 minute video usually needs 60 to 90 minutes including retakes. To split the hours well, see /en/blog/how-long-recording-session-lasts."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Pull vertical clips with a single idea each"
+      },
+      {
+        "type": "paragraph",
+        "text": "10 to 12 clips of 30 to 45 seconds, shot vertically with the hook in the first sentence. One clip every 6 minutes is a realistic pace. Each answers one question: a tip, a mistake, an opinion. We edit them afterwards with subtitles in DaVinci Resolve or CapCut."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Set aside 20 minutes for an ad piece"
+      },
+      {
+        "type": "paragraph",
+        "text": "If you are promoting a course, a product or your membership, record a 30 to 45 second piece with two different openings. With two hooks you can test which one retains better before spreading budget. It is the part almost nobody plans and the one that pays the session back the most."
+      },
+      {
+        "type": "image",
+        "src": "/blog/grabar-contenido-youtubers-streamers-madrid/mid.webp",
+        "alt": "Content creator editing video in DaVinci Resolve on a laptop",
+        "width": 1920,
+        "height": 1280
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common mistakes when recording creator content"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Arriving without a script and spending half the session deciding what to talk about.",
+          "Recording only horizontally and losing the whole Shorts, Reels and TikTok route.",
+          "Opening the video with a 20 second intro before saying what it is about.",
+          "Changing clothes and hairstyle between pieces that will be published the same day.",
+          "Ignoring sound: a good microphone matters more than an expensive camera.",
+          "Not recording any piece meant for ads and depending only on the algorithm."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "It makes sense if you already publish regularly and want to level up or monetise with brands. If you are still testing what to talk about, start with a short session and define your topic first."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "question": "How long is a session for a YouTuber or streamer?",
+        "answer": "Between 2 and 3 hours for one long video, 10 to 12 clips and an ad piece. If you record several channel videos, book a 4-hour block."
+      },
+      {
+        "type": "faq",
+        "question": "Can I bring my own gear?",
+        "answer": "Yes. You can bring your camera, microphone or editing laptop. Tell us beforehand so we can set up light and sound around it."
+      },
+      {
+        "type": "faq",
+        "question": "Can you record vertical and horizontal at the same time?",
+        "answer": "Yes. With two cameras we record the long video horizontally and the clips vertically, and reframe in editing so each format looks clean."
+      },
+      {
+        "type": "faq",
+        "question": "Do you deliver edited videos?",
+        "answer": "It depends on the service. With Solo Grabación you receive raw footage. With Grabación + Edición we edit in DaVinci Resolve and CapCut with subtitles. Producción Completa includes scripting and direction."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you are a creator and want to record in Madrid, write to us at /#contacto with your channel and what you want to achieve, and A0Studios will propose the session."
+      }
+    ],
+  },
 }

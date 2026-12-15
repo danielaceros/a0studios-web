@@ -18655,6 +18655,147 @@ export const blogPosts: BlogPost[] = [
       }
     ],
   },
+  {
+    slug: "grabar-contenido-youtubers-streamers-madrid",
+    title: "Grabar contenido para youtubers, streamers y creadores en Madrid: cómo preparar la sesión",
+    description:
+      "Cómo grabar contenido para youtubers, streamers y creadores en un estudio de Madrid: qué piezas grabar en una sesión, cómo sacar clips verticales y preparar anuncios.",
+    publishedAt: "2026-12-15",
+    readingTime: "5 min",
+    category: "Guía",
+    tags: ["youtubers", "streamers", "creadores de contenido", "estudio madrid", "clips verticales", "anuncios"],
+    keyword: "grabar contenido para youtubers streamers y creadores en madrid",
+    intent: "informacional",
+    excerpt:
+      "Una sesión de 3 horas en Madrid da para un vídeo largo, una docena de clips verticales y una pieza de anuncio. Cómo organizarla si vives de tu canal.",
+    seoTitle: "Grabar contenido para youtubers y creadores en Madrid",
+    metaDescription:
+      "Grabar contenido para youtubers, streamers y creadores en Madrid: qué piezas grabar en 3 horas, cómo sacar clips verticales y preparar anuncios.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        "type": "paragraph",
+        "text": "Si eres youtuber, streamer o creador y quieres grabar en un estudio en Madrid, lo que más rinde es una sesión de 3 horas con tres bloques: un vídeo largo de 8 a 12 minutos, entre 10 y 12 clips verticales para Shorts, Reels y TikTok, y una pieza de 30 a 45 segundos que sirva como anuncio. Una mañana te deja material para dos o tres semanas de publicación sin grabar en casa."
+      },
+      {
+        "type": "paragraph",
+        "text": "En A0Studios, en Ronda de Atocha 16, 7ª planta, no te alquilamos solo una pared bonita. Nuestro equipo dirige la sesión con mentalidad de anuncios y de venta: qué gancho retiene los primeros 3 segundos, qué clip enseña tu producto o tu canal y qué pieza merece presupuesto en Meta Ads o en TikTok Ads."
+      },
+      {
+        "type": "image",
+        "src": "/blog/grabar-contenido-youtubers-streamers-madrid/hero.webp",
+        "alt": "Micrófono de estudio con auriculares sobre un escritorio de creador de contenido",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Por qué grabar en estudio si ya tienes un setup en casa"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un setup casero funciona hasta que el vídeo tiene que sostener una marca o una campaña. Los problemas de siempre son eco en la sala, luz que cambia con las horas y un fondo que se parece al de miles de canales. En el estudio controlas sonido y luz, y eso se nota en la retención."
+      },
+      {
+        "type": "paragraph",
+        "text": "Además, grabar fuera de casa cambia el ritmo: llegas con un guion, tienes tres horas y sales con todo hecho. Sin lavadora de fondo ni vecinos. Y si trabajas con marcas, entregar un vídeo con calidad de estudio te permite subir tarifa."
+      },
+      {
+        "type": "paragraph",
+        "text": "Un matiz: si tu contenido es directo con chat en vivo, el estudio sirve para grabar las piezas editadas, las intros y los vídeos de canal, no para sustituir el directo diario."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cómo organizar la sesión de grabación"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Graba primero el vídeo largo"
+      },
+      {
+        "type": "paragraph",
+        "text": "Va primero, con la energía de la mañana. Llega con un guion de puntos, no con un texto leído, y con el título y la miniatura pensados. Con una Sony A7 y micrófono de solapa, un vídeo de 10 minutos suele necesitar entre 60 y 90 minutos con repeticiones. Para repartir bien las horas, mira /blog/cuanto-dura-sesion-grabacion-aprovecharla."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Saca clips verticales de una sola idea"
+      },
+      {
+        "type": "paragraph",
+        "text": "Entre 10 y 12 clips de 30 a 45 segundos, grabados en vertical y con el gancho en la primera frase. Un clip cada 6 minutos es un ritmo realista. Cada uno responde una sola pregunta: un truco, un error, una opinión. Los montamos después con subtítulos en DaVinci Resolve o CapCut."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Reserva 20 minutos para una pieza de anuncio"
+      },
+      {
+        "type": "paragraph",
+        "text": "Si vas a promocionar un curso, un producto o tu membresía, graba una pieza de 30 a 45 segundos con dos aperturas distintas. Con dos ganchos puedes probar cuál retiene mejor antes de repartir presupuesto. Es la parte que casi nadie planifica y la que más rentabiliza la sesión."
+      },
+      {
+        "type": "image",
+        "src": "/blog/grabar-contenido-youtubers-streamers-madrid/mid.webp",
+        "alt": "Creador de contenido editando vídeo en DaVinci Resolve en un portátil",
+        "width": 1920,
+        "height": 1280
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Errores comunes al grabar contenido de creador"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Llegar sin guion y gastar la mitad de la sesión decidiendo de qué hablar.",
+          "Grabar solo en horizontal y perder todo el recorrido de Shorts, Reels y TikTok.",
+          "Empezar el vídeo con una intro de 20 segundos antes de decir de qué va.",
+          "Cambiar de ropa y de peinado entre piezas que luego se publican el mismo día.",
+          "Ignorar el sonido: un buen micrófono importa más que una cámara cara.",
+          "No grabar ninguna pieza pensada para anuncio y depender solo del algoritmo."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Tiene sentido si ya publicas con cierta regularidad y quieres subir de nivel o monetizar con marcas. Si aún estás probando de qué hablar, empieza con una sesión corta y define antes tu tema."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Preguntas frecuentes"
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto dura una sesión para un youtuber o streamer?",
+        "answer": "Entre 2 y 3 horas para un vídeo largo, 10 a 12 clips y una pieza de anuncio. Si grabas varios vídeos de canal, reserva un bloque de 4 horas."
+      },
+      {
+        "type": "faq",
+        "question": "¿Puedo traer mi propio equipo?",
+        "answer": "Sí. Puedes traer tu cámara, tu micrófono o tu ordenador de edición. Cuéntanoslo antes para preparar luz y sonido a tu medida."
+      },
+      {
+        "type": "faq",
+        "question": "¿Podéis grabar en vertical y en horizontal a la vez?",
+        "answer": "Sí. Con dos cámaras grabamos el vídeo largo en horizontal y los clips en vertical, y reencuadramos en edición para que cada formato quede limpio."
+      },
+      {
+        "type": "faq",
+        "question": "¿Entregáis los vídeos editados?",
+        "answer": "Depende del servicio. Con Solo Grabación recibes el material en bruto. Con Grabación + Edición montamos en DaVinci Resolve y CapCut con subtítulos. Producción Completa incluye guion y dirección."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si eres creador y quieres grabar en Madrid, escríbenos en /#contacto con tu canal y qué quieres conseguir, y desde A0Studios te proponemos la sesión."
+      }
+    ],
+  },
 ];
 
 export function getAllPosts() {

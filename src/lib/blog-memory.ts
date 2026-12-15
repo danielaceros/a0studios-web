@@ -1343,6 +1343,14 @@ export const blogMemory: BlogMemoryEntry[] = [
     status: "published",
     notes: "Auto-generado por blog-auto-a0studios. SC: sin datos (invalid_grant en API), fallback evergreen vertical (nuevo sector empresas industriales y B2B, distinto de startups-saas y asesorias-consultoras). Imágenes Unsplash (Adrian Sulyok, Campaign Creators).",
   },
+  {
+    slug: "grabar-contenido-youtubers-streamers-madrid",
+    keyword: "grabar contenido para youtubers streamers y creadores en madrid",
+    intent: "informacional",
+    createdAt: "2026-12-15",
+    status: "published",
+    notes: "Auto-generado por blog-auto-a0studios. SC: sin datos (invalid_grant en API), fallback evergreen vertical (nuevo sector youtubers, streamers y creadores; listas prioridad 1/2 y rotación agotadas). Imágenes Unsplash (Will Francis, TheRegisti).",
+  },
 ];
 
 export function findSimilarTopic(term: string) {
