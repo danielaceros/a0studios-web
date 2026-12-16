@@ -7699,4 +7699,142 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       }
     ],
   },
+  "grabar-contenido-escuelas-idiomas-profesores-madrid": {
+    title: "Recording Content for Language Schools and Teachers in Madrid: How to Prepare the Session",
+    description:
+      "How to record content as a language school or teacher in a Madrid studio: which pieces to shoot, how to film mini lessons and how to prepare an enrolment ad.",
+    readingTime: "5 min read",
+    category: "Guide",
+    tags: ["language schools", "teachers", "Madrid studio", "organic content", "ads", "personal brand"],
+    keyword: "language school video madrid",
+    excerpt:
+      "Students want to hear you before they enrol. What to record in a single Madrid session: an introduction, vertical mini lessons and an enrolment ad.",
+    seoTitle: "Video Content for Language Schools in Madrid",
+    metaDescription:
+      "Video content for language schools and teachers in Madrid: which pieces to record in a 3-hour session, mini lessons and an enrolment ad.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        "type": "paragraph",
+        "text": "If you run a language school or teach languages and want to record content in Madrid, what works best is a 3-hour session with three pieces: a 60 to 90 second introduction video, 10 to 12 vertical clips of 30 to 45 seconds with a mini lesson, and an ad to bring in enrolments. One morning gives you a month of social content and a piece ready to test on Meta Ads."
+      },
+      {
+        "type": "paragraph",
+        "text": "At A0Studios, at Ronda de Atocha 16, 7th floor, we don't just lend you a lit room. Our team directs the session with an advertising and sales mindset: which hook opens the clip, which phrase you teach in 30 seconds and which call to action leads to a trial lesson. Language content is full of loose vocabulary and short on pieces that make someone book."
+      },
+      {
+        "type": "image",
+        "src": "/blog/grabar-contenido-escuelas-idiomas-profesores-madrid/hero.webp",
+        "alt": "Bright classroom with a whiteboard where a teacher gives a lesson",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Why video works for language schools and private teachers"
+      },
+      {
+        "type": "paragraph",
+        "text": "Anyone looking for a teacher or an academy wants to check two things before writing: that they understand you when you speak and that the class won't be boring. A text on your website can't show that. A 60 second video with your accent, your pace and a real example answers both doubts."
+      },
+      {
+        "type": "paragraph",
+        "text": "A 30 second mini lesson is also the ideal social format: it teaches something useful, shows your method and ends with a natural invitation. One phrase or a typical mistake explained well beats a list of 20 words."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you teach children, students are not filmed without written consent from their guardians. In the studio you record alone against a clean backdrop, and the real classroom stays off camera."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How to organise the recording session"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Start with the introduction video"
+      },
+      {
+        "type": "paragraph",
+        "text": "It goes first, while you have the most energy. Structure: who you teach, which method you use, what the first lesson looks like and how to book. Use a teleprompter so you don't lose the thread, but read with pauses. If it is your first time on camera, 5 or 6 takes are normal."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Record mini lessons with a single idea"
+      },
+      {
+        "type": "paragraph",
+        "text": "Between 10 and 12 clips of 30 to 45 seconds, each with one mistake or expression: the difference between two easily confused words, a phrase for a meeting or a tricky pronunciation. With a Sony A7 in vertical and a lavalier microphone, one clip every 5 minutes is a realistic pace if the script is ready. If you teach in two languages, record one batch of each."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Reserve a block for the enrolment ad"
+      },
+      {
+        "type": "paragraph",
+        "text": "Record a 30 to 45 second piece with two different openings: a question about the student's level and a direct statement about your method. It adds 10 minutes and lets you test on Meta Ads which hook brings more trial lesson requests. To split the hours well, see /en/blog/how-long-recording-session-lasts."
+      },
+      {
+        "type": "image",
+        "src": "/blog/grabar-contenido-escuelas-idiomas-profesores-madrid/mid.webp",
+        "alt": "Person with headphones in front of a laptop recording a video lesson",
+        "width": 1920,
+        "height": 1280
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common mistakes when recording language content"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Recording only vocabulary lists with no context, which don't show how you teach.",
+          "Speaking too fast or in a lecture tone instead of a conversational one.",
+          "Promising fluency within a fixed time, which you can't guarantee and which clashes with ad policies.",
+          "Opening the video with a long introduction before teaching anything useful.",
+          "Recording one long video instead of short pieces that can be published over weeks.",
+          "Recording no ad at all and relying only on organic reach."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "It makes sense if your schedule depends on people finding you and trusting your method before the first lesson. If you are not yet sure which level or student profile you want to attract, define that first and then record."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "question": "How long is a session for a teacher or a language school?",
+        "answer": "Between 2 and 3 hours for an introduction video, 10 to 12 vertical mini lessons and an ad with two openings. If you also want a recorded course, book a separate 4-hour block."
+      },
+      {
+        "type": "faq",
+        "question": "Can I record with my students?",
+        "answer": "We don't recommend it. With minors you need written consent from guardians, and even then it is cleaner to record in the studio only with you and use examples without students."
+      },
+      {
+        "type": "faq",
+        "question": "Do I need to bring my own equipment?",
+        "answer": "No. We provide Sony A7 cameras, microphones, lighting and a teleprompter. You just bring the script, your outfit and the ideas for the mini lessons."
+      },
+      {
+        "type": "faq",
+        "question": "Do you deliver edited videos?",
+        "answer": "It depends on the service. With Solo Grabación you receive raw footage. With Grabación + Edición we edit in DaVinci Resolve and CapCut with subtitles and platform formats. Producción Completa also covers the script and strategy."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you teach languages or run a school and want to record in Madrid, write to us at /#contacto with your service and the kind of pieces you need, and A0Studios will propose the session plan."
+      }
+    ],
+  },
 }

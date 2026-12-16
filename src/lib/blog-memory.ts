@@ -1351,6 +1351,15 @@ export const blogMemory: BlogMemoryEntry[] = [
     status: "published",
     notes: "Auto-generado por blog-auto-a0studios. SC: sin datos (invalid_grant en API), fallback evergreen vertical (nuevo sector youtubers, streamers y creadores; listas prioridad 1/2 y rotación agotadas). Imágenes Unsplash (Will Francis, TheRegisti).",
   },
+  {
+    slug: "grabar-contenido-escuelas-idiomas-profesores-madrid",
+    keyword: "grabar contenido para escuelas de idiomas y profesores en madrid",
+    intent: "informacional",
+    createdAt: "2026-12-16",
+    status: "published",
+    notes:
+      "Auto-generado por blog-auto-a0studios. SC: sin datos (RefreshError invalid_grant en consultas 90d/28d, token OAuth caducado, escalar a Dani). Fallback evergreen: listas Prioridad 1 y 2 agotadas, se elige vertical nuevo (escuelas de idiomas y profesores), hermano de academias, ponentes y coaches. Imágenes Unsplash (Centre for Ageing Better, Wes Hicks). EN publicado en el mismo commit.",
+  },
 ];
 
 export function findSimilarTopic(term: string) {

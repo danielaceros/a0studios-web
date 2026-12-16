@@ -18796,6 +18796,147 @@ export const blogPosts: BlogPost[] = [
       }
     ],
   },
+  {
+    slug: "grabar-contenido-escuelas-idiomas-profesores-madrid",
+    title: "Grabar contenido para escuelas de idiomas y profesores en Madrid: cómo preparar la sesión",
+    description:
+      "Cómo grabar contenido como escuela de idiomas o profesor en un estudio de Madrid: qué piezas grabar, cómo hacer mini clases en vídeo y cómo preparar un anuncio de matrículas.",
+    publishedAt: "2026-12-16",
+    readingTime: "5 min",
+    category: "Guía",
+    tags: ["escuelas de idiomas", "profesores", "estudio madrid", "contenido orgánico", "anuncios", "marca personal"],
+    keyword: "grabar contenido para escuelas de idiomas y profesores en madrid",
+    intent: "informacional",
+    excerpt:
+      "Quien busca profesor quiere oírte antes de apuntarse. Qué grabar en una sola sesión en Madrid para tener presentación, mini clases en vertical y un anuncio de matrículas.",
+    seoTitle: "Grabar contenido para escuelas de idiomas en Madrid",
+    metaDescription:
+      "Grabar contenido para escuelas de idiomas y profesores en Madrid: qué piezas grabar en una sesión de 3 horas, mini clases y anuncio de matrículas.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        "type": "paragraph",
+        "text": "Si tienes una escuela de idiomas o das clases como profesor y quieres grabar contenido en Madrid, lo que mejor funciona es una sesión de 3 horas con tres piezas: un vídeo de presentación de 60 a 90 segundos, entre 10 y 12 clips verticales de 30 a 45 segundos con una mini clase y un anuncio para captar matrículas. Con una mañana tienes material para un mes de redes y una pieza lista para probar en Meta Ads."
+      },
+      {
+        "type": "paragraph",
+        "text": "En A0Studios, en Ronda de Atocha 16, 7ª planta, no te prestamos solo un espacio con luz. Dirigimos la sesión con mentalidad de anuncios y de venta: qué gancho abre el clip, qué frase enseñas en 30 segundos y qué llamada a la acción lleva a pedir una clase de prueba. En idiomas hay mucho contenido de vocabulario suelto y poco que haga reservar."
+      },
+      {
+        "type": "image",
+        "src": "/blog/grabar-contenido-escuelas-idiomas-profesores-madrid/hero.webp",
+        "alt": "Pizarra y aula luminosa donde una profesora imparte una clase",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Por qué el vídeo funciona en escuelas de idiomas y clases particulares"
+      },
+      {
+        "type": "paragraph",
+        "text": "Quien busca un profesor o una academia quiere comprobar dos cosas antes de escribir: que te entiende cuando hablas y que la clase no será aburrida. Eso no se transmite con un texto en la web. Un vídeo de 60 segundos con tu acento, tu ritmo y un ejemplo real resuelve las dos dudas."
+      },
+      {
+        "type": "paragraph",
+        "text": "Además, una mini clase de 30 segundos es el formato ideal para redes: enseña algo útil, demuestra tu método y termina con una invitación natural. Una frase o un error típico bien explicado funciona mejor que una lista de 20 palabras."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si das clases a niños o menores, no se graba a alumnos sin autorización por escrito de sus tutores. En el estudio grabas tú, con un fondo cuidado, y el aula real queda fuera de cámara."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cómo organizar la sesión de grabación"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Empieza por el vídeo de presentación"
+      },
+      {
+        "type": "paragraph",
+        "text": "Va primero, cuando tienes más energía. Estructura: a quién enseñas, qué método usas, cómo es la primera clase y cómo reservar. Con teleprompter para no perder el hilo, pero leyendo con pausas. Si es tu primera vez delante de cámara, 5 o 6 tomas son normales."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Graba mini clases con una sola idea"
+      },
+      {
+        "type": "paragraph",
+        "text": "Entre 10 y 12 clips de 30 a 45 segundos, cada uno con un solo error o expresión: la diferencia entre dos palabras que se confunden, una frase para una reunión o una pronunciación difícil. Con una Sony A7 en vertical y un micrófono de solapa, un clip cada 5 minutos es un ritmo realista si el guion está listo. Si das clases en dos idiomas, graba una tanda de cada uno."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Reserva un bloque para el anuncio de matrículas"
+      },
+      {
+        "type": "paragraph",
+        "text": "Graba una pieza de 30 a 45 segundos con dos aperturas distintas: una pregunta sobre el nivel del alumno y una afirmación directa sobre el método. Son 10 minutos más y te permiten testear en Meta Ads qué gancho trae más solicitudes de clase de prueba. Para repartir bien las horas, mira /blog/cuanto-dura-sesion-grabacion-aprovecharla."
+      },
+      {
+        "type": "image",
+        "src": "/blog/grabar-contenido-escuelas-idiomas-profesores-madrid/mid.webp",
+        "alt": "Persona con auriculares ante un portátil grabando una clase en vídeo",
+        "width": 1920,
+        "height": 1280
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Errores comunes al grabar contenido de idiomas"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Grabar solo listas de vocabulario sin contexto, que no muestran cómo enseñas.",
+          "Hablar demasiado rápido o con un tono de clase magistral en lugar de conversacional.",
+          "Prometer fluidez en un plazo fijo, algo que no puedes garantizar y que choca con las políticas de anuncios.",
+          "Abrir el vídeo con una presentación larga antes de enseñar algo útil.",
+          "Grabar un único vídeo largo en lugar de piezas cortas que se publiquen durante semanas.",
+          "No grabar ningún anuncio y depender solo del alcance orgánico."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Tiene sentido si tu agenda depende de que te encuentren y confíen en tu método antes de la primera clase. Si todavía no tienes claro qué nivel o perfil de alumno quieres captar, defínelo primero y después graba."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Preguntas frecuentes"
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto dura una sesión para un profesor o una escuela de idiomas?",
+        "answer": "Entre 2 y 3 horas para un vídeo de presentación, 10 a 12 mini clases verticales y un anuncio con dos aperturas. Si quieres además un curso grabado, mejor reservar un bloque aparte de 4 horas."
+      },
+      {
+        "type": "faq",
+        "question": "¿Puedo grabar con mis alumnos?",
+        "answer": "No es lo que recomendamos. Con menores hace falta autorización escrita de los tutores y, aun así, es más limpio grabar en el estudio solo contigo y usar ejemplos sin alumnos."
+      },
+      {
+        "type": "faq",
+        "question": "¿Hace falta traer equipo propio?",
+        "answer": "No. Ponemos cámaras Sony A7, micrófonos, iluminación y teleprompter. Solo traes el guion, el vestuario y las ideas de las mini clases."
+      },
+      {
+        "type": "faq",
+        "question": "¿Entregáis los vídeos editados?",
+        "answer": "Depende del servicio. Con Solo Grabación te llevas el material en bruto. Con Grabación + Edición montamos en DaVinci Resolve y CapCut con subtítulos y formatos por plataforma. En Producción Completa nos encargamos también del guion y la estrategia."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si das clases de idiomas o dirigís una escuela y queréis grabar en Madrid, escríbenos en /#contacto con tu servicio y el tipo de piezas que necesitas, y en A0Studios te proponemos el plan de sesión."
+      }
+    ],
+  },
 ];
 
 export function getAllPosts() {
