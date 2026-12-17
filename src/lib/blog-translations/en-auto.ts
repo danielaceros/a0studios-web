@@ -7837,4 +7837,146 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       }
     ],
   },
+  "grabar-contenido-servicios-a-domicilio-oficios-madrid": {
+    title: "Recording Content for Home Service and Trades Businesses in Madrid",
+    description:
+      "How to record content as a plumber, electrician or home service company in a Madrid studio: which pieces to shoot, how to show your work and how to prepare local ads.",
+    readingTime: "5 min read",
+    category: "Guide",
+    tags: ["home services", "trades", "Madrid studio", "organic content", "ads", "local lead generation"],
+    keyword: "trades business video madrid",
+    excerpt:
+      "Someone with a burst pipe wants a trustworthy pro who answers fast. What to record in a single Madrid session: an introduction, tip clips and a local lead ad.",
+    seoTitle: "Video Content for Trades Businesses in Madrid",
+    metaDescription:
+      "Video content for home service and trades businesses in Madrid: which pieces to record in a 3-hour session and how to prepare local lead ads.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        type: "paragraph",
+        text: "If you run a plumbing, electrical, locksmith, HVAC or any home service business in Madrid, what works best is a 3-hour session with three pieces: a 60 to 90 second introduction video, 10 to 12 tip clips of 30 to 45 seconds and an ad to bring in calls from your area. One morning gives you a month of social content and a piece ready to test on Meta Ads.",
+      },
+      {
+        type: "paragraph",
+        text: "At A0Studios, at Ronda de Atocha 16, 7th floor, we don't just lend you a lit room. Our team directs the session with an advertising and sales mindset: which hook opens the clip, which tip you give in 30 seconds and which call to action gets people to contact you. A customer with a breakdown doesn't compare résumés, they compare who feels trustworthy in ten seconds.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-servicios-a-domicilio-oficios-madrid/hero.webp",
+        alt: "Chrome socket wrench heads arranged on a metal rail, tools of the trades",
+        width: 1920,
+        height: 1280,
+        priority: true,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Why video works for home service businesses",
+      },
+      {
+        type: "paragraph",
+        text: "In a trade, you step into someone's home. Before calling, the customer wants to know who you are, how you speak and whether you seem reliable. A one-minute video where you introduce yourself, explain which areas you cover and what a first visit looks like answers that better than any text.",
+      },
+      {
+        type: "paragraph",
+        text: "The sector also competes almost always on price and on who shows up first. A profile with your own videos, giving concrete tips such as what to do when the circuit breaker trips or how to spot a leak, sets you apart without spending more on ads.",
+      },
+      {
+        type: "paragraph",
+        text: "One caveat: the studio doesn't replace your real jobs. Here you record the on-camera part with good image and sound. The work in the customer's home is filmed separately, with their permission, or covered with footage of tools and materials.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How to organise the recording session",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Start with the introduction video",
+      },
+      {
+        type: "paragraph",
+        text: "It goes first, with your morning energy. Structure: who you are, which services you offer, which parts of Madrid you cover, how fast you respond and how to get in touch. Use the teleprompter so you don't lose the thread, but read slowly. If you've never filmed, 5 or 6 takes are normal and the last one is usually the keeper.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Record tip clips with a single idea",
+      },
+      {
+        type: "paragraph",
+        text: "Between 10 and 12 clips, each answering a question customers really ask: how much it costs to replace a socket, when to service a boiler, what to do before the technician arrives. With a Sony A7 shooting vertical and a lavalier microphone, one clip every 6 minutes is a realistic pace. If you can't give a fixed price, give a range and explain what it depends on.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Set aside 20 minutes for a local ad",
+      },
+      {
+        type: "paragraph",
+        text: "To bring in calls, record a 30 to 45 second piece with two different openings: a question about the most common breakdown and a statement about your response time. With two hooks you can test on Meta Ads, targeting your area, which one holds attention better. To split the hours well, read /en/blog/how-long-recording-session-lasts.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-servicios-a-domicilio-oficios-madrid/mid.webp",
+        alt: "Person recording a video with a mobile phone",
+        width: 1920,
+        height: 1280,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Common mistakes when recording trades content",
+      },
+      {
+        type: "list",
+        items: [
+          "Filming in the workshop or the van with background noise and poor light.",
+          "Talking only about how good you are instead of solving a specific customer question.",
+          "Quoting exact prices you can't keep, instead of ranges with conditions.",
+          "Showing a customer's address or details on screen without their permission.",
+          "Recording one long video instead of short pieces you can publish over weeks.",
+          "Not saying which areas you cover, the first thing someone searching nearby wants to know.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "It makes sense if you depend on being found and called before the competition. If you're not yet sure which services you want to sell more of, define that first and then record.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Frequently asked questions",
+      },
+      {
+        type: "faq",
+        question: "How long is a session for a trades business?",
+        answer:
+          "Between 2 and 3 hours for an introduction video, 10 to 12 tip clips and an ad with two openings. If you also want to film several services separately, book a 4-hour block.",
+      },
+      {
+        type: "faq",
+        question: "Can I record my real work in the studio?",
+        answer:
+          "The studio is for the on-camera part. For real jobs we recommend filming separately, with the customer's permission, and combining it in editing with the studio pieces.",
+      },
+      {
+        type: "faq",
+        question: "Do I need to bring my own equipment?",
+        answer:
+          "No. We provide Sony A7 cameras, microphones, lighting and a teleprompter. You just bring the script, your uniform or work clothes and the ideas for the clips.",
+      },
+      {
+        type: "faq",
+        question: "Do you deliver edited videos?",
+        answer:
+          "It depends on the service. With Recording Only you receive raw footage. With Recording + Editing we edit in DaVinci Resolve and CapCut with subtitles and platform formats. Full Production also covers the script and strategy.",
+      },
+      {
+        type: "paragraph",
+        text: "If you run a trades or home service business and want to record in Madrid, write to us at /#contacto with your service and the kind of pieces you need, and A0Studios will propose the session plan.",
+      },
+    ],
+  },
 }

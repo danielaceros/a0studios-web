@@ -18937,6 +18937,151 @@ export const blogPosts: BlogPost[] = [
       }
     ],
   },
+  {
+    slug: "grabar-contenido-servicios-a-domicilio-oficios-madrid",
+    title: "Grabar contenido para empresas de servicios a domicilio y oficios en Madrid",
+    description:
+      "Cómo grabar contenido como fontanero, electricista o empresa de servicios a domicilio en un estudio de Madrid: qué piezas grabar, cómo mostrar tu trabajo y cómo preparar anuncios.",
+    publishedAt: "2026-12-17",
+    readingTime: "5 min",
+    category: "Guía",
+    tags: ["servicios a domicilio", "oficios", "estudio madrid", "contenido orgánico", "anuncios", "captación local"],
+    keyword: "grabar contenido para empresas de servicios a domicilio y oficios en madrid",
+    intent: "informacional",
+    excerpt:
+      "Quien necesita un fontanero o un electricista busca a alguien de confianza que conteste rápido. Qué grabar en una sola sesión en Madrid para tener presentación, clips de consejos y un anuncio de captación local.",
+    seoTitle: "Grabar contenido para empresas de oficios en Madrid",
+    metaDescription:
+      "Grabar contenido para empresas de servicios a domicilio y oficios en Madrid: qué piezas grabar en una sesión de 3 horas y cómo preparar anuncios locales.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        type: "paragraph",
+        text: "Si tienes una empresa de fontanería, electricidad, cerrajería, climatización o cualquier servicio a domicilio en Madrid, lo que mejor funciona es una sesión de 3 horas con tres piezas: un vídeo de presentación de 60 a 90 segundos, entre 10 y 12 clips de consejos de 30 a 45 segundos y un anuncio para captar llamadas en tu zona. Con una mañana tienes material para un mes de redes y una pieza lista para probar en Meta Ads.",
+      },
+      {
+        type: "paragraph",
+        text: "En A0Studios, en Ronda de Atocha 16, 7ª planta, no te prestamos solo una sala con luz. Nuestro equipo dirige la sesión con mentalidad de anuncios y de venta: qué gancho abre el clip, qué consejo das en 30 segundos y qué llamada a la acción lleva a que te contacten. Un cliente con una avería no compara currículums, compara quién le da más confianza en diez segundos.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-servicios-a-domicilio-oficios-madrid/hero.webp",
+        alt: "Llaves de carraca cromadas ordenadas en una barra metálica, herramientas de un oficio",
+        width: 1920,
+        height: 1280,
+        priority: true,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Por qué el vídeo funciona en servicios a domicilio",
+      },
+      {
+        type: "paragraph",
+        text: "En un oficio dejas entrar a alguien en tu casa. Antes de llamar, el cliente quiere saber quién es, cómo habla y si parece fiable. Un vídeo de un minuto en el que te presentas, explicas qué zonas cubres y cómo es una primera visita responde a eso mejor que cualquier texto.",
+      },
+      {
+        type: "paragraph",
+        text: "Además, el sector compite casi siempre por precio y por quién aparece primero. Un perfil con vídeos propios, donde das consejos concretos como qué hacer si salta el diferencial o cómo detectar una fuga, te diferencia sin gastar más en anuncios.",
+      },
+      {
+        type: "paragraph",
+        text: "Un matiz: el estudio no sustituye a tus obras reales. Aquí grabas la parte en la que hablas a cámara con buena imagen y buen sonido. El trabajo en casa del cliente lo grabas aparte, con su permiso, o lo cubres con imágenes de herramientas y materiales.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Cómo organizar la sesión de grabación",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Empieza por el vídeo de presentación",
+      },
+      {
+        type: "paragraph",
+        text: "Va primero, con la energía de la mañana. Estructura: quién eres, qué servicios haces, en qué zonas de Madrid trabajas, en cuánto tiempo respondes y cómo contactar. Con teleprompter para no perder el hilo, pero leyendo despacio. Si nunca has grabado, 5 o 6 tomas son normales y la última suele ser la buena.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Graba clips de consejos con una sola idea",
+      },
+      {
+        type: "paragraph",
+        text: "Entre 10 y 12 clips, cada uno con una pregunta que te hacen de verdad: cuánto cuesta cambiar un enchufe, cuándo conviene revisar la caldera, qué hacer antes de que llegue el técnico. Con una Sony A7 en vertical y micrófono de solapa, un clip cada 6 minutos es un ritmo realista. Si no puedes dar un precio cerrado, da un rango y explica de qué depende.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Reserva 20 minutos para un anuncio local",
+      },
+      {
+        type: "paragraph",
+        text: "Para captar llamadas, graba una pieza de 30 a 45 segundos con dos aperturas distintas: una pregunta sobre la avería más habitual y una afirmación sobre tu tiempo de respuesta. Con dos ganchos puedes probar en Meta Ads, segmentando por tu zona, cuál retiene mejor. Para repartir bien las horas, mira /blog/cuanto-dura-sesion-grabacion-aprovecharla.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-servicios-a-domicilio-oficios-madrid/mid.webp",
+        alt: "Persona grabando un vídeo con un teléfono móvil",
+        width: 1920,
+        height: 1280,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Errores comunes al grabar contenido de oficios",
+      },
+      {
+        type: "list",
+        items: [
+          "Grabar en el taller o en la furgoneta con ruido de fondo y mala luz.",
+          "Hablar solo de lo bueno que eres en lugar de resolver una duda concreta del cliente.",
+          "Dar precios exactos que luego no puedes mantener, en vez de rangos con condiciones.",
+          "Mostrar el domicilio o los datos de un cliente en pantalla sin su permiso.",
+          "Grabar un único vídeo largo en lugar de piezas cortas que se publiquen durante semanas.",
+          "No decir en qué zonas trabajas, que es lo primero que quiere saber quien busca cerca.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Tiene sentido si dependes de que te encuentren y te llamen antes que a otro. Si todavía no tienes claro qué servicios quieres vender más, define eso primero y después graba.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Preguntas frecuentes",
+      },
+      {
+        type: "faq",
+        question: "¿Cuánto dura una sesión para una empresa de oficios?",
+        answer:
+          "Entre 2 y 3 horas para un vídeo de presentación, 10 a 12 clips de consejos y un anuncio con dos aperturas. Si además quieres grabar varios servicios por separado, mejor reservar un bloque de 4 horas.",
+      },
+      {
+        type: "faq",
+        question: "¿Puedo grabar mi trabajo real en el estudio?",
+        answer:
+          "El estudio sirve para la parte a cámara. Para el trabajo real recomendamos grabar aparte, con permiso del cliente, y combinarlo después en edición con las piezas del estudio.",
+      },
+      {
+        type: "faq",
+        question: "¿Hace falta traer equipo propio?",
+        answer:
+          "No. Ponemos cámaras Sony A7, micrófonos, iluminación y teleprompter. Solo traes el guion, el uniforme o la ropa de trabajo y las ideas de los clips.",
+      },
+      {
+        type: "faq",
+        question: "¿Entregáis los vídeos editados?",
+        answer:
+          "Depende del servicio. Con Solo Grabación te llevas el material en bruto. Con Grabación + Edición montamos en DaVinci Resolve y CapCut con subtítulos y formatos por plataforma. En Producción Completa nos encargamos también del guion y la estrategia.",
+      },
+      {
+        type: "paragraph",
+        text: "Si tienes una empresa de oficios o servicios a domicilio y quieres grabar en Madrid, escríbenos en /#contacto con tu servicio y el tipo de piezas que necesitas, y en A0Studios te proponemos el plan de sesión.",
+      },
+    ],
+  },
 ];
 
 export function getAllPosts() {

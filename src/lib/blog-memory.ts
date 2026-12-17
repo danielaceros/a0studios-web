@@ -1360,6 +1360,15 @@ export const blogMemory: BlogMemoryEntry[] = [
     notes:
       "Auto-generado por blog-auto-a0studios. SC: sin datos (RefreshError invalid_grant en consultas 90d/28d, token OAuth caducado, escalar a Dani). Fallback evergreen: listas Prioridad 1 y 2 agotadas, se elige vertical nuevo (escuelas de idiomas y profesores), hermano de academias, ponentes y coaches. Imágenes Unsplash (Centre for Ageing Better, Wes Hicks). EN publicado en el mismo commit.",
   },
+  {
+    slug: "grabar-contenido-servicios-a-domicilio-oficios-madrid",
+    keyword: "grabar contenido para empresas de servicios a domicilio y oficios en madrid",
+    intent: "informacional",
+    createdAt: "2026-12-17",
+    status: "published",
+    notes:
+      "Auto-generado por blog-auto-a0studios. SC: sin datos (RefreshError invalid_grant en consultas 90d/28d, token OAuth caducado, escalar a Dani). Fallback evergreen: listas Prioridad 1 y 2 agotadas, se elige vertical nuevo (servicios a domicilio y oficios). Imágenes Unsplash (Danielle-Claude Bélanger, Anirban Sarkar). EN publicado en el mismo commit.",
+  },
 ];
 
 export function findSimilarTopic(term: string) {
