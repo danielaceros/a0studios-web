@@ -19082,6 +19082,144 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "grabar-contenido-autoescuelas-formacion-vial-madrid",
+    title: "Grabar contenido para autoescuelas y formación vial en Madrid: cómo preparar la sesión",
+    description: "Cómo grabar contenido para una autoescuela en un estudio de Madrid: qué piezas grabar, cómo explicar el carnet con claridad y cómo preparar un anuncio local.",
+    publishedAt: "2026-12-18",
+    readingTime: "5 min",
+    category: "Guía",
+    tags: ["autoescuelas", "formación vial", "estudio madrid", "contenido orgánico", "anuncios locales", "carnet de conducir"],
+    keyword: "grabar contenido para autoescuelas y formacion vial en madrid",
+    intent: "informacional",
+    excerpt: "Quien busca autoescuela compara precio, trato y tasa de aprobados. Qué grabar en una sola sesión en Madrid: presentación, clips de consejos de examen y un anuncio local.",
+    seoTitle: "Grabar contenido para autoescuelas en Madrid",
+    metaDescription: "Grabar contenido para autoescuelas en Madrid: qué piezas grabar en una sesión de 3 horas, cómo explicar el carnet y preparar un anuncio local.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        "type": "paragraph",
+        "text": "Si tienes una autoescuela en Madrid y quieres grabar contenido, lo que mejor funciona es una sesión de 3 horas con tres piezas: un vídeo de presentación de 60 a 90 segundos, entre 10 y 12 clips de 30 a 45 segundos con consejos de examen y un anuncio local para captar alumnos nuevos de tu zona. Con una mañana tienes un mes de redes y una pieza lista para probar en Meta Ads."
+      },
+      {
+        "type": "paragraph",
+        "text": "En A0Studios, en Ronda de Atocha 16, 7ª planta, no solo prestamos una sala con luz. Dirigimos la sesión con mentalidad de anuncios y de venta: qué gancho abre el clip, qué consejo das en 30 segundos y qué llamada a la acción hace que te escriban. Quien busca autoescuela compara trato y confianza casi tanto como el precio."
+      },
+      {
+        "type": "image",
+        "src": "/blog/grabar-contenido-autoescuelas-formacion-vial-madrid/hero.webp",
+        "alt": "Instructor de autoescuela explicando algo a un alumno junto a un cono de tráfico",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Por qué el vídeo funciona para una autoescuela"
+      },
+      {
+        "type": "paragraph",
+        "text": "El alumno pasa muchas horas contigo en un coche. Antes de matricularse quiere saber cómo hablas, cómo explicas y si vas a tener paciencia. Un vídeo de un minuto en el que te presentas y cuentas cómo es la primera clase responde a eso mejor que cualquier texto."
+      },
+      {
+        "type": "paragraph",
+        "text": "El sector compite sobre todo en precio y cercanía. Si publicas clips con respuestas concretas, como qué errores suspenden más el práctico o cuántas clases suelen hacer falta, te diferencias sin bajar tarifas y la gente te encuentra antes de comparar."
+      },
+      {
+        "type": "paragraph",
+        "text": "Un matiz: el estudio no sustituye a las clases reales. Aquí grabas la parte a cámara con buena imagen y sonido. Las imágenes del coche y de las prácticas se filman aparte, con permiso de cada alumno."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cómo organizar la sesión de grabación"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Empieza por el vídeo de presentación"
+      },
+      {
+        "type": "paragraph",
+        "text": "Va primero, con tu energía de la mañana. Estructura: quién eres, qué permisos preparas, en qué zonas de Madrid das clase, cómo es la primera clase y cómo matricularse. Con teleprompter para no perder el hilo, leyendo despacio. Si nunca has grabado, 5 o 6 tomas son normales y la última suele ser la buena."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Graba clips de consejos con una sola idea"
+      },
+      {
+        "type": "paragraph",
+        "text": "Entre 10 y 12 clips, cada uno con una pregunta real: cómo se hace una rotonda, qué se mira en una maniobra de aparcamiento, cuándo conviene presentarse al teórico. Con una Sony A7 en vertical y un micrófono de solapa, un clip cada 6 minutos es un ritmo realista. Si no puedes dar un precio cerrado, da un rango y explica de qué depende."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Reserva 20 minutos para un anuncio local"
+      },
+      {
+        "type": "paragraph",
+        "text": "Para captar matrículas, graba una pieza de 30 a 45 segundos con dos aperturas distintas: una pregunta sobre el miedo al examen y una afirmación sobre tu tasa de aprobados reales, solo si puedes demostrarla. Así puedes probar en Meta Ads, segmentando por tu barrio, cuál retiene mejor. Para repartir bien las horas, mira /blog/cuanto-dura-sesion-grabacion-aprovecharla."
+      },
+      {
+        "type": "image",
+        "src": "/blog/grabar-contenido-autoescuelas-formacion-vial-madrid/mid.webp",
+        "alt": "Cámara de cine sobre trípode preparada para grabar en un estudio",
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Errores comunes al grabar contenido de formación vial"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Grabar en el coche con ruido de tráfico y mala luz, en lugar de a cámara en estudio.",
+          "Hablar solo de lo buena que es la autoescuela en vez de resolver una duda concreta del alumno.",
+          "Prometer aprobar a la primera, algo que no puedes garantizar y que genera desconfianza.",
+          "Mostrar a alumnos reconocibles o matrículas de vehículos sin su permiso.",
+          "Grabar un vídeo largo en vez de piezas cortas publicables durante semanas.",
+          "No decir en qué zonas das clase, lo primero que mira quien busca cerca."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Tiene sentido si dependes de que te encuentren antes que a la competencia del barrio. Si aún no has decidido qué permisos quieres vender más, define eso primero y graba después."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Preguntas frecuentes"
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto dura una sesión para una autoescuela?",
+        "answer": "Entre 2 y 3 horas para un vídeo de presentación, 10 a 12 clips de consejos y un anuncio con dos aperturas. Si quieres además grabar clases teóricas, reserva un bloque aparte de 4 horas."
+      },
+      {
+        "type": "faq",
+        "question": "¿Puedo grabar dentro del coche en el estudio?",
+        "answer": "El estudio sirve para la parte a cámara. Para el interior del coche recomendamos filmar aparte, con permiso del alumno, y combinarlo en edición con las piezas del estudio."
+      },
+      {
+        "type": "faq",
+        "question": "¿Hace falta traer equipo propio?",
+        "answer": "No. Ponemos cámaras Sony A7, micrófonos, iluminación y teleprompter. Solo traes el guion, el vestuario y las ideas de los clips."
+      },
+      {
+        "type": "faq",
+        "question": "¿Entregáis los vídeos editados?",
+        "answer": "Depende del servicio. Con Solo Grabación te llevas el material en bruto. Con Grabación + Edición montamos en DaVinci Resolve y CapCut con subtítulos y formatos por plataforma. En Producción Completa nos encargamos también del guion y la estrategia."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si tienes una autoescuela y quieres grabar en Madrid, escríbenos en /#contacto con tu servicio y el tipo de piezas que necesitas, y en A0Studios te proponemos el plan de sesión."
+      }
+    ],
+  },
 ];
 
 export function getAllPosts() {

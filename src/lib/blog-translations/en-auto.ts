@@ -7979,4 +7979,139 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       },
     ],
   },
+  "grabar-contenido-autoescuelas-formacion-vial-madrid": {
+    title: "Recording Content for Driving Schools in Madrid",
+    description: "How to record content for a driving school in a Madrid studio: which pieces to shoot, how to explain the licence clearly and how to prepare a local ad.",
+    readingTime: "5 min read",
+    category: "Guide",
+    tags: ["driving schools", "road training", "Madrid studio", "organic content", "local ads", "driving licence"],
+    keyword: "driving school video madrid",
+    excerpt: "Someone choosing a driving school compares price, attitude and pass rate. What to record in one Madrid session: an introduction, exam-tip clips and a local ad.",
+    seoTitle: "Video Content for Driving Schools in Madrid",
+    metaDescription: "Video content for driving schools in Madrid: which pieces to record in a 3-hour session, how to explain the licence and prepare a local ad.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        "type": "paragraph",
+        "text": "If you run a driving school in Madrid, what works best is a 3-hour session with three pieces: a 60 to 90 second introduction video, 10 to 12 exam-tip clips of 30 to 45 seconds and a local ad to bring in new students from your area. One morning gives you a month of social content and a piece ready to test on Meta Ads."
+      },
+      {
+        "type": "paragraph",
+        "text": "At A0Studios, at Ronda de Atocha 16, 7th floor, we don't just lend you a lit room. Our team directs the session with an advertising and sales mindset: which hook opens the clip, which tip you give in 30 seconds and which call to action gets people to contact you. Whoever searches for a driving school weighs attitude and trust almost as much as price."
+      },
+      {
+        "type": "image",
+        "src": "/blog/grabar-contenido-autoescuelas-formacion-vial-madrid/hero.webp",
+        "alt": "Driving instructor explaining something to a student next to a traffic cone",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Why video works for a driving school"
+      },
+      {
+        "type": "paragraph",
+        "text": "Students spend many hours with you in a car. Before enrolling they want to know how you speak, how you explain and whether you'll be patient. A one-minute video where you introduce yourself and describe the first lesson answers that better than any text."
+      },
+      {
+        "type": "paragraph",
+        "text": "The sector competes mostly on price and friendliness. If you publish clips with concrete answers, such as which mistakes fail the practical test most or how many lessons people usually need, you stand out without cutting rates and people find you before they compare."
+      },
+      {
+        "type": "paragraph",
+        "text": "One caveat: the studio doesn't replace real lessons. Here you record the on-camera part with good image and sound. Footage of the car and practice sessions is filmed separately, with each student's permission."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How to organise the recording session"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Start with the introduction video"
+      },
+      {
+        "type": "paragraph",
+        "text": "It goes first, with your morning energy. Structure: who you are, which licences you prepare students for, which areas of Madrid you cover, what the first lesson looks like and how to enrol. Use the teleprompter so you don't lose the thread, but read slowly. If you've never filmed, 5 or 6 takes are normal and the last one is usually the keeper."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Record tip clips with a single idea"
+      },
+      {
+        "type": "paragraph",
+        "text": "Between 10 and 12 clips, each answering a real question: how to handle a roundabout, what examiners check in a parking manoeuvre, when to sit the theory test. With a Sony A7 shooting vertical and a lavalier microphone, one clip every 6 minutes is a realistic pace. If you can't give a fixed price, give a range and explain what it depends on."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Set aside 20 minutes for a local ad"
+      },
+      {
+        "type": "paragraph",
+        "text": "To bring in enrolments, record a 30 to 45 second piece with two different openings: a question about exam nerves and a statement about your real pass rate, only if you can prove it. That lets you test on Meta Ads, targeting your neighbourhood, which one holds attention better. To split the hours well, read /en/blog/how-long-recording-session-lasts."
+      },
+      {
+        "type": "image",
+        "src": "/blog/grabar-contenido-autoescuelas-formacion-vial-madrid/mid.webp",
+        "alt": "Cinema camera on a tripod ready to record in a studio",
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common mistakes when recording road training content"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Filming inside the car with traffic noise and poor light instead of on camera in a studio.",
+          "Talking only about how good the school is instead of answering a specific student question.",
+          "Promising a first-time pass, which you can't guarantee and which breeds distrust.",
+          "Showing recognisable students or licence plates without their permission.",
+          "Recording one long video instead of short pieces you can publish over weeks.",
+          "Not saying which areas you cover, the first thing someone searching nearby looks for."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "It makes sense if you depend on being found before the competition in your neighbourhood. If you haven't decided which licences you want to sell more of, define that first and then record."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "question": "How long is a session for a driving school?",
+        "answer": "Between 2 and 3 hours for an introduction video, 10 to 12 tip clips and an ad with two openings. If you also want to film theory classes, book a separate 4-hour block."
+      },
+      {
+        "type": "faq",
+        "question": "Can I record inside the car in the studio?",
+        "answer": "The studio is for the on-camera part. For the car interior we recommend filming separately, with the student's permission, and combining it in editing with the studio pieces."
+      },
+      {
+        "type": "faq",
+        "question": "Do I need to bring my own equipment?",
+        "answer": "No. We provide Sony A7 cameras, microphones, lighting and a teleprompter. You just bring the script, your clothes and the ideas for the clips."
+      },
+      {
+        "type": "faq",
+        "question": "Do you deliver edited videos?",
+        "answer": "It depends on the service. With Recording Only you receive raw footage. With Recording + Editing we edit in DaVinci Resolve and CapCut with subtitles and platform formats. Full Production also covers the script and strategy."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you run a driving school and want to record in Madrid, write to us at /#contacto with your service and the kind of pieces you need, and A0Studios will propose the session plan."
+      }
+    ],
+  },
 }

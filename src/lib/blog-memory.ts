@@ -1369,6 +1369,15 @@ export const blogMemory: BlogMemoryEntry[] = [
     notes:
       "Auto-generado por blog-auto-a0studios. SC: sin datos (RefreshError invalid_grant en consultas 90d/28d, token OAuth caducado, escalar a Dani). Fallback evergreen: listas Prioridad 1 y 2 agotadas, se elige vertical nuevo (servicios a domicilio y oficios). Imágenes Unsplash (Danielle-Claude Bélanger, Anirban Sarkar). EN publicado en el mismo commit.",
   },
+  {
+    slug: "grabar-contenido-autoescuelas-formacion-vial-madrid",
+    keyword: "grabar contenido para autoescuelas y formacion vial en madrid",
+    intent: "informacional",
+    createdAt: "2026-12-18",
+    status: "published",
+    notes:
+      "Auto-generado por blog-auto-a0studios. SC: sin datos (RefreshError invalid_grant en consultas 90d/28d, token OAuth caducado, escalar a Dani). Fallback evergreen: listas Prioridad 1 y 2 agotadas, se elige vertical nuevo (autoescuelas y formación vial). Imágenes Unsplash (Bas Peperzak, Sam McGhee). EN publicado en el mismo commit.",
+  },
 ];
 
 export function findSimilarTopic(term: string) {
