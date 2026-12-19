@@ -19220,6 +19220,144 @@ export const blogPosts: BlogPost[] = [
       }
     ],
   },
+  {
+    slug: "grabar-contenido-administradores-fincas-madrid",
+    title: "Grabar contenido para administradores de fincas en Madrid: cómo preparar la sesión",
+    description: "Cómo grabar contenido para un administrador de fincas en un estudio de Madrid: qué piezas grabar, cómo explicar dudas de comunidades y preparar un anuncio local.",
+    publishedAt: "2026-12-19",
+    readingTime: "5 min",
+    category: "Guía",
+    tags: ["administradores de fincas", "comunidades de vecinos", "estudio madrid", "contenido orgánico", "anuncios locales", "gestión de comunidades"],
+    keyword: "grabar contenido para administradores de fincas en madrid",
+    intent: "informacional",
+    excerpt: "Quien busca administrador de fincas compara honorarios, trato y rapidez de respuesta. Qué grabar en una sola sesión en Madrid: presentación, clips de dudas de comunidades y un anuncio local.",
+    seoTitle: "Grabar contenido para administradores de fincas",
+    metaDescription: "Grabar contenido para administradores de fincas en Madrid: qué piezas grabar en una sesión de 3 horas, cómo resolver dudas y preparar un anuncio local.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        "type": "paragraph",
+        "text": "Si eres administrador de fincas en Madrid y quieres grabar contenido, lo que mejor funciona es una sesión de 3 horas con tres piezas: un vídeo de presentación de 60 a 90 segundos, entre 10 y 12 clips de 30 a 45 segundos que resuelven dudas de comunidades y un anuncio local para captar comunidades nuevas de tu zona. Con una mañana tienes un mes de contenido y una pieza lista para probar en Meta Ads."
+      },
+      {
+        "type": "paragraph",
+        "text": "En A0Studios, en Ronda de Atocha 16, 7ª planta, no solo prestamos una sala con luz. Dirigimos la sesión con mentalidad de anuncios y de venta: qué gancho abre el clip, qué duda resuelves en 30 segundos y qué llamada a la acción hace que un presidente de comunidad te escriba. Quien busca administrador de fincas quiere sentir que alguien contestará el teléfono."
+      },
+      {
+        "type": "image",
+        "src": "/blog/grabar-contenido-administradores-fincas-madrid/hero.webp",
+        "alt": "Fachada de edificios de viviendas con tejados de teja roja",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Por qué el vídeo funciona para un administrador de fincas"
+      },
+      {
+        "type": "paragraph",
+        "text": "Cambiar de administrador es una decisión que se toma en junta, con varios vecinos opinando. Antes de proponer un cambio, el presidente suele mirar la web y las redes de dos o tres despachos. Un vídeo de un minuto en el que explicas cómo trabajas transmite trato y orden mejor que una lista de servicios."
+      },
+      {
+        "type": "paragraph",
+        "text": "El sector compite en honorarios y en confianza. Si publicas clips que explican cuestiones reales, como qué hacer con un moroso, cómo se convoca una junta o cuándo hace falta un fondo de reserva, te diferencias sin bajar cuotas y la gente te encuentra antes de comparar presupuestos."
+      },
+      {
+        "type": "paragraph",
+        "text": "Un matiz: no grabes consejos legales como si fueran asesoramiento personalizado. Explica el criterio general y deja claro que cada comunidad tiene sus estatutos y su situación."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cómo organizar la sesión de grabación"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Empieza por el vídeo de presentación"
+      },
+      {
+        "type": "paragraph",
+        "text": "Va primero, con tu energía de la mañana. Estructura: quién eres, cuántas comunidades llevas y en qué zonas de Madrid, cómo atiendes las incidencias y cómo pedir presupuesto. Con teleprompter para no perder el hilo, leyendo despacio. Si nunca has grabado, 5 o 6 tomas son normales y la última suele ser la buena."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Graba clips de dudas con una sola idea"
+      },
+      {
+        "type": "paragraph",
+        "text": "Entre 10 y 12 clips, cada uno con una pregunta real de presidentes y vecinos: cómo se aprueba una derrama, qué pasa si falta quórum, qué incluye un seguro de comunidad. Con una Sony A7 en vertical y un micrófono de solapa, un clip cada 6 minutos es un ritmo realista. Si no puedes dar una cifra cerrada, da un rango y explica de qué depende."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Reserva 20 minutos para un anuncio local"
+      },
+      {
+        "type": "paragraph",
+        "text": "Para captar comunidades, graba una pieza de 30 a 45 segundos con dos aperturas distintas: una pregunta sobre las quejas que nadie atiende y una afirmación sobre tu tiempo de respuesta, solo si puedes demostrarlo. Así puedes probar en Meta Ads, segmentando por tu zona, cuál retiene mejor. Para repartir bien las horas, mira /blog/cuanto-dura-sesion-grabacion-aprovecharla."
+      },
+      {
+        "type": "image",
+        "src": "/blog/grabar-contenido-administradores-fincas-madrid/mid.webp",
+        "alt": "Reunión de trabajo con personas sentadas alrededor de una mesa con documentos",
+        "width": 1920,
+        "height": 1280
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Errores comunes al grabar contenido de administración de fincas"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Grabar un vídeo de empresa genérico en lugar de resolver una duda concreta de la comunidad.",
+          "Dar consejos legales cerrados sin aclarar que cada comunidad tiene sus propios estatutos.",
+          "Mostrar a vecinos, portales o documentos reales sin su permiso.",
+          "Hablar de tecnología y portal online sin explicar qué cambia para el vecino.",
+          "Grabar un solo vídeo largo en vez de piezas cortas publicables durante semanas.",
+          "No decir en qué zonas de Madrid trabajas, lo primero que mira quien busca cerca."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Tiene sentido si dependes de que te recomienden y te comparen en una junta. Si aún no has decidido qué tipo de comunidades quieres captar, define eso primero y graba después."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Preguntas frecuentes"
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto dura una sesión para un administrador de fincas?",
+        "answer": "Entre 2 y 3 horas para un vídeo de presentación, 10 a 12 clips de dudas y un anuncio con dos aperturas. Si quieres además grabar una serie de vídeos para vecinos, reserva un bloque aparte de 4 horas."
+      },
+      {
+        "type": "faq",
+        "question": "¿Puedo grabar en una comunidad real?",
+        "answer": "El estudio sirve para la parte a cámara. Para imágenes de portales o zonas comunes recomendamos filmar aparte, con permiso de la comunidad, y combinarlo en edición con las piezas del estudio."
+      },
+      {
+        "type": "faq",
+        "question": "¿Hace falta traer equipo propio?",
+        "answer": "No. Ponemos cámaras Sony A7, micrófonos, iluminación y teleprompter. Solo traes el guion, el vestuario y las ideas de los clips."
+      },
+      {
+        "type": "faq",
+        "question": "¿Entregáis los vídeos editados?",
+        "answer": "Depende del servicio. Con Solo Grabación te llevas el material en bruto. Con Grabación + Edición montamos en DaVinci Resolve y CapCut con subtítulos y formatos por plataforma. En Producción Completa nos encargamos también del guion y la estrategia."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si eres administrador de fincas y quieres grabar en Madrid, escríbenos en /#contacto con tu servicio y el tipo de piezas que necesitas, y en A0Studios te proponemos el plan de sesión."
+      }
+    ],
+  },
 ];
 
 export function getAllPosts() {

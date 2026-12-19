@@ -8114,4 +8114,139 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       }
     ],
   },
+  "grabar-contenido-administradores-fincas-madrid": {
+    title: "Recording Content for Property Managers in Madrid",
+    description: "How to record content for a property manager in a Madrid studio: which pieces to shoot, how to answer community questions and how to prepare a local ad.",
+    readingTime: "5 min read",
+    category: "Guide",
+    tags: ["property managers", "homeowner communities", "Madrid studio", "organic content", "local ads", "community management"],
+    keyword: "property manager video madrid",
+    excerpt: "Someone choosing a property manager compares fees, attitude and response speed. What to record in one Madrid session: an introduction, community Q&A clips and a local ad.",
+    seoTitle: "Video Content for Property Managers in Madrid",
+    metaDescription: "Video content for property managers in Madrid: which pieces to record in a 3-hour session, how to answer owner questions and prepare a local ad.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        "type": "paragraph",
+        "text": "If you are a property manager in Madrid, what works best is a 3-hour session with three pieces: a 60 to 90 second introduction video, 10 to 12 clips of 30 to 45 seconds answering common homeowner-association questions and a local ad to win new communities in your area. One morning gives you a month of content and a piece ready to test on Meta Ads."
+      },
+      {
+        "type": "paragraph",
+        "text": "At A0Studios, at Ronda de Atocha 16, 7th floor, we don't just lend you a lit room. Our team directs the session with an advertising and sales mindset: which hook opens the clip, which question you answer in 30 seconds and which call to action makes a community president contact you. Whoever searches for a property manager wants to feel that someone will pick up the phone."
+      },
+      {
+        "type": "image",
+        "src": "/blog/grabar-contenido-administradores-fincas-madrid/hero.webp",
+        "alt": "Row of apartment buildings with red tiled roofs",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Why video works for a property manager in Madrid"
+      },
+      {
+        "type": "paragraph",
+        "text": "Changing manager is a decision taken at the owners' meeting, with several neighbours giving an opinion. Before proposing a change, the president usually checks the website and social profiles of two or three firms. A one-minute video explaining how you work conveys attitude and organisation better than a list of services."
+      },
+      {
+        "type": "paragraph",
+        "text": "The sector competes on fees and on trust. If you publish clips that explain real issues, such as what to do about unpaid fees, how to call an owners' meeting or when a reserve fund is needed, you stand out without lowering prices and people find you before comparing quotes."
+      },
+      {
+        "type": "paragraph",
+        "text": "One nuance: don't record legal tips as if they were personalised advice. Explain the general criterion and make clear that every community has its own bylaws and situation."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How to organise the recording session"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Start with the introduction video"
+      },
+      {
+        "type": "paragraph",
+        "text": "It goes first, with your morning energy. Structure: who you are, how many communities you manage and in which areas of Madrid, how you handle incidents and how to ask for a quote. Use a teleprompter so you don't lose the thread, reading slowly. If you have never recorded before, 5 or 6 takes are normal and the last one is usually the good one."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Record question clips with a single idea"
+      },
+      {
+        "type": "paragraph",
+        "text": "Between 10 and 12 clips, each on a real question from presidents and neighbours: how a special levy is approved, what happens without quorum, what community insurance includes. With a Sony A7 in vertical and a lavalier microphone, one clip every 6 minutes is a realistic pace. If you can't give a fixed figure, give a range and explain what it depends on."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Reserve 20 minutes for a local ad"
+      },
+      {
+        "type": "paragraph",
+        "text": "To win communities, record a 30 to 45 second piece with two different openings: a question about complaints nobody handles and a statement about your response time, only if you can prove it. That lets you test on Meta Ads, targeting your area, which one holds attention better. To split the hours well, read /en/blog/how-long-recording-session-lasts."
+      },
+      {
+        "type": "image",
+        "src": "/blog/grabar-contenido-administradores-fincas-madrid/mid.webp",
+        "alt": "Work meeting with people seated around a table with documents",
+        "width": 1920,
+        "height": 1280
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common mistakes when recording property management content"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Recording a generic company video instead of answering a specific question from the community.",
+          "Giving closed legal advice without clarifying that every community has its own bylaws.",
+          "Showing neighbours, building entrances or real documents without their permission.",
+          "Talking about technology and the online portal without explaining what changes for the owner.",
+          "Recording one long video instead of short pieces you can publish for weeks.",
+          "Not saying which areas of Madrid you cover, the first thing people searching nearby look for."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "It makes sense if you depend on recommendations and on being compared at an owners' meeting. If you haven't decided what kind of communities you want to win, define that first and record afterwards."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "question": "How long is a session for a property manager?",
+        "answer": "Between 2 and 3 hours for an introduction video, 10 to 12 question clips and an ad with two openings. If you also want a series of videos for owners, book a separate 4-hour block."
+      },
+      {
+        "type": "faq",
+        "question": "Can I record in a real community?",
+        "answer": "The studio works for the on-camera part. For building entrances or common areas we recommend filming separately, with the community's permission, and combining it in editing with the studio pieces."
+      },
+      {
+        "type": "faq",
+        "question": "Do I need to bring my own equipment?",
+        "answer": "No. We provide Sony A7 cameras, microphones, lighting and a teleprompter. You just bring the script, your clothes and the ideas for the clips."
+      },
+      {
+        "type": "faq",
+        "question": "Do you deliver edited videos?",
+        "answer": "It depends on the service. With Recording Only you receive raw footage. With Recording + Editing we edit in DaVinci Resolve and CapCut with subtitles and platform formats. Full Production also covers the script and strategy."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you are a property manager and want to record in Madrid, write to us at /#contacto with your service and the kind of pieces you need, and A0Studios will propose the session plan."
+      }
+    ],
+  },
 }
