@@ -1387,6 +1387,15 @@ export const blogMemory: BlogMemoryEntry[] = [
     notes:
       "Auto-generado por blog-auto-a0studios. SC: sin datos (RefreshError invalid_grant en consultas 90d/28d, token OAuth caducado, escalar a Dani). Fallback evergreen: listas Prioridad 1 y 2 agotadas, se elige vertical nuevo (administradores de fincas). Imágenes Unsplash (ftodne, Dylan Gillis). EN publicado en el mismo commit.",
   },
+  {
+    slug: "grabar-contenido-empresas-ciberseguridad-it-madrid",
+    keyword: "grabar contenido para empresas de ciberseguridad e it en madrid",
+    intent: "informacional",
+    createdAt: "2026-12-20",
+    status: "published",
+    notes:
+      "Auto-generado por blog-auto-a0studios. SC: sin datos (RefreshError invalid_grant en consultas 90d/28d, token OAuth caducado, escalar a Dani). Fallback evergreen: listas Prioridad 1 y 2 agotadas, se elige vertical nuevo (ciberseguridad e IT). Imágenes Unsplash (Markus Spiske, Sam McGhee). EN publicado en el mismo commit.",
+  },
 ];
 
 export function findSimilarTopic(term: string) {

@@ -8249,4 +8249,139 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       }
     ],
   },
+  "grabar-contenido-empresas-ciberseguridad-it-madrid": {
+    title: "Recording Content for Cybersecurity and IT Companies in Madrid",
+    description: "How to record content for a cybersecurity or IT services company in a Madrid studio: which pieces to shoot, how to explain risks without jargon and how to prepare an ad.",
+    readingTime: "5 min read",
+    category: "Guide",
+    tags: ["cybersecurity", "IT companies", "Madrid studio", "B2B content", "LinkedIn", "ads"],
+    keyword: "cybersecurity company video madrid",
+    excerpt: "Whoever hires IT security is buying peace of mind, and it is conveyed by talking. What to record in one Madrid session: an introduction, real-risk clips and an ad to win meetings.",
+    seoTitle: "Video Content for Cybersecurity and IT Companies in Madrid",
+    metaDescription: "Video content for cybersecurity and IT companies in Madrid: which pieces to record in a 3-hour session, how to explain risks without jargon and prepare an ad.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        "type": "paragraph",
+        "text": "If you run a cybersecurity or IT services company in Madrid and want to record content, what works best is a 3-hour session with three pieces: a 2 minute introduction video, 8 to 10 clips of 30 to 60 seconds explaining real risks without jargon and an ad to book meetings with decision-makers. One morning gives you a month of LinkedIn content and a piece ready to test on Meta Ads."
+      },
+      {
+        "type": "paragraph",
+        "text": "At A0Studios, at Ronda de Atocha 16, 7th floor, we work with B2B companies whose service is hard to see: nobody sees an audit or a firewall. Our team directs the session with an advertising and sales mindset: which hook opens the clip, which concrete risk you explain in 40 seconds and which call to action makes a manager ask you for a meeting. We don't just sell the space, we sell judgement."
+      },
+      {
+        "type": "image",
+        "src": "/blog/grabar-contenido-empresas-ciberseguridad-it-madrid/hero.webp",
+        "alt": "Open laptop with code on screen, a security-focused work environment",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Why video works for cybersecurity and IT services"
+      },
+      {
+        "type": "paragraph",
+        "text": "Whoever hires a security provider is buying peace of mind, and peace of mind is conveyed by talking. An SME manager who has heard of ransomware won't read a technical PDF, but will watch one minute in which someone explains what would happen if tomorrow they couldn't open their files."
+      },
+      {
+        "type": "paragraph",
+        "text": "The sector also competes with a very similar message: everyone promises protection. If you record answering a specific question, such as what to do in the first 2 hours after an attack or why a backup isn't enough, you stand out without needing to scare anyone."
+      },
+      {
+        "type": "paragraph",
+        "text": "One important limit: client data, real IP addresses and screenshots of production systems are never shown. In the studio you speak to camera, and to explain concepts we use graphics and example screens."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How to organise the recording session"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Start with the introduction video"
+      },
+      {
+        "type": "paragraph",
+        "text": "It goes first, when your energy is highest. Structure: which kind of company you protect, which problem you solve, what your first meeting is like and how to get in touch. Use a teleprompter so you don't lose the thread, and read slowly. If it is your first time on camera, 5 or 6 takes are normal and the last one is usually the best."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Record risk clips with a single idea"
+      },
+      {
+        "type": "paragraph",
+        "text": "Between 8 and 10 clips, each with one real threat and one concrete action: the fake supplier email, the reused password, the employee who leaves with access. With a Sony A7 in vertical and a lavalier microphone, one clip every 5 minutes is a realistic pace with a locked script. If you can't give an exact figure, give a range and explain what it depends on."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Set aside a block for an ad aimed at decision-makers"
+      },
+      {
+        "type": "paragraph",
+        "text": "Record a 30 to 45 second piece with two different openings: an uncomfortable question and a calm statement. It adds 10 minutes. For a high-ticket B2B service, the goal of the ad isn't to sell, it is to get a meeting. To split the hours well, see /en/blog/how-long-recording-session-lasts."
+      },
+      {
+        "type": "image",
+        "src": "/blog/grabar-contenido-empresas-ciberseguridad-it-madrid/mid.webp",
+        "alt": "Professional cinema camera on a recording set",
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common mistakes when recording cybersecurity and IT content"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Filling the video with acronyms and technical terms the manager doesn't understand.",
+          "Basing the whole message on fear, with alarmist headlines that cost you credibility.",
+          "Showing screens with real client data or your own infrastructure.",
+          "Talking about products and tools instead of the problem the client is suffering.",
+          "Recording a single long video instead of short pieces you can publish for weeks.",
+          "Not saying which type of company you serve or in which area, the first thing people comparing providers look for."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "It makes sense if your clients arrive through referrals and trust before asking for a quote. If you haven't decided which sector or company size you target, define that profile first and record afterwards."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "question": "How long is a session for a cybersecurity or IT company?",
+        "answer": "Between 2 and 3 hours for an introduction video, 8 to 10 risk clips and an ad with two openings. If you also want a webinar or a course, it is better to book a separate 4-hour block."
+      },
+      {
+        "type": "faq",
+        "question": "Can I show my tools or screens in the video?",
+        "answer": "Yes, with example screens or demo environments. We don't recommend showing real client data or production systems, for confidentiality and security."
+      },
+      {
+        "type": "faq",
+        "question": "Do I need to bring my own equipment?",
+        "answer": "No. We provide Sony A7 cameras, microphones, lighting and a teleprompter. You just bring the script, your clothes and the ideas for the clips."
+      },
+      {
+        "type": "faq",
+        "question": "Do you deliver edited videos?",
+        "answer": "It depends on the service. With Recording Only you receive raw footage. With Recording + Editing we edit in DaVinci Resolve and CapCut with subtitles and platform formats. Full Production also covers the script and strategy."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you run a cybersecurity or IT company and want to record in Madrid, write to us at /#contacto with your service and the kind of pieces you need, and A0Studios will propose the session plan."
+      }
+    ],
+  },
 }

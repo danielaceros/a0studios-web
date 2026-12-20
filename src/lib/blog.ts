@@ -19358,6 +19358,144 @@ export const blogPosts: BlogPost[] = [
       }
     ],
   },
+  {
+    slug: "grabar-contenido-empresas-ciberseguridad-it-madrid",
+    title: "Grabar contenido para empresas de ciberseguridad e IT en Madrid: cómo preparar la sesión",
+    description: "Cómo grabar contenido para una empresa de ciberseguridad o servicios IT en un estudio de Madrid: qué piezas grabar, cómo explicar riesgos sin jerga y cómo preparar un anuncio.",
+    publishedAt: "2026-12-20",
+    readingTime: "5 min",
+    category: "Guía",
+    tags: ["ciberseguridad", "empresas it", "estudio madrid", "contenido b2b", "linkedin", "anuncios"],
+    keyword: "grabar contenido para empresas de ciberseguridad e it en madrid",
+    intent: "informacional",
+    excerpt: "Quien contrata seguridad informática compra tranquilidad, y se transmite hablando. Qué grabar en una sesión en Madrid: presentación, clips de riesgos reales y un anuncio para captar reuniones.",
+    seoTitle: "Grabar contenido para empresas de ciberseguridad e IT",
+    metaDescription: "Grabar contenido para empresas de ciberseguridad e IT en Madrid: qué piezas grabar en 3 horas, cómo explicar riesgos sin jerga y preparar un anuncio.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        "type": "paragraph",
+        "text": "Si tienes una empresa de ciberseguridad o de servicios IT en Madrid y quieres grabar contenido, lo que mejor funciona es una sesión de 3 horas con tres piezas: un vídeo de presentación de 2 minutos, entre 8 y 10 clips de 30 a 60 segundos que expliquen riesgos reales sin jerga y un anuncio para captar reuniones con directivos. Una mañana te da material para un mes de LinkedIn y una pieza lista para probar en Meta Ads."
+      },
+      {
+        "type": "paragraph",
+        "text": "En A0Studios, en Ronda de Atocha 16, 7ª planta, trabajamos con empresas B2B cuyo servicio es difícil de ver: nadie ve una auditoría ni un firewall. Dirigimos la sesión con mentalidad de anuncios y de venta: qué gancho abre el clip, qué riesgo concreto explicas en 40 segundos y qué llamada a la acción lleva a un gerente a pedirte una reunión. No vendemos solo el espacio, vendemos criterio."
+      },
+      {
+        "type": "image",
+        "src": "/blog/grabar-contenido-empresas-ciberseguridad-it-madrid/hero.webp",
+        "alt": "Portátil abierto con código en pantalla, imagen de un entorno de trabajo de seguridad informática",
+        "width": 1920,
+        "height": 1280,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Por qué el vídeo funciona en ciberseguridad y servicios IT"
+      },
+      {
+        "type": "paragraph",
+        "text": "Quien contrata un proveedor de seguridad informática compra tranquilidad, y la tranquilidad se transmite hablando. Un gerente de pyme que ha oído hablar de ransomware no va a leer un PDF técnico, pero sí verá un minuto en el que alguien le explica qué pasaría si mañana no pudiera abrir sus ficheros."
+      },
+      {
+        "type": "paragraph",
+        "text": "El sector además compite con un mensaje muy parecido: todos prometen protección. Si grabas respondiendo a una pregunta concreta, como qué hacer en las primeras 2 horas tras un ataque o por qué una copia de seguridad no basta, te diferencias sin necesidad de asustar."
+      },
+      {
+        "type": "paragraph",
+        "text": "Un límite importante: no se muestran datos de clientes, direcciones IP reales ni capturas de sistemas en producción. En el estudio grabas tú hablando a cámara, y para explicar conceptos usamos gráficos y pantallas de ejemplo."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cómo organizar la sesión de grabación"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Empieza por el vídeo de presentación"
+      },
+      {
+        "type": "paragraph",
+        "text": "Va primero, con la energía más alta. Estructura: a qué tipo de empresa proteges, qué problema resuelves, cómo es tu primera reunión y cómo contactar. Con teleprompter para no perder el hilo, leyendo despacio. Si es tu primera vez en cámara, 5 o 6 tomas son normales y la última suele ser la mejor."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Graba clips de riesgo con una sola idea"
+      },
+      {
+        "type": "paragraph",
+        "text": "Entre 8 y 10 clips, cada uno con una amenaza real y una acción concreta: el correo falso del falso proveedor, la contraseña reutilizada, el empleado que se va con acceso. Con una Sony A7 en vertical y micrófono de solapa, un clip cada 5 minutos es un ritmo realista con el guion cerrado. Si no puedes dar una cifra exacta, da un rango y explica de qué depende."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Reserva un bloque para un anuncio dirigido a decisores"
+      },
+      {
+        "type": "paragraph",
+        "text": "Graba una pieza de 30 a 45 segundos con dos aperturas distintas: una pregunta incómoda y una afirmación tranquila. Son 10 minutos más. Para un servicio B2B de ticket alto, el objetivo del anuncio no es vender, es conseguir una reunión. Para repartir bien las horas, mira /blog/cuanto-dura-sesion-grabacion-aprovecharla."
+      },
+      {
+        "type": "image",
+        "src": "/blog/grabar-contenido-empresas-ciberseguridad-it-madrid/mid.webp",
+        "alt": "Cámara de cine profesional en un set de grabación",
+        "width": 1920,
+        "height": 1080
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Errores comunes al grabar contenido de ciberseguridad y IT"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Llenar el vídeo de siglas y términos técnicos que el gerente no entiende.",
+          "Basar todo el mensaje en el miedo, con titulares alarmistas que restan credibilidad.",
+          "Mostrar pantallas con datos reales de un cliente o de tu propia infraestructura.",
+          "Hablar de productos y herramientas en lugar del problema que sufre el cliente.",
+          "Grabar un único vídeo largo en lugar de piezas cortas publicables durante semanas.",
+          "No decir a qué tipo de empresa atiendes ni en qué zona, lo primero que busca quien compara."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Tiene sentido si tus clientes llegan por recomendación y por confianza antes de pedir presupuesto. Si todavía no tienes claro a qué sector o tamaño de empresa te diriges, define primero ese perfil y después graba."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Preguntas frecuentes"
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto dura una sesión para una empresa de ciberseguridad o IT?",
+        "answer": "Entre 2 y 3 horas para un vídeo de presentación, 8 a 10 clips de riesgos y un anuncio con dos aperturas. Si además quieres un webinar o un curso, mejor reservar un bloque aparte de 4 horas."
+      },
+      {
+        "type": "faq",
+        "question": "¿Puedo mostrar mis herramientas o pantallas en el vídeo?",
+        "answer": "Sí, con pantallas de ejemplo o entornos de demostración. No recomendamos mostrar datos reales de clientes ni de sistemas en producción, por confidencialidad y por seguridad."
+      },
+      {
+        "type": "faq",
+        "question": "¿Hace falta traer equipo propio?",
+        "answer": "No. Ponemos cámaras Sony A7, micrófonos, iluminación y teleprompter. Solo traes el guion, el vestuario y las ideas de los clips."
+      },
+      {
+        "type": "faq",
+        "question": "¿Entregáis los vídeos editados?",
+        "answer": "Depende del servicio. Con Solo Grabación te llevas el material en bruto. Con Grabación + Edición montamos en DaVinci Resolve y CapCut con subtítulos y formatos por plataforma. En Producción Completa nos encargamos también del guion y la estrategia."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si tienes una empresa de ciberseguridad o IT y quieres grabar en Madrid, escríbenos en /#contacto con tu servicio y el tipo de piezas que necesitas, y en A0Studios te proponemos el plan de sesión."
+      }
+    ],
+  },
 ];
 
 export function getAllPosts() {
