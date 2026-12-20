@@ -97,10 +97,9 @@ export function getProfessionalServiceSchema(lang: Lang = "es") {
     "@type": ["ProfessionalService", "LocalBusiness"],
     "@id": `${SITE_URL}/#business`,
     // Nombre, dirección, teléfono y web = NAP canónico, idéntico a la ficha
-    // de Google Business Profile (sin ®). "Rooftop Content Studio" es el
-    // nombre anterior del negocio.
+    // de Google Business Profile (sin ®). No declarar nombres alternativos:
+    // Google rechaza el cambio de nombre de la ficha si ve el antiguo.
     name: NAP.name,
-    alternateName: "Rooftop Content Studio",
     description: lang === "es" ? SITE_DESCRIPTION : siteContent.en.home.ogDescription,
     url: NAP.url,
     telephone: NAP.phone,
