@@ -19496,6 +19496,147 @@ export const blogPosts: BlogPost[] = [
       }
     ],
   },
+  {
+    slug: "grabar-contenido-empresas-logistica-transporte-madrid",
+    title: "Grabar contenido para empresas de logística y transporte en Madrid",
+    description:
+      "Cómo grabar contenido como empresa de logística o transporte en un estudio de Madrid: qué piezas grabar, cómo explicar tu servicio sin jerga y cómo preparar un anuncio.",
+    publishedAt: "2026-12-21",
+    readingTime: "5 min",
+    category: "Guía",
+    tags: ["logística", "transporte", "estudio madrid", "contenido B2B", "linkedin", "anuncios"],
+    keyword: "grabar contenido para empresas de logistica y transporte en madrid",
+    intent: "informacional",
+    excerpt:
+      "Quien contrata logística compra fiabilidad, y eso se transmite hablando. Qué grabar en una sola sesión en Madrid: presentación, clips con respuestas reales y un anuncio para captar presupuestos.",
+    seoTitle: "Grabar contenido para empresas de logística en Madrid",
+    metaDescription:
+      "Grabar contenido para empresas de logística y transporte en Madrid: qué piezas grabar en una sesión de 3 horas, cómo explicar tu servicio y preparar un anuncio.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        type: "paragraph",
+        text: "Si tienes una empresa de logística o transporte y quieres grabar contenido en Madrid, lo que mejor funciona es una sesión de 3 horas con tres piezas: un vídeo de presentación de 2 minutos, entre 8 y 10 clips de 30 a 60 segundos que expliquen cómo trabajáis y un anuncio para captar solicitudes de presupuesto. Con una mañana tienes material para un mes de LinkedIn y una pieza lista para probar en Meta Ads.",
+      },
+      {
+        type: "paragraph",
+        text: "En A0Studios, en Ronda de Atocha 16, 7ª planta, trabajamos con empresas cuyo servicio es difícil de ver: nadie ve una ruta bien planificada ni un almacén que cumple plazos. Dirigimos la sesión con mentalidad de anuncios y de venta: qué gancho abre el clip, qué problema concreto del cliente resuelves en 40 segundos y qué llamada a la acción hace que un responsable de compras te pida presupuesto. No vendemos solo el espacio, vendemos criterio.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-empresas-logistica-transporte-madrid/hero.webp",
+        alt: "Camiones aparcados en fila, una flota de transporte listo para salir",
+        width: 1920,
+        height: 1279,
+        priority: true,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Por qué el vídeo funciona en logística y transporte",
+      },
+      {
+        type: "paragraph",
+        text: "Quien contrata un operador logístico o una empresa de transporte compra fiabilidad. Y la fiabilidad se transmite hablando: cómo gestionáis una incidencia, qué plazos prometéis y cuáles no, cómo comunicáis un retraso. Un texto en la web lo dice igual que la competencia; un responsable explicándolo a cámara se nota que lo ha vivido.",
+      },
+      {
+        type: "paragraph",
+        text: "Además, el sector comunica casi siempre con fotos de camiones y frases como «tu socio de confianza». Si grabas respondiendo a la pregunta real que hace un cliente antes de contratar, te diferencias sin necesidad de grandes producciones.",
+      },
+      {
+        type: "paragraph",
+        text: "Un matiz práctico: no hace falta grabar en el almacén ni sacar la flota. En el estudio grabas tú hablando a cámara, y las imágenes de la operación se aportan aparte, con material propio de tu actividad, sin datos de clientes ni matrículas visibles.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Cómo organizar la sesión de grabación",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Empieza por el vídeo de presentación",
+      },
+      {
+        type: "paragraph",
+        text: "Va primero, cuando hay más energía. Estructura: a qué tipo de cliente sirves, qué rutas o servicios cubres, cómo es el proceso desde la solicitud hasta la entrega y cómo pedir presupuesto. Con teleprompter para no perder el hilo, pero leyendo con pausas. Si es la primera vez delante de cámara, 5 o 6 tomas son normales y la última suele ser la mejor.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Graba clips que respondan a una pregunta real",
+      },
+      {
+        type: "paragraph",
+        text: "Entre 8 y 10 clips, cada uno con una pregunta de cliente: cuánto tarda una entrega urgente, qué pasa si hay una incidencia, cómo se calcula el precio de un envío, qué diferencia hay entre carga completa y grupaje. Con una Sony A7 en vertical y un micrófono de solapa, un clip cada 5 minutos es un ritmo realista si el guion está claro. Si no puedes dar una cifra exacta, da un rango y explica de qué depende.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Reserva un bloque para un anuncio de captación",
+      },
+      {
+        type: "paragraph",
+        text: "Si vas a invertir en anuncios para conseguir solicitudes de presupuesto, graba una pieza de 30 a 45 segundos con dos aperturas distintas: una pregunta sobre un problema habitual y una afirmación con un dato propio. Son 10 minutos más y te permiten testear cuál convierte mejor. Para repartir bien las horas, mira /blog/cuanto-dura-sesion-grabacion-aprovecharla.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-empresas-logistica-transporte-madrid/mid.webp",
+        alt: "Repartidora con chaleco reflectante saliendo de una furgoneta de reparto",
+        width: 1880,
+        height: 1255,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Errores comunes al grabar contenido de logística y transporte",
+      },
+      {
+        type: "list",
+        items: [
+          "Hablar solo de la flota y los metros cuadrados de almacén en lugar de los problemas que resuelve el cliente.",
+          "Prometer plazos imposibles de cumplir que luego se convierten en reclamaciones.",
+          "Mostrar matrículas, albaranes o datos de clientes reales en pantalla o al fondo.",
+          "Usar siglas del sector (grupaje, última milla, cross-docking) sin explicarlas a quien compra.",
+          "Grabar un único vídeo corporativo largo en lugar de piezas cortas publicables durante semanas.",
+          "No decir qué zonas o tipos de carga cubres, lo primero que busca quien compara proveedores.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Tiene sentido si tus clientes comparan varios proveedores y deciden por confianza antes de pedir presupuesto. Si todavía no has definido a qué sector o tamaño de cliente te diriges, define primero ese perfil y después graba.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Preguntas frecuentes",
+      },
+      {
+        type: "faq",
+        question: "¿Cuánto dura una sesión para una empresa de logística o transporte?",
+        answer: "Entre 2 y 3 horas para un vídeo de presentación, 8 a 10 clips y un anuncio con dos aperturas. Si además quieres vídeos de varios responsables o de distintas líneas de servicio, mejor reservar un bloque aparte de 4 horas.",
+      },
+      {
+        type: "faq",
+        question: "¿Puedo mostrar mis camiones o mi almacén en el vídeo?",
+        answer: "Sí, con material propio que aportes tú y revisado para que no se vean matrículas ni datos de clientes. En el estudio grabamos la parte hablada con un fondo cuidado y la combinamos en edición con tus imágenes.",
+      },
+      {
+        type: "faq",
+        question: "¿Hace falta traer equipo propio?",
+        answer: "No. Ponemos cámaras Sony A7, micrófonos, iluminación y teleprompter. Solo traes el guion, el vestuario y las ideas de los clips.",
+      },
+      {
+        type: "faq",
+        question: "¿Entregáis los vídeos editados?",
+        answer: "Depende del servicio. Con Solo Grabación te llevas el material en bruto. Con Grabación + Edición montamos en DaVinci Resolve y CapCut con subtítulos y formatos por plataforma. En Producción Completa nos encargamos también del guion y la estrategia.",
+      },
+      {
+        type: "paragraph",
+        text: "Si tienes una empresa de logística o transporte y quieres grabar en Madrid, escríbenos en /#contacto con tu servicio y el tipo de piezas que necesitas, y en A0Studios te proponemos el plan de sesión.",
+      },
+    ],
+  },
 ];
 
 export function getAllPosts() {

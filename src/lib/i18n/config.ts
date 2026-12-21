@@ -209,6 +209,7 @@ export const EN_BLOG_SLUGS: Record<string, string> = {
   "grabar-contenido-autoescuelas-formacion-vial-madrid": "driving-school-video-content-madrid",
   "grabar-contenido-administradores-fincas-madrid": "property-manager-video-content-madrid",
   "grabar-contenido-empresas-ciberseguridad-it-madrid": "cybersecurity-it-company-video-content-madrid",
+  "grabar-contenido-empresas-logistica-transporte-madrid": "logistics-transport-company-video-content-madrid",
 }
 
 const EN_PATH_TO_ES: Record<string, string> = Object.fromEntries([

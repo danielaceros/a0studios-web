@@ -1396,6 +1396,15 @@ export const blogMemory: BlogMemoryEntry[] = [
     notes:
       "Auto-generado por blog-auto-a0studios. SC: sin datos (RefreshError invalid_grant en consultas 90d/28d, token OAuth caducado, escalar a Dani). Fallback evergreen: listas Prioridad 1 y 2 agotadas, se elige vertical nuevo (ciberseguridad e IT). Imágenes Unsplash (Markus Spiske, Sam McGhee). EN publicado en el mismo commit.",
   },
+  {
+    slug: "grabar-contenido-empresas-logistica-transporte-madrid",
+    keyword: "grabar contenido para empresas de logistica y transporte en madrid",
+    intent: "informacional",
+    createdAt: "2026-12-21",
+    status: "published",
+    notes:
+      "Auto-generado por blog-auto-a0studios. SC: sin datos (RefreshError invalid_grant en consulta 90d, token OAuth caducado, escalar a Dani). Fallback evergreen: listas Prioridad 1, 2 y rotación público extranjero agotadas, se elige vertical nuevo (logística y transporte). Imágenes Unsplash (Marcin Jozwiak) y Pexels (Kampus Production). EN publicado en el mismo commit.",
+  },
 ];
 
 export function findSimilarTopic(term: string) {

@@ -8384,4 +8384,139 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       }
     ],
   },
+  "grabar-contenido-empresas-logistica-transporte-madrid": {
+    title: "Recording Content for Logistics and Transport Companies in Madrid",
+    description: "How to record content for a logistics or transport company in a Madrid studio: which pieces to shoot, how to explain your service without jargon and how to prepare an ad.",
+    readingTime: "5 min read",
+    category: "Guide",
+    tags: ["logistics", "transport", "Madrid studio", "B2B content", "LinkedIn", "ads"],
+    keyword: "logistics company video madrid",
+    excerpt: "Whoever hires logistics is buying reliability, and it comes across by speaking. What to record in one Madrid session: an introduction, clips with real answers and an ad to win quote requests.",
+    seoTitle: "Video Content for Logistics Companies in Madrid",
+    metaDescription: "Video content for logistics and transport companies in Madrid: which pieces to record in a 3-hour session, how to explain your service and prepare an ad.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        type: "paragraph",
+        text: "If you run a logistics or transport company in Madrid and want to record content, what works best is a 3-hour session with three pieces: a 2 minute introduction video, 8 to 10 clips of 30 to 60 seconds explaining how you work and an ad to win quote requests. One morning gives you a month of LinkedIn content and a piece ready to test on Meta Ads.",
+      },
+      {
+        type: "paragraph",
+        text: "At A0Studios, at Ronda de Atocha 16, 7th floor, we work with companies whose service is hard to see: nobody sees a well-planned route or a warehouse that meets its deadlines. Our team directs the session with an advertising and sales mindset: which hook opens the clip, which concrete client problem you solve in 40 seconds and which call to action makes a purchasing manager ask you for a quote. We don't just sell the space, we sell judgement.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-empresas-logistica-transporte-madrid/hero.webp",
+        alt: "Trucks parked in a row, a transport fleet ready to leave",
+        width: 1920,
+        height: 1279,
+        priority: true,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Why video works in logistics and transport",
+      },
+      {
+        type: "paragraph",
+        text: "Whoever hires a logistics operator or a transport company is buying reliability. And reliability comes across by speaking: how you handle an incident, which deadlines you promise and which you don't, how you communicate a delay. A text on your website says the same as your competitors; a manager explaining it to camera shows they have lived it.",
+      },
+      {
+        type: "paragraph",
+        text: "The sector also tends to communicate with photos of trucks and phrases like \"your trusted partner\". If you record answering the real question a client asks before hiring, you stand out without needing a big production.",
+      },
+      {
+        type: "paragraph",
+        text: "A practical point: you don't need to record in the warehouse or bring out the fleet. In the studio you talk to camera, and images of the operation are added separately, using your own footage, with no client data or visible licence plates.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How to organise the recording session",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Start with the introduction video",
+      },
+      {
+        type: "paragraph",
+        text: "It goes first, when energy is highest. Structure: which type of client you serve, which routes or services you cover, what the process looks like from request to delivery and how to ask for a quote. Use a teleprompter so you don't lose the thread, but read with pauses. If it is your first time on camera, 5 or 6 takes are normal and the last one is usually the best.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Record clips that answer a real question",
+      },
+      {
+        type: "paragraph",
+        text: "Between 8 and 10 clips, each with a client question: how long an urgent delivery takes, what happens if there is an incident, how a shipping price is calculated, what the difference is between full load and groupage. With a Sony A7 in vertical and a lavalier microphone, one clip every 5 minutes is a realistic pace if the script is clear. If you can't give an exact figure, give a range and explain what it depends on.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Book a block for a lead-generation ad",
+      },
+      {
+        type: "paragraph",
+        text: "If you are going to invest in ads to get quote requests, record a 30 to 45 second piece with two different openings: a question about a common problem and a statement with your own figure. It is 10 extra minutes and lets you test which converts better. To split the hours well, see /en/blog/how-long-recording-session-lasts.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-empresas-logistica-transporte-madrid/mid.webp",
+        alt: "Courier in a high-visibility vest stepping out of a delivery van",
+        width: 1880,
+        height: 1255,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Common mistakes when recording logistics and transport content",
+      },
+      {
+        type: "list",
+        items: [
+          "Talking only about the fleet and warehouse square metres instead of the problems the client has.",
+          "Promising deadlines that cannot be met and later turn into complaints.",
+          "Showing licence plates, delivery notes or real client data on screen or in the background.",
+          "Using sector jargon (groupage, last mile, cross-docking) without explaining it to the buyer.",
+          "Recording a single long corporate video instead of short pieces you can publish for weeks.",
+          "Not saying which areas or cargo types you cover, the first thing people comparing providers look for.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "It makes sense if your clients compare several providers and decide on trust before asking for a quote. If you haven't yet defined which sector or client size you target, define that profile first and record afterwards.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Frequently asked questions",
+      },
+      {
+        type: "faq",
+        question: "How long is a session for a logistics or transport company?",
+        answer: "Between 2 and 3 hours for an introduction video, 8 to 10 clips and an ad with two openings. If you also want videos of several managers or different service lines, it is better to book a separate 4-hour block.",
+      },
+      {
+        type: "faq",
+        question: "Can I show my trucks or my warehouse in the video?",
+        answer: "Yes, with your own footage that you provide, reviewed so no licence plates or client data are visible. In the studio we record the spoken part against a polished background and combine it in editing with your images.",
+      },
+      {
+        type: "faq",
+        question: "Do I need to bring my own equipment?",
+        answer: "No. We provide Sony A7 cameras, microphones, lighting and a teleprompter. You just bring the script, your clothes and the ideas for the clips.",
+      },
+      {
+        type: "faq",
+        question: "Do you deliver edited videos?",
+        answer: "It depends on the service. With Recording Only you receive raw footage. With Recording + Editing we edit in DaVinci Resolve and CapCut with subtitles and platform formats. Full Production also covers the script and strategy.",
+      },
+      {
+        type: "paragraph",
+        text: "If you run a logistics or transport company and want to record in Madrid, write to us at /#contacto with your service and the kind of pieces you need, and A0Studios will propose the session plan.",
+      },
+    ],
+  },
 }
