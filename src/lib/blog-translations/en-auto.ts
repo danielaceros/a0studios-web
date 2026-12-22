@@ -8519,4 +8519,146 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       },
     ],
   },
+  "grabar-contenido-empresas-limpieza-facility-services-madrid": {
+    title: "Recording Content for Cleaning and Facility Services Companies in Madrid: How to Prepare the Session",
+    description:
+      "How to record content for a cleaning or facility services company in a Madrid studio: which pieces to shoot, how to show your method without client footage and how to prepare an ad.",
+    readingTime: "5 min read",
+    category: "Guide",
+    tags: ["cleaning", "facility services", "Madrid studio", "B2B content", "ads", "lead generation"],
+    keyword: "cleaning company video content madrid",
+    excerpt:
+      "Whoever hires cleaning for an office or building compares near-identical quotes and decides on trust. What to record in one Madrid session to get an introduction, method clips and a lead-generation ad.",
+    seoTitle: "Video Content for Cleaning Companies in Madrid",
+    metaDescription:
+      "Video content for cleaning and facility services companies in Madrid: which pieces to record in a 3-hour session and how to prepare an ad.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        type: "paragraph",
+        text: "If you run a cleaning or facility services company and want to record content in Madrid, what works best is a 3-hour session with three pieces: a 90-second introduction video, 8 to 10 vertical clips of 30 to 45 seconds about your method and an ad with two openings to bring in quote requests. One morning gives you a month of social posts and a piece ready to test on Meta Ads or LinkedIn.",
+      },
+      {
+        type: "paragraph",
+        text: "At A0Studios, at Ronda de Atocha 16, 7th floor, we work with service companies where competitors' quotes look alike. When price is level, the winner is whoever feels reliable: punctual, organised and with a trained team. Our team directs the session with an ads and sales mindset so every piece answers a real client doubt, not just looks good.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-empresas-limpieza-facility-services-madrid/hero.webp",
+        alt: "Hands in blue gloves cleaning a desk with a spray bottle and cloth",
+        width: 1920,
+        height: 1280,
+        priority: true,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Why video helps sell cleaning services",
+      },
+      {
+        type: "paragraph",
+        text: "A cleaning service is bought unseen. The client, whether an office manager, a property administrator or a hotel, fears two things: the team changing every week and nobody answering when something goes wrong. A video where you explain how you organise shifts, which products you use and who handles an incident answers those doubts better than a PDF.",
+      },
+      {
+        type: "paragraph",
+        text: "The sector also tends to rely on generic stock photos. If you or your operations lead speak against a polished background, you already stand out. In the studio there is no need to show client premises: you record the spoken part and combine it in editing with your own working footage, always with permission.",
+      },
+      {
+        type: "paragraph",
+        text: "If you also want to hire staff, the same session works: a short clip explaining conditions and training attracts better candidates than a text ad.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How to organise the recording session",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Start with the introduction video",
+      },
+      {
+        type: "paragraph",
+        text: "Four parts: what kind of clients you serve, how the service works from the first visit, what sets you apart (supervision, stable team, response time) and how to ask for a quote. Use a teleprompter and read with pauses. If it is your first time on camera, 4 or 5 takes are normal.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Record method clips with a single idea",
+      },
+      {
+        type: "paragraph",
+        text: "Between 8 and 10 clips: how a shift is organised, what is checked in an inspection, roughly what it costs to clean a 200 m² office and what drives the price, what to do if something breaks. With a Sony A7 in vertical and a lavalier microphone, one clip every 5 minutes is a realistic pace. Give ranges and explain what moves them, not fixed figures.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Book a block for the ad",
+      },
+      {
+        type: "paragraph",
+        text: "Record a 30 to 45 second piece with two openings: a question about the usual problem (\"How many times have you changed cleaning company this year?\") and a statement with a figure of your own that you can prove. It adds 10 minutes and lets you test which holds attention better, targeting by area. To split the hours well, see /en/blog/how-long-recording-session-lasts.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-empresas-limpieza-facility-services-madrid/mid.webp",
+        alt: "Sony FS7 cinema camera system set up on a film set",
+        width: 1920,
+        height: 1080,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Common mistakes when recording cleaning and service content",
+      },
+      {
+        type: "list",
+        items: [
+          "Using only generic stock images instead of showing who answers for the service.",
+          "Talking about quality without explaining the method: shifts, supervision and incident control.",
+          "Showing client premises without permission or with visible data.",
+          "Promising fixed deadlines or prices without knowing the size of the premises.",
+          "Recording one long corporate video instead of short reusable pieces.",
+          "Forgetting a staff-recruitment clip in the same session.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "It makes sense if you compete for recurring contracts and your clients compare several offers. If you haven't defined which type of client you want to sell to, define that profile first and record afterwards.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Frequently asked questions",
+      },
+      {
+        type: "faq",
+        question: "How long is a session for a cleaning company?",
+        answer:
+          "Between 2 and 3 hours for an introduction video, 8 to 10 clips and an ad with two openings. If you also want videos of several managers or service lines, it is better to book a separate 4-hour block.",
+      },
+      {
+        type: "faq",
+        question: "Can I show my team working in the video?",
+        answer:
+          "Yes, with your own footage and with permission from the client and the people shown. In the studio we record the spoken part against a polished background and combine it in editing with that footage.",
+      },
+      {
+        type: "faq",
+        question: "Do I need to bring my own equipment?",
+        answer:
+          "No. We provide Sony A7 cameras, microphones, lighting and a teleprompter. You just bring the script, your clothes and the ideas for the clips.",
+      },
+      {
+        type: "faq",
+        question: "Do you deliver edited videos?",
+        answer:
+          "It depends on the service. With Recording Only you receive raw footage. With Recording + Editing we edit in DaVinci Resolve and CapCut with subtitles and platform formats. Full Production also covers the script and strategy.",
+      },
+      {
+        type: "paragraph",
+        text: "If you run a cleaning or facility services company and want to record in Madrid, write to us at /#contacto with your service and the kind of pieces you need, and A0Studios will propose the session plan.",
+      },
+    ],
+  },
 }

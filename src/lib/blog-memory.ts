@@ -1405,6 +1405,15 @@ export const blogMemory: BlogMemoryEntry[] = [
     notes:
       "Auto-generado por blog-auto-a0studios. SC: sin datos (RefreshError invalid_grant en consulta 90d, token OAuth caducado, escalar a Dani). Fallback evergreen: listas Prioridad 1, 2 y rotación público extranjero agotadas, se elige vertical nuevo (logística y transporte). Imágenes Unsplash (Marcin Jozwiak) y Pexels (Kampus Production). EN publicado en el mismo commit.",
   },
+  {
+    slug: "grabar-contenido-empresas-limpieza-facility-services-madrid",
+    keyword: "grabar contenido para empresas de limpieza y facility services en madrid",
+    intent: "informacional",
+    createdAt: "2026-12-22",
+    status: "published",
+    notes:
+      "Auto-generado por blog-auto-a0studios. SC: sin datos (RefreshError invalid_grant, token OAuth caducado, escalar a Dani). Fallback evergreen: listas agotadas, vertical nuevo (limpieza y facility services). Imágenes Unsplash (Towfiqu barbhuiya, Sam McGhee). EN publicado en el mismo commit.",
+  },
 ];
 
 export function findSimilarTopic(term: string) {

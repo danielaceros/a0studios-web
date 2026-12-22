@@ -19637,6 +19637,144 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "grabar-contenido-empresas-limpieza-facility-services-madrid",
+    title: "Grabar contenido para empresas de limpieza y facility services en Madrid: cómo preparar la sesión",
+    description: "Cómo grabar contenido para una empresa de limpieza o facility services en un estudio de Madrid: qué piezas grabar, cómo mostrar tu método sin imágenes de clientes y cómo preparar un anuncio.",
+    publishedAt: "2026-12-22",
+    readingTime: "5 min",
+    category: "Guía",
+    tags: ["limpieza", "facility services", "estudio madrid", "contenido B2B", "anuncios", "captación"],
+    keyword: "grabar contenido para empresas de limpieza y facility services en madrid",
+    intent: "informacional",
+    excerpt: "Quien contrata limpieza para una oficina o comunidad compara presupuestos casi iguales y se decide por confianza. Qué grabar en una sola sesión en Madrid para tener presentación, clips de método y un anuncio de captación.",
+    seoTitle: "Grabar contenido para empresas de limpieza en Madrid",
+    metaDescription: "Grabar contenido para empresas de limpieza y facility services en Madrid: qué piezas grabar en una sesión de 3 horas y cómo preparar un anuncio.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        type: "paragraph",
+        text: "Si tienes una empresa de limpieza o facility services y quieres grabar contenido en Madrid, lo que mejor funciona es una sesión de 3 horas con tres piezas: un vídeo de presentación de 90 segundos, entre 8 y 10 clips verticales de 30 a 45 segundos sobre tu método y un anuncio con dos aperturas para captar peticiones de presupuesto. Con una mañana tienes material para un mes de redes y una pieza lista para probar en Meta Ads o LinkedIn.",
+      },
+      {
+        type: "paragraph",
+        text: "En A0Studios, en Ronda de Atocha 16, 7ª planta, trabajamos con empresas de servicios donde los presupuestos de la competencia son parecidos. Cuando el precio empata, gana quien transmite que es fiable: puntual, ordenado y con un equipo formado. Dirigimos la sesión con mentalidad de anuncios y de venta para que cada pieza responda a una duda real del cliente, no solo para que quede bonita.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-empresas-limpieza-facility-services-madrid/hero.webp",
+        alt: "Manos con guantes azules limpiando un escritorio con un pulverizador y un paño",
+        width: 1920,
+        height: 1280,
+        priority: true,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Por qué el vídeo ayuda a vender servicios de limpieza",
+      },
+      {
+        type: "paragraph",
+        text: "Un servicio de limpieza se compra sin verlo antes. El cliente, sea un gerente de oficina, un administrador de fincas o un hotel, teme dos cosas: que el equipo cambie cada semana y que nadie responda cuando algo falla. Un vídeo en el que explicas cómo organizas los turnos, qué productos usas y quién responde a una incidencia resuelve esas dudas mejor que un PDF.",
+      },
+      {
+        type: "paragraph",
+        text: "El sector, además, suele usar fotos genéricas de bancos de imágenes. Si hablas tú o tu responsable de operaciones con un fondo cuidado, ya te diferencias. En el estudio no hace falta enseñar instalaciones de clientes: grabas la parte hablada y la combinas en edición con tus propias imágenes de trabajo, siempre con permiso.",
+      },
+      {
+        type: "paragraph",
+        text: "Si además quieres reclutar personal, la misma sesión sirve: un clip corto explicando condiciones y formación atrae mejores candidatos que un anuncio de texto.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Cómo organizar la sesión de grabación",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Empieza por el vídeo de presentación",
+      },
+      {
+        type: "paragraph",
+        text: "Estructura en cuatro partes: qué tipo de clientes atiendes, cómo funciona el servicio desde la primera visita, qué te diferencia (supervisión, equipo estable, tiempo de respuesta) y cómo pedir presupuesto. Con teleprompter, leyendo con pausas. Si es la primera vez delante de cámara, 4 o 5 tomas son normales.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Graba clips de método con una sola idea",
+      },
+      {
+        type: "paragraph",
+        text: "Entre 8 y 10 clips: cómo se organiza un turno, qué se revisa en una inspección, cuánto cuesta aproximadamente limpiar una oficina de 200 m² y de qué depende, qué hacer si algo se rompe. Con una Sony A7 en vertical y micrófono de solapa, un clip cada 5 minutos es un ritmo realista. Da rangos y explica qué los mueve, no cifras cerradas.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Reserva un bloque para el anuncio",
+      },
+      {
+        type: "paragraph",
+        text: "Graba una pieza de 30 a 45 segundos con dos aperturas: una pregunta sobre el problema habitual (\"¿cuántas veces has cambiado de empresa de limpieza este año?\") y una afirmación con un dato propio que puedas demostrar. Son 10 minutos más y te permite comprobar cuál retiene mejor, segmentando por zona. Para repartir bien las horas, mira /blog/cuanto-dura-sesion-grabacion-aprovecharla.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-empresas-limpieza-facility-services-madrid/mid.webp",
+        alt: "Sistema de cámara de cine Sony FS7 montado en un set de grabación",
+        width: 1920,
+        height: 1080,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Errores comunes al grabar contenido de limpieza y servicios",
+      },
+      {
+        type: "list",
+        items: [
+          "Usar solo imágenes genéricas de banco en lugar de mostrar a quien responde del servicio.",
+          "Hablar de calidad sin explicar el método: turnos, supervisión y control de incidencias.",
+          "Mostrar instalaciones de clientes sin permiso o con datos visibles.",
+          "Prometer plazos o precios cerrados sin saber el tamaño del local.",
+          "Grabar un solo vídeo corporativo largo en lugar de piezas cortas reutilizables.",
+          "Olvidar un clip de captación de personal en la misma sesión.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Tiene sentido si compites por contratos recurrentes y tus clientes comparan varias ofertas. Si todavía no tienes definido a qué tipo de cliente quieres vender, define primero ese perfil y después graba.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Preguntas frecuentes",
+      },
+      {
+        type: "faq",
+        question: "¿Cuánto dura una sesión para una empresa de limpieza?",
+        answer: "Entre 2 y 3 horas para un vídeo de presentación, 8 a 10 clips y un anuncio con dos aperturas. Si quieres además vídeos de varios responsables o líneas de servicio, mejor reservar un bloque aparte de 4 horas.",
+      },
+      {
+        type: "faq",
+        question: "¿Puedo enseñar mi equipo trabajando en el vídeo?",
+        answer: "Sí, con imágenes propias que tú aportas y con permiso del cliente y de las personas que salen. En el estudio grabamos la parte hablada con un fondo cuidado y la combinamos en edición con esas imágenes.",
+      },
+      {
+        type: "faq",
+        question: "¿Hace falta traer equipo propio?",
+        answer: "No. Ponemos cámaras Sony A7, micrófonos, iluminación y teleprompter. Solo traes el guion, el vestuario y las ideas de los clips.",
+      },
+      {
+        type: "faq",
+        question: "¿Entregáis los vídeos editados?",
+        answer: "Depende del servicio. Con Solo Grabación te llevas el material en bruto. Con Grabación + Edición montamos en DaVinci Resolve y CapCut con subtítulos y formatos por plataforma. En Producción Completa nos encargamos también del guion y la estrategia.",
+      },
+      {
+        type: "paragraph",
+        text: "Si tienes una empresa de limpieza o facility services y quieres grabar en Madrid, escríbenos en /#contacto con tu servicio y el tipo de piezas que necesitas, y en A0Studios te proponemos el plan de sesión.",
+      },
+    ],
+  },
 ];
 
 export function getAllPosts() {
