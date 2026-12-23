@@ -8661,4 +8661,142 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       },
     ],
   },
+  "grabar-contenido-coworkings-oficinas-flexibles-madrid": {
+    title: "Recording Video Content for Coworkings and Flexible Offices in Madrid: How to Prepare the Session",
+    description:
+      "How to record content for a coworking or flexible office in a Madrid studio: which pieces to shoot, how to show prices and community and how to drive visits.",
+    readingTime: "5 min read",
+    category: "Guide",
+    tags: ["coworking", "flexible offices", "Madrid studio", "ads", "organic content", "lead generation"],
+    keyword: "video content for coworking madrid",
+    excerpt:
+      "Nobody rents a desk without visiting first. What to record in a single Madrid session to leave with an intro video, lead-generation clips and an ad that fills your visit calendar.",
+    seoTitle: "Video Content for Coworkings and Flexible Offices in Madrid",
+    metaDescription:
+      "Video content for coworkings and flexible offices in Madrid: which pieces to record in a 3-hour session, how to show prices and drive visits.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        type: "paragraph",
+        text: "If you run a coworking space or flexible offices in Madrid and want to record content, a 3-hour session with three pieces works best: a 2 to 3 minute intro video, 8 to 10 clips of 30 to 60 seconds and one ad to drive visits to the space. One morning gives you material for weeks of social media and an ad ready to test on Meta Ads.",
+      },
+      {
+        type: "paragraph",
+        text: "At A0Studios, at Ronda de Atocha 16, 7th floor, our team works with businesses whose product is chosen by feel: nobody rents a desk without visiting first. We direct the session with an advertising and sales mindset, so the video doesn't just show the space, it makes someone book a visit.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-coworkings-oficinas-flexibles-madrid/hero.webp",
+        alt: "A group of people sitting around a wooden table in a coworking space",
+        width: 1920,
+        height: 1280,
+        priority: true,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Why video works so well for coworkings and flexible offices",
+      },
+      {
+        type: "paragraph",
+        text: "Photos of coworking spaces all look alike: desks, plants and a meeting room. What a photo can't show is who works there, what the community is like and what happens on a Tuesday morning. Two minutes of video with the voice of the person who runs the space answers that better than any gallery.",
+      },
+      {
+        type: "paragraph",
+        text: "Also, someone looking for an office usually compares 3 to 5 spaces before asking for a visit. If yours is the one that explains prices, terms and who it is for most clearly, you arrive at the visit with an advantage.",
+      },
+      {
+        type: "paragraph",
+        text: "One important point: members are never recorded without permission and screens with company information are never shown. What we record in the studio is you speaking to camera, and the real space is shown afterwards with your own footage.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How to organise the recording session",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Start with the intro video",
+      },
+      {
+        type: "paragraph",
+        text: "It goes first, when you have the most energy. Structure: who the space is for, what a desk or private office includes, roughly what it costs and how to book a visit. With a teleprompter, reading with pauses. If it's your first time on camera, 4 or 5 takes are normal.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Record clips with a single idea",
+      },
+      {
+        type: "paragraph",
+        text: "Between 8 and 10 clips: how a flexible desk differs from a fixed one, what the fee includes, the minimum term, what happens if your team grows. With a Sony A7 in vertical and a lavalier microphone, one clip every 5 minutes is a realistic pace. Give price ranges and explain what moves them.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Set aside a block for the ad",
+      },
+      {
+        type: "paragraph",
+        text: "Record a 30 to 45 second piece with two openings: a question (\"how much do you pay for an office you use three days a week?\") and a statement with a number of your own. It's 10 minutes more and lets you see which one holds attention better, targeting by area of Madrid. To split the hours well, read /en/blog/how-long-recording-session-lasts.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-coworkings-oficinas-flexibles-madrid/mid.webp",
+        alt: "Person sitting in front of a bookshelf during a recording with a cinema camera",
+        width: 1920,
+        height: 1080,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Common mistakes when recording coworking content",
+      },
+      {
+        type: "list",
+        items: [
+          "Showing only the empty space, with nobody explaining who it is for.",
+          "Talking about community without giving a concrete example of what happens in it.",
+          "Hiding prices, when it's the first thing someone comparing wants to know.",
+          "Showing members or screens with company data without permission.",
+          "Recording one long corporate video instead of short reusable pieces.",
+          "Forgetting a clip aimed at small teams and another for freelancers, who look for different things.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "It makes sense if your occupancy depends on a steady flow of visits and you compete with other spaces in the same area. If you haven't defined which type of client you want to fill the space with, define that profile first and record afterwards.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Frequently asked questions",
+      },
+      {
+        type: "faq",
+        question: "How long is a session for a coworking space?",
+        answer: "Between 2 and 3 hours for an intro video, 8 to 10 clips and an ad with two openings. If you also want videos of several managers or several locations, it is better to book a separate 4-hour block.",
+      },
+      {
+        type: "faq",
+        question: "Can I show my space in the video?",
+        answer: "Yes, with your own footage and with permission from the people shown. In the studio we record the spoken part against a polished background and combine it in editing with that footage.",
+      },
+      {
+        type: "faq",
+        question: "Do I need to bring my own equipment?",
+        answer: "No. We provide Sony A7 cameras, microphones, lighting and a teleprompter. You just bring the script, your clothes and the ideas for the clips.",
+      },
+      {
+        type: "faq",
+        question: "Do you deliver edited videos?",
+        answer: "It depends on the service. With Recording Only you receive raw footage. With Recording + Editing we edit in DaVinci Resolve and CapCut with subtitles and platform formats. Full Production also covers the script and strategy.",
+      },
+      {
+        type: "paragraph",
+        text: "If you run a coworking or flexible office space and want to record in Madrid, write to us at /#contacto with your space and the kind of pieces you need, and A0Studios will propose the session plan.",
+      },
+    ],
+  },
 }

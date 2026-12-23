@@ -1414,6 +1414,15 @@ export const blogMemory: BlogMemoryEntry[] = [
     notes:
       "Auto-generado por blog-auto-a0studios. SC: sin datos (RefreshError invalid_grant, token OAuth caducado, escalar a Dani). Fallback evergreen: listas agotadas, vertical nuevo (limpieza y facility services). Imágenes Unsplash (Towfiqu barbhuiya, Sam McGhee). EN publicado en el mismo commit.",
   },
+  {
+    slug: "grabar-contenido-coworkings-oficinas-flexibles-madrid",
+    keyword: "grabar contenido para coworkings y oficinas flexibles en madrid",
+    intent: "informacional",
+    createdAt: "2026-12-23",
+    status: "published",
+    notes:
+      "Auto-generado por blog-auto-a0studios. SC: sin datos (RefreshError invalid_grant en consultas 90d/28d, token OAuth caducado, escalar a Dani). Fallback evergreen: listas agotadas, vertical nuevo (coworkings y oficinas flexibles). Imágenes Unsplash (CoWomen, Sam McGhee). EN publicado en el mismo commit.",
+  },
 ];
 
 export function findSimilarTopic(term: string) {

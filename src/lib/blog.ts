@@ -19775,6 +19775,147 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "grabar-contenido-coworkings-oficinas-flexibles-madrid",
+    title: "Grabar contenido para coworkings y oficinas flexibles en Madrid: cómo preparar la sesión",
+    description:
+      "Cómo grabar contenido para un coworking u oficina flexible en un estudio de Madrid: qué piezas grabar, cómo mostrar precios y comunidad y cómo captar visitas.",
+    publishedAt: "2026-12-23",
+    readingTime: "5 min",
+    category: "Guía",
+    tags: ["coworking", "oficinas flexibles", "estudio madrid", "anuncios", "contenido orgánico", "captación"],
+    keyword: "grabar contenido para coworkings y oficinas flexibles en madrid",
+    intent: "informacional",
+    excerpt:
+      "Nadie alquila un puesto sin visitarlo antes. Qué grabar en una sola sesión en Madrid para tener vídeo de presentación, clips de captación y un anuncio que llene visitas.",
+    seoTitle: "Grabar contenido para coworkings y oficinas en Madrid",
+    metaDescription:
+      "Grabar contenido para coworkings y oficinas flexibles en Madrid: qué piezas grabar en una sesión de 3 horas, cómo mostrar precios y captar visitas.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        type: "paragraph",
+        text: "Si tienes un coworking o una red de oficinas flexibles en Madrid y quieres grabar contenido, lo que mejor funciona es una sesión de 3 horas con tres piezas: un vídeo de presentación de 2 a 3 minutos, entre 8 y 10 clips de 30 a 60 segundos y un anuncio para captar visitas al espacio. Con una mañana tienes material para semanas de redes y un anuncio listo para probar en Meta Ads.",
+      },
+      {
+        type: "paragraph",
+        text: "En A0Studios, en Ronda de Atocha 16, 7ª planta, trabajamos con negocios cuyo producto se decide por sensación: nadie alquila un puesto sin visitarlo antes. Dirigimos la sesión con mentalidad de anuncios y de venta, para que el vídeo no solo enseñe el espacio, sino que haga que alguien reserve una visita.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-coworkings-oficinas-flexibles-madrid/hero.webp",
+        alt: "Grupo de personas sentadas alrededor de una mesa de madera en un espacio de coworking",
+        width: 1920,
+        height: 1280,
+        priority: true,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Por qué el vídeo funciona tan bien en coworkings y oficinas flexibles",
+      },
+      {
+        type: "paragraph",
+        text: "Las fotos de un coworking se parecen todas: mesas, plantas y una sala de reuniones. Lo que no se ve en una foto es quién trabaja ahí, cómo es la comunidad y qué ocurre un martes por la mañana. Dos minutos de vídeo con la voz de quien gestiona el espacio responden a eso mejor que cualquier galería.",
+      },
+      {
+        type: "paragraph",
+        text: "Además, quien busca oficina suele comparar entre 3 y 5 espacios antes de pedir visita. Si el tuyo es el que explica con claridad precios, condiciones y a quién va dirigido, llegas a la visita con ventaja.",
+      },
+      {
+        type: "paragraph",
+        text: "Un matiz importante: no se graba a miembros sin su permiso ni se enseñan pantallas con información de empresas. Lo que se graba en el estudio eres tú hablando a cámara, y el espacio real se muestra después con imágenes propias.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Cómo organizar la sesión de grabación",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Empieza por el vídeo de presentación",
+      },
+      {
+        type: "paragraph",
+        text: "Va primero, cuando tienes más energía. Estructura: a quién va dirigido el espacio, qué incluye el puesto o el despacho, cuánto cuesta aproximadamente y cómo reservar una visita. Con teleprompter, leyendo con pausas. Si es la primera vez delante de cámara, 4 o 5 tomas son normales.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Graba clips con una sola idea",
+      },
+      {
+        type: "paragraph",
+        text: "Entre 8 y 10 clips: qué diferencia un puesto flexible de uno fijo, qué incluye la cuota, cuánto tiempo mínimo hay que contratar, qué pasa si tu equipo crece. Con una Sony A7 en vertical y micrófono de solapa, un clip cada 5 minutos es un ritmo realista. Da rangos de precio y explica de qué dependen.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Reserva un bloque para el anuncio",
+      },
+      {
+        type: "paragraph",
+        text: "Graba una pieza de 30 a 45 segundos con dos aperturas: una pregunta (\"¿cuánto pagas por una oficina que usas tres días?\") y una afirmación con un dato propio. Son 10 minutos más y te permite comprobar cuál retiene mejor, segmentando por zona de Madrid. Para repartir bien las horas, mira /blog/cuanto-dura-sesion-grabacion-aprovecharla.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-coworkings-oficinas-flexibles-madrid/mid.webp",
+        alt: "Persona sentada frente a una estantería durante una grabación con cámara de cine",
+        width: 1920,
+        height: 1080,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Errores comunes al grabar contenido de coworking",
+      },
+      {
+        type: "list",
+        items: [
+          "Enseñar solo el espacio vacío, sin una persona que explique a quién va dirigido.",
+          "Hablar de comunidad sin dar ningún ejemplo concreto de lo que ocurre en ella.",
+          "Esconder los precios, cuando es lo primero que quien compara quiere saber.",
+          "Mostrar a miembros o pantallas con datos de empresas sin permiso.",
+          "Grabar un único vídeo corporativo largo en lugar de piezas cortas reutilizables.",
+          "Olvidar un clip dirigido a equipos pequeños y otro a autónomos, que buscan cosas distintas.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Tiene sentido si tu ocupación depende de captar visitas de forma constante y compites con otros espacios de la misma zona. Si todavía no tienes definido a qué tipo de cliente quieres llenar el espacio, define primero ese perfil y después graba.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Preguntas frecuentes",
+      },
+      {
+        type: "faq",
+        question: "¿Cuánto dura una sesión para un coworking?",
+        answer: "Entre 2 y 3 horas para un vídeo de presentación, 8 a 10 clips y un anuncio con dos aperturas. Si quieres además vídeos de varios responsables o de varias sedes, mejor reservar un bloque aparte de 4 horas.",
+      },
+      {
+        type: "faq",
+        question: "¿Puedo enseñar mi espacio en el vídeo?",
+        answer: "Sí, con imágenes propias que tú aportas y con permiso de las personas que salen. En el estudio grabamos la parte hablada con un fondo cuidado y la combinamos en edición con esas imágenes.",
+      },
+      {
+        type: "faq",
+        question: "¿Hace falta traer equipo propio?",
+        answer: "No. Ponemos cámaras Sony A7, micrófonos, iluminación y teleprompter. Solo traes el guion, el vestuario y las ideas de los clips.",
+      },
+      {
+        type: "faq",
+        question: "¿Entregáis los vídeos editados?",
+        answer: "Depende del servicio. Con Solo Grabación te llevas el material en bruto. Con Grabación + Edición montamos en DaVinci Resolve y CapCut con subtítulos y formatos por plataforma. En Producción Completa nos encargamos también del guion y la estrategia.",
+      },
+      {
+        type: "paragraph",
+        text: "Si tienes un coworking u oficinas flexibles y quieres grabar en Madrid, escríbenos en /#contacto con tu espacio y el tipo de piezas que necesitas, y en A0Studios te proponemos el plan de sesión.",
+      },
+    ],
+  },
 ];
 
 export function getAllPosts() {
