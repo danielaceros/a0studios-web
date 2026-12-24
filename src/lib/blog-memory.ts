@@ -1423,6 +1423,15 @@ export const blogMemory: BlogMemoryEntry[] = [
     notes:
       "Auto-generado por blog-auto-a0studios. SC: sin datos (RefreshError invalid_grant en consultas 90d/28d, token OAuth caducado, escalar a Dani). Fallback evergreen: listas agotadas, vertical nuevo (coworkings y oficinas flexibles). Imágenes Unsplash (CoWomen, Sam McGhee). EN publicado en el mismo commit.",
   },
+  {
+    slug: "grabar-contenido-ingenierias-consultoria-tecnica-madrid",
+    keyword: "grabar contenido para ingenierias y consultoras tecnicas en madrid",
+    intent: "informacional",
+    createdAt: "2026-12-24",
+    status: "published",
+    notes:
+      "Auto-generado por blog-auto-a0studios. SC: sin datos (RefreshError invalid_grant, token OAuth caducado, escalar a Dani). Fallback evergreen: listas agotadas (rotación 1/3 también agotada), vertical nuevo (ingenierías y consultoría técnica). Backlog EN: grabar-contenido-psicologos-terapeutas-madrid ya estaba traducido (falso positivo del grep por clave en misma línea que '},'). Imágenes Unsplash (Daniel McCullough, Alvis Wolff).",
+  },
 ];
 
 export function findSimilarTopic(term: string) {

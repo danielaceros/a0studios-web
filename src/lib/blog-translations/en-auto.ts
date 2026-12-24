@@ -8799,4 +8799,139 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       },
     ],
   },
+  "grabar-contenido-ingenierias-consultoria-tecnica-madrid": {
+    title: "Recording Content for Engineering and Technical Consulting Firms in Madrid",
+    description: "How to record content as an engineering or technical consulting firm in a Madrid studio: which pieces to shoot, how to explain technical work clearly and how to prepare ads.",
+    readingTime: "5 min read",
+    category: "Guide",
+    tags: ["engineering firms", "technical consulting", "Madrid studio", "organic content", "ads", "B2B"],
+    keyword: "video content for engineering firms in madrid",
+    excerpt: "Whoever hires an engineering firm decides on trust. What to record in a single Madrid session to leave with a company video, clear technical clips and an ad to book meetings.",
+    seoTitle: "Video Content for Engineering Firms in Madrid",
+    metaDescription: "Video content for engineering and technical consulting firms in Madrid: which pieces to record in a 3-hour session and how to explain technical work clearly.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        "type": "paragraph",
+        "text": "If you run an engineering firm or a technical consultancy and want to record content in Madrid, the format that works best is a 3-hour session with three pieces: a 2 to 3 minute company video, 6 to 8 clips of 40 to 60 seconds explaining a technical problem in plain language and a short ad to book meetings with clients. One morning gives you weeks of LinkedIn content and a piece ready to test on Meta Ads or LinkedIn Ads."
+      },
+      {
+        "type": "paragraph",
+        "text": "At A0Studios, at Ronda de Atocha 16, 7th floor, we often see the same problem: very good firms whose work is hard to show. An engineering project doesn't fit in a photo. Our team directs the session with an ads and sales mindset: what a procurement manager or a developer understands in 30 seconds and what makes them ask for a meeting."
+      },
+      {
+        "type": "image",
+        "src": "/blog/grabar-contenido-ingenierias-consultoria-tecnica-madrid/hero.webp",
+        "alt": "Engineer working on drawings with a pencil at a desk",
+        "width": 1920,
+        "height": 1080,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Why video helps sell technical services"
+      },
+      {
+        "type": "paragraph",
+        "text": "Whoever hires an engineering firm usually compares three or four providers with similar proposals on paper. What breaks the tie is trust: seeing the person who will lead the project explain how they work, which risks they spot and how they communicate."
+      },
+      {
+        "type": "paragraph",
+        "text": "The sector also communicates poorly on video: drawings, acronyms and the tone of a technical report. If you record one person answering a specific client question, you stand out without a big production."
+      },
+      {
+        "type": "paragraph",
+        "text": "One important point: we don't record confidential documents or client data. In the studio you record the spoken part against a polished background and combine it in editing with site footage or renders you already have cleared."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How to organise the recording session"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Start with the company video"
+      },
+      {
+        "type": "paragraph",
+        "text": "It goes first, when energy is highest. Structure: which problem you solve, for which type of client, what the process looks like from the first meeting and how to get in touch. Use the teleprompter and read slowly. If it is your first time on camera, 5 or 6 takes are normal and the last is usually the best."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Record clips that explain a single problem"
+      },
+      {
+        "type": "paragraph",
+        "text": "Between 6 and 8 clips, each answering a real question: how long a permit takes, which mistakes make a project more expensive, when a prior audit makes sense. With a Sony A7 in vertical and a lavalier microphone, one clip every 6 minutes is a realistic pace. If you can't give an exact figure, give a range and explain what it depends on."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Set aside a block for the ad"
+      },
+      {
+        "type": "paragraph",
+        "text": "Record a 30 to 45 second piece with two openings: an uncomfortable industry question and a statement with a figure of your own. It is 10 minutes more and lets you see which one holds attention better. To split the hours well, read /en/blog/how-long-recording-session-lasts."
+      },
+      {
+        "type": "image",
+        "src": "/blog/grabar-contenido-ingenierias-consultoria-tecnica-madrid/mid.webp",
+        "alt": "Person holding a camera during a recording session",
+        "width": 1920,
+        "height": 1281
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common mistakes when recording engineering and technical consulting content"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Filling the video with acronyms and regulations without explaining what they mean for the client.",
+          "Showing only drawings and renders, with nobody putting a face to the work.",
+          "Promising deadlines or savings without explaining what they depend on.",
+          "Showing client data or documents without permission.",
+          "Recording one long corporate video instead of short reusable pieces.",
+          "Reading the script in the tone of a technical report instead of speaking as you would in a meeting."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "It makes sense if your clients decide on trust and your competitors look very similar on paper. If you haven't decided which type of client you want to reach, define that profile first and record afterwards."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "question": "How long is a session for an engineering or technical consulting firm?",
+        "answer": "Between 2 and 3 hours for a company video, 6 to 8 clips and an ad with two openings. If you also want interviews with several managers, it is better to book a separate 4-hour block."
+      },
+      {
+        "type": "faq",
+        "question": "Can I show real projects in the video?",
+        "answer": "Yes, with your own footage and client authorisation. In the studio we record the spoken part and combine it in editing with that material."
+      },
+      {
+        "type": "faq",
+        "question": "Do I need to bring my own equipment?",
+        "answer": "No. We provide Sony A7 cameras, microphones, lighting and a teleprompter. You just bring the script, your clothes and the ideas for the clips."
+      },
+      {
+        "type": "faq",
+        "question": "Do you deliver edited videos?",
+        "answer": "It depends on the service. With Recording Only you receive raw footage. With Recording + Editing we edit in DaVinci Resolve and CapCut with subtitles and platform formats. Full Production also covers the script and strategy."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you run an engineering or technical consulting firm and want to record in Madrid, write to us at /#contacto with your service and the kind of pieces you need, and A0Studios will propose the session plan."
+      }
+    ],
+  },
 }

@@ -19916,6 +19916,144 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "grabar-contenido-ingenierias-consultoria-tecnica-madrid",
+    publishedAt: "2026-12-24",
+    intent: "informacional",
+    title: "Grabar contenido para ingenierías y consultoras técnicas en Madrid",
+    description: "Cómo grabar contenido como ingeniería o consultora técnica en un estudio de Madrid: qué piezas grabar, cómo explicar lo técnico con claridad y cómo preparar anuncios.",
+    readingTime: "5 min",
+    category: "Guía",
+    tags: ["ingenierías", "consultoría técnica", "estudio madrid", "contenido orgánico", "anuncios", "B2B"],
+    keyword: "grabar contenido para ingenierias y consultoras tecnicas en madrid",
+    excerpt: "Quien contrata una ingeniería decide por confianza. Qué grabar en una sola sesión en Madrid para tener vídeo de empresa, clips técnicos claros y un anuncio para captar reuniones.",
+    seoTitle: "Grabar contenido para ingenierías y consultoras en Madrid",
+    metaDescription: "Grabar contenido para ingenierías y consultoras técnicas en Madrid: qué piezas grabar en una sesión de 3 horas y cómo explicar lo técnico con claridad.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        "type": "paragraph",
+        "text": "Si diriges una ingeniería o una consultora técnica y quieres grabar contenido en Madrid, lo que mejor funciona es una sesión de 3 horas con tres piezas: un vídeo de empresa de 2 a 3 minutos, entre 6 y 8 clips de 40 a 60 segundos que expliquen un problema técnico en lenguaje claro y un anuncio corto para captar reuniones con clientes. Con una mañana tienes material para semanas de LinkedIn y una pieza lista para probar en Meta Ads o LinkedIn Ads."
+      },
+      {
+        "type": "paragraph",
+        "text": "En A0Studios, en Ronda de Atocha 16, 7ª planta, vemos a menudo el mismo problema: empresas muy buenas cuyo trabajo es difícil de enseñar. Un proyecto de ingeniería no cabe en una foto. Dirigimos la sesión con mentalidad de anuncios y de venta: qué entiende un director de compras o un promotor en 30 segundos y qué le hace pedirte una reunión."
+      },
+      {
+        "type": "image",
+        "src": "/blog/grabar-contenido-ingenierias-consultoria-tecnica-madrid/hero.webp",
+        "alt": "Ingeniero trabajando con planos y lápiz sobre una mesa",
+        "width": 1920,
+        "height": 1080,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Por qué el vídeo ayuda a vender servicios técnicos"
+      },
+      {
+        "type": "paragraph",
+        "text": "Quien contrata una ingeniería suele comparar entre tres o cuatro proveedores con propuestas parecidas en el papel. Lo que desempata es la confianza: ver a quien va a liderar el proyecto explicar cómo trabaja, qué riesgos detecta y cómo se comunica."
+      },
+      {
+        "type": "paragraph",
+        "text": "El sector, además, comunica mal en vídeo: planos, siglas y tono de memoria técnica. Si grabas a una persona respondiendo una pregunta concreta de un cliente, te diferencias sin necesidad de grandes producciones."
+      },
+      {
+        "type": "paragraph",
+        "text": "Un matiz importante: no grabamos documentación confidencial ni datos de clientes. En el estudio grabas la parte hablada con un fondo cuidado y la combinas en edición con imágenes de obra o renders que ya tengas autorizados."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cómo organizar la sesión de grabación"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Empieza por el vídeo de empresa"
+      },
+      {
+        "type": "paragraph",
+        "text": "Va primero, cuando hay más energía. Estructura: qué problema resolvéis, para qué tipo de cliente, cómo es el proceso desde la primera reunión y cómo contactar. Con teleprompter, leyendo despacio. Si es la primera vez delante de cámara, 5 o 6 tomas son normales y la última suele ser la mejor."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Graba clips que expliquen un solo problema"
+      },
+      {
+        "type": "paragraph",
+        "text": "Entre 6 y 8 clips, cada uno con una pregunta real: cuánto tarda una legalización, qué errores encarecen un proyecto, cuándo conviene una auditoría previa. Con una Sony A7 en vertical y micrófono de solapa, un clip cada 6 minutos es un ritmo realista. Si no puedes dar una cifra exacta, da un rango y explica de qué depende."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Reserva un bloque para el anuncio"
+      },
+      {
+        "type": "paragraph",
+        "text": "Graba una pieza de 30 a 45 segundos con dos aperturas: una pregunta incómoda del sector y una afirmación con un dato propio. Son 10 minutos más y te dejan ver cuál retiene mejor. Para repartir bien las horas, mira /blog/cuanto-dura-sesion-grabacion-aprovecharla."
+      },
+      {
+        "type": "image",
+        "src": "/blog/grabar-contenido-ingenierias-consultoria-tecnica-madrid/mid.webp",
+        "alt": "Persona sujetando una cámara durante una sesión de grabación",
+        "width": 1920,
+        "height": 1281
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Errores comunes al grabar contenido de ingeniería y consultoría técnica"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Llenar el vídeo de siglas y normativa sin explicar qué significa para el cliente.",
+          "Enseñar solo planos y renders, sin una persona que dé la cara.",
+          "Prometer plazos o ahorros sin explicar de qué dependen.",
+          "Mostrar datos o documentos de clientes sin permiso.",
+          "Grabar un único vídeo corporativo largo en vez de piezas cortas reutilizables.",
+          "Leer el guion con tono de informe técnico en vez de hablar como en una reunión."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Tiene sentido si tus clientes deciden por confianza y tu competencia se parece mucho en el papel. Si aún no tienes claro a qué tipo de cliente quieres llegar, define primero ese perfil y después graba."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Preguntas frecuentes"
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto dura una sesión para una ingeniería o consultora técnica?",
+        "answer": "Entre 2 y 3 horas para un vídeo de empresa, 6 a 8 clips y un anuncio con dos aperturas. Si quieres además entrevistas a varios responsables, mejor reservar un bloque aparte de 4 horas."
+      },
+      {
+        "type": "faq",
+        "question": "¿Puedo enseñar proyectos reales en el vídeo?",
+        "answer": "Sí, con imágenes propias y autorización del cliente. En el estudio grabamos la parte hablada y la combinamos en edición con ese material."
+      },
+      {
+        "type": "faq",
+        "question": "¿Hace falta traer equipo propio?",
+        "answer": "No. Ponemos cámaras Sony A7, micrófonos, iluminación y teleprompter. Solo traes el guion, el vestuario y las ideas de los clips."
+      },
+      {
+        "type": "faq",
+        "question": "¿Entregáis los vídeos editados?",
+        "answer": "Depende del servicio. Con Solo Grabación te llevas el material en bruto. Con Grabación + Edición montamos en DaVinci Resolve y CapCut con subtítulos y formatos por plataforma. En Producción Completa nos encargamos también del guion y la estrategia."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si diriges una ingeniería o consultora técnica y quieres grabar en Madrid, escríbenos en /#contacto con tu servicio y el tipo de piezas que necesitas, y en A0Studios te proponemos el plan de sesión."
+      }
+    ],
+  },
 ];
 
 export function getAllPosts() {
