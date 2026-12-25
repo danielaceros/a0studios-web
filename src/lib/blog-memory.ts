@@ -1432,6 +1432,15 @@ export const blogMemory: BlogMemoryEntry[] = [
     notes:
       "Auto-generado por blog-auto-a0studios. SC: sin datos (RefreshError invalid_grant, token OAuth caducado, escalar a Dani). Fallback evergreen: listas agotadas (rotación 1/3 también agotada), vertical nuevo (ingenierías y consultoría técnica). Backlog EN: grabar-contenido-psicologos-terapeutas-madrid ya estaba traducido (falso positivo del grep por clave en misma línea que '},'). Imágenes Unsplash (Daniel McCullough, Alvis Wolff).",
   },
+  {
+    slug: "grabar-contenido-empresas-mudanzas-guardamuebles-madrid",
+    keyword: "grabar contenido para empresas de mudanzas y guardamuebles en madrid",
+    intent: "informacional",
+    createdAt: "2026-12-25",
+    status: "published",
+    notes:
+      "Auto-generado por blog-auto-a0studios. SC: sin datos (RefreshError invalid_grant, token OAuth caducado, escalar a Dani). Fallback evergreen: listas agotadas (rotación 1/3 no aplica), vertical nuevo (mudanzas y guardamuebles). Backlog EN: ninguno (psicologos ya traducido, falso positivo del grep). Imágenes Unsplash (Dina Badamshina, CHUTTERSNAP).",
+  },
 ];
 
 export function findSimilarTopic(term: string) {

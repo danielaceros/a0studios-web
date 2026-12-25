@@ -8934,4 +8934,139 @@ export const enAuto: Record<string, BlogPostTranslation> = {
       }
     ],
   },
+  "grabar-contenido-empresas-mudanzas-guardamuebles-madrid": {
+    title: "Recording Content for Moving and Storage Companies in Madrid",
+    description: "How to record content as a moving or storage company in a Madrid studio: which pieces to shoot, how to build trust and how to prepare ads.",
+    readingTime: "5 min read",
+    category: "Guide",
+    tags: ["moving companies", "storage", "Madrid studio", "organic content", "ads", "local services"],
+    keyword: "video content for moving companies in madrid",
+    excerpt: "Whoever books a move decides on trust. What to record in a single Madrid session to leave with a company video, clips that answer doubts and an ad to collect quote requests.",
+    seoTitle: "Video Content for Moving Companies in Madrid",
+    metaDescription: "Video content for moving and storage companies in Madrid: which pieces to record in a 3-hour session and how to build trust to win quote requests.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        "type": "paragraph",
+        "text": "If you run a moving or storage company and want to record content in Madrid, the format that works best is a 3-hour session with three pieces: a 2 to 3 minute company video, 8 to 10 clips of 30 to 50 seconds answering the real questions of people about to move, and a short ad to collect quote requests. One morning gives you weeks of social content and a piece ready to test on Meta Ads or Google."
+      },
+      {
+        "type": "paragraph",
+        "text": "At A0Studios, at Ronda de Atocha 16, 7th floor, we see the same thing in this sector: whoever books a move fears breakages and surprise costs. Our team directs the session with an ads and sales mindset: show who will walk into the customer's home, how you work and what the price includes, with no fluff."
+      },
+      {
+        "type": "image",
+        "src": "/blog/grabar-contenido-empresas-mudanzas-guardamuebles-madrid/hero.webp",
+        "alt": "Cardboard boxes piled up in a room during a house move",
+        "width": 1920,
+        "height": 1272,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Why video works so well for moving and storage companies"
+      },
+      {
+        "type": "paragraph",
+        "text": "A move is a service you buy without being able to try it first. Customers leave their furniture and memories with strangers, so they need to see faces, uniforms, vans and how you treat things. One minute of video with the manager explaining how you protect a sofa or a heavy piano outweighs three paragraphs on a website."
+      },
+      {
+        "type": "paragraph",
+        "text": "Also, almost every company in the sector says the same thing: punctuality, care and a fair price. If you record answers to what people actually ask (how much it costs, what happens if something breaks, how long an 80 square metre flat takes), you stand out without inventing anything."
+      },
+      {
+        "type": "paragraph",
+        "text": "One practical note: the studio session focuses on the spoken part and simple demonstrations with boxes, blankets and packing material. Footage of trucks and real moves comes from your own material, and we combine it in editing."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "How to organise the recording session"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Start with the company video"
+      },
+      {
+        "type": "paragraph",
+        "text": "It goes first, while you have the most energy. Structure: who you help (flats, offices, business relocations), how the process works from quote to last piece of furniture, what the price includes and how to request a quote. Use a teleprompter so you don't lose the thread, but speak slowly. If it's your first time on camera, 5 or 6 takes are normal."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Record clips that each answer one question"
+      },
+      {
+        "type": "paragraph",
+        "text": "Between 8 and 10 clips, each with a real question: how much a move costs in Madrid, how to pack dishes, the difference between furniture storage and a storage unit, what to do with a building without a lift. With a Sony A7 in vertical and a lavalier microphone, one clip every 5 minutes is a realistic pace if the script is clear. If you can't give a fixed price, give a range and explain what it depends on."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Set aside a block for a lead-generation ad"
+      },
+      {
+        "type": "paragraph",
+        "text": "To collect quote requests, record a 30 to 45 second piece with two different openings: a question (moving this month?) and a statement (fixed quote before we move a single box). It adds 10 minutes and lets you compare which works better. To split the session hours well, see /en/blog/how-long-recording-session-lasts."
+      },
+      {
+        "type": "image",
+        "src": "/blog/grabar-contenido-empresas-mudanzas-guardamuebles-madrid/mid.webp",
+        "alt": "Cardboard boxes neatly arranged on metal shelves in a warehouse",
+        "width": 1920,
+        "height": 1277
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Common mistakes when recording content for moving and storage companies"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Talking only about low prices, without explaining what is included or what the insurance covers.",
+          "Showing only vans and not the people who will enter the customer's home.",
+          "Promising dates or timeframes without explaining what they depend on, such as access, lifts or parking.",
+          "Recording one long video instead of short pieces you can publish for weeks.",
+          "Showing real customers' homes or belongings without their permission.",
+          "Reading the script in a brochure tone instead of speaking as you would during a quote visit."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "It makes sense if most of your customers compare quotes and choose you on trust. If you haven't decided whether you want more private customers or more businesses, define that profile first and record afterwards."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "faq",
+        "question": "How long is a session for a moving company?",
+        "answer": "Between 2 and 3 hours for a company video, 8 to 10 clips and an ad with two openings. If you also want to interview the loading crew or record several services, it is better to book a separate 4-hour block."
+      },
+      {
+        "type": "faq",
+        "question": "Can I record a real move in the studio?",
+        "answer": "Not usually. In the studio we record the spoken part and demonstrations with packing material. Footage of real moves comes from your own material and we join it in editing."
+      },
+      {
+        "type": "faq",
+        "question": "Do I need to bring my own equipment?",
+        "answer": "No. We provide Sony A7 cameras, microphones, lighting and a teleprompter. You just bring the script, your work clothes if you want to appear in uniform and the ideas for the clips."
+      },
+      {
+        "type": "faq",
+        "question": "Do you deliver edited videos?",
+        "answer": "It depends on the service. With Recording Only you receive raw footage. With Recording + Editing we edit in DaVinci Resolve and CapCut with subtitles and platform formats. Full Production also covers the script and strategy."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you run a moving or storage company and want to record in Madrid, write to us at /#contacto with your service and the kind of pieces you need, and A0Studios will propose the session plan."
+      }
+    ],
+  },
 }

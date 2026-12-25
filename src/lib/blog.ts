@@ -20054,6 +20054,144 @@ export const blogPosts: BlogPost[] = [
       }
     ],
   },
+  {
+    slug: "grabar-contenido-empresas-mudanzas-guardamuebles-madrid",
+    publishedAt: "2026-12-25",
+    intent: "informacional",
+    title: "Grabar contenido para empresas de mudanzas y guardamuebles en Madrid",
+    description: "Cómo grabar contenido como empresa de mudanzas o guardamuebles en un estudio de Madrid: qué piezas grabar, cómo generar confianza y cómo preparar anuncios.",
+    readingTime: "5 min",
+    category: "Guía",
+    tags: ["mudanzas", "guardamuebles", "estudio madrid", "contenido orgánico", "anuncios", "servicios locales"],
+    keyword: "grabar contenido para empresas de mudanzas y guardamuebles en madrid",
+    excerpt: "Quien contrata una mudanza decide por confianza. Qué grabar en una sola sesión en Madrid para tener vídeo de empresa, clips que resuelvan dudas y un anuncio para captar presupuestos.",
+    seoTitle: "Grabar contenido para mudanzas y guardamuebles en Madrid",
+    metaDescription: "Grabar contenido para mudanzas y guardamuebles en Madrid: qué piezas grabar en una sesión de 3 horas y cómo generar confianza para captar presupuestos.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        "type": "paragraph",
+        "text": "Si tienes una empresa de mudanzas o de guardamuebles y quieres grabar contenido en Madrid, lo que mejor funciona es una sesión de 3 horas con tres piezas: un vídeo de empresa de 2 a 3 minutos, entre 8 y 10 clips de 30 a 50 segundos que respondan dudas reales de quien va a mudarse y un anuncio corto para captar presupuestos. Con una mañana tienes material para semanas de redes y una pieza lista para probar en Meta Ads o Google."
+      },
+      {
+        "type": "paragraph",
+        "text": "En A0Studios, en Ronda de Atocha 16, 7ª planta, vemos siempre lo mismo en este sector: quien contrata una mudanza tiene miedo a que se rompa algo o a que aparezcan costes extra. Dirigimos la sesión con mentalidad de anuncios y de venta: mostrar quién va a entrar en casa del cliente, cómo trabajáis y qué incluye el precio, sin florituras."
+      },
+      {
+        "type": "image",
+        "src": "/blog/grabar-contenido-empresas-mudanzas-guardamuebles-madrid/hero.webp",
+        "alt": "Cajas de cartón apiladas en una habitación durante una mudanza",
+        "width": 1920,
+        "height": 1272,
+        "priority": true
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Por qué el vídeo funciona tan bien en mudanzas y guardamuebles"
+      },
+      {
+        "type": "paragraph",
+        "text": "Una mudanza es un servicio que se contrata sin poder probarlo antes. El cliente deja sus muebles y sus recuerdos en manos de desconocidos, así que necesita ver caras, uniformes, furgonetas y el trato. Un minuto de vídeo con el responsable explicando cómo protegéis un sofá o un piano pesa más que tres párrafos en la web."
+      },
+      {
+        "type": "paragraph",
+        "text": "Además, casi todas las empresas del sector dicen lo mismo: puntualidad, cuidado y buen precio. Si grabas respondiendo a lo que preguntan de verdad (cuánto cuesta, qué pasa si se rompe algo, cuánto tardáis en un piso de 80 metros), te distingues sin inventar nada."
+      },
+      {
+        "type": "paragraph",
+        "text": "Un matiz práctico: la sesión en estudio se centra en la parte hablada y en demostraciones sencillas con cajas, mantas y material de embalaje. Las imágenes de camiones y de mudanzas reales las aportas tú con tu propio material, y las combinamos en edición."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Cómo organizar la sesión de grabación"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Empieza por el vídeo de empresa"
+      },
+      {
+        "type": "paragraph",
+        "text": "Va primero, cuando tienes más energía. Estructura: a quién ayudáis (pisos, oficinas, mudanzas de empresa), cómo es el proceso desde el presupuesto hasta el último mueble, qué incluye el precio y cómo pedir presupuesto. Con teleprompter para no perder el hilo, pero hablando despacio. Si es tu primera vez delante de cámara, 5 o 6 tomas son normales."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Graba clips que respondan una duda cada uno"
+      },
+      {
+        "type": "paragraph",
+        "text": "Entre 8 y 10 clips, cada uno con una pregunta real: cuánto cuesta una mudanza en Madrid, cómo se embala la vajilla, qué diferencia hay entre guardamuebles y trastero, qué hacer con un edificio sin ascensor. Con una Sony A7 en vertical y un micrófono de solapa, un clip cada 5 minutos es un ritmo realista si el guion está claro. Si no puedes dar un precio cerrado, da un rango y explica de qué depende."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Reserva un bloque para un anuncio de captación"
+      },
+      {
+        "type": "paragraph",
+        "text": "Para captar presupuestos, graba una pieza de 30 a 45 segundos con dos aperturas distintas: una pregunta (¿te mudas este mes?) y una afirmación (presupuesto cerrado antes de mover una sola caja). Son 10 minutos más y te permiten comparar cuál funciona mejor. Para repartir bien las horas de la sesión, mira /blog/cuanto-dura-sesion-grabacion-aprovecharla."
+      },
+      {
+        "type": "image",
+        "src": "/blog/grabar-contenido-empresas-mudanzas-guardamuebles-madrid/mid.webp",
+        "alt": "Cajas de cartón ordenadas en estanterías metálicas de un almacén",
+        "width": 1920,
+        "height": 1277
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Errores comunes al grabar contenido de mudanzas y guardamuebles"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Hablar solo de precio bajo, sin explicar qué incluye ni qué cubre el seguro.",
+          "Enseñar solo furgonetas y no a las personas que van a entrar en casa del cliente.",
+          "Prometer fechas o plazos sin explicar de qué dependen, como el acceso, el ascensor o el aparcamiento.",
+          "Grabar un único vídeo largo en lugar de piezas cortas que se puedan publicar durante semanas.",
+          "Mostrar casas o pertenencias de clientes reales sin su permiso.",
+          "Leer el guion con tono de folleto en vez de hablar como lo harías en una visita de presupuesto."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Tiene sentido si la mayoría de tus clientes llegan comparando presupuestos y te eligen por confianza. Si todavía no tienes claro si quieres captar más particulares o más empresas, define primero ese perfil y después graba."
+      },
+      {
+        "type": "heading",
+        "level": 2,
+        "text": "Preguntas frecuentes"
+      },
+      {
+        "type": "faq",
+        "question": "¿Cuánto dura una sesión para una empresa de mudanzas?",
+        "answer": "Entre 2 y 3 horas para un vídeo de empresa, 8 a 10 clips y un anuncio con dos aperturas. Si además quieres entrevistar al equipo de carga o grabar varios servicios, mejor reservar un bloque aparte de 4 horas."
+      },
+      {
+        "type": "faq",
+        "question": "¿Puedo grabar una mudanza real en el estudio?",
+        "answer": "No es lo habitual. En el estudio grabamos la parte hablada y demostraciones con material de embalaje. Las imágenes de mudanzas reales las aportas con tu propio material y las unimos en edición."
+      },
+      {
+        "type": "faq",
+        "question": "¿Hace falta traer equipo propio?",
+        "answer": "No. Ponemos cámaras Sony A7, micrófonos, iluminación y teleprompter. Solo traes el guion, la ropa de trabajo si quieres salir con uniforme y las ideas de los clips."
+      },
+      {
+        "type": "faq",
+        "question": "¿Entregáis los vídeos editados?",
+        "answer": "Depende del servicio. Con Solo Grabación te llevas el material en bruto. Con Grabación + Edición montamos en DaVinci Resolve y CapCut con subtítulos y formatos por plataforma. En Producción Completa nos encargamos también del guion y la estrategia."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si tienes una empresa de mudanzas o guardamuebles y quieres grabar en Madrid, escríbenos en /#contacto con tu servicio y el tipo de piezas que necesitas, y en A0Studios te proponemos el plan de sesión."
+      }
+    ],
+  },
 ];
 
 export function getAllPosts() {
