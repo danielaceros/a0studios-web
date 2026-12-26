@@ -20192,6 +20192,151 @@ export const blogPosts: BlogPost[] = [
       }
     ],
   },
+  {
+    slug: "grabar-contenido-catering-banquetes-madrid",
+    title: "Grabar contenido para empresas de catering y banquetes en Madrid",
+    description:
+      "Cómo grabar contenido como empresa de catering o banquetes en un estudio de Madrid: qué piezas grabar, cómo transmitir confianza y cómo preparar anuncios.",
+    publishedAt: "2026-12-26",
+    readingTime: "5 min",
+    category: "Guía",
+    tags: ["catering", "banquetes", "estudio madrid", "contenido orgánico", "anuncios", "eventos"],
+    keyword: "grabar contenido para empresas de catering y banquetes en madrid",
+    intent: "informacional",
+    excerpt:
+      "Quien contrata un catering se juega su evento y decide por confianza. Qué grabar en una sola sesión en Madrid para tener vídeo de presentación, clips que resuelvan dudas y un anuncio de captación.",
+    seoTitle: "Grabar contenido para empresas de catering en Madrid",
+    metaDescription:
+      "Grabar contenido para empresas de catering y banquetes en Madrid: qué piezas grabar en una sesión de 3 horas y cómo generar confianza para captar eventos.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+      {
+        type: "paragraph",
+        text: "Si tienes una empresa de catering o banquetes y quieres grabar contenido en Madrid, lo que mejor funciona es una sesión de 3 horas con tres piezas: un vídeo de presentación de 2 a 3 minutos, entre 8 y 10 clips de 30 a 50 segundos que respondan a las dudas reales de quien organiza un evento y un anuncio corto para captar peticiones de presupuesto. Con una mañana tienes material para semanas de redes y una pieza lista para probar en Meta Ads.",
+      },
+      {
+        type: "paragraph",
+        text: "En A0Studios, en Ronda de Atocha 16, 7ª planta, vemos lo mismo en este sector: quien contrata un catering teme que falle la comida, el servicio o los tiempos el día del evento. Dirigimos la sesión con mentalidad de anuncios y de venta: mostrar cómo trabajáis, qué incluye el precio por comensal y quién estará allí, sin florituras.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-catering-banquetes-madrid/hero.webp",
+        alt: "Mesa de buffet con bandejas plateadas llenas de platos preparados",
+        width: 1920,
+        height: 1280,
+        priority: true,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Por qué el vídeo funciona tan bien en catering y banquetes",
+      },
+      {
+        type: "paragraph",
+        text: "Las fotos de platos las tiene todo el mundo. Lo que casi nadie enseña es al equipo, el proceso y cómo se resuelve un imprevisto, y eso es justo lo que decide una contratación. Dos minutos de vídeo en los que explicas cómo es un servicio de principio a fin reducen la inseguridad del cliente antes de la primera llamada.",
+      },
+      {
+        type: "paragraph",
+        text: "Además, el cliente compara presupuestos casi idénticos en papel. Si grabas pensando en una pregunta concreta (qué pasa si hay alergias, cuántos camareros por invitado, hasta cuándo se puede cerrar el número de comensales), te diferencias sin necesidad de bajar precios.",
+      },
+      {
+        type: "paragraph",
+        text: "Un matiz práctico: en el estudio no se cocina un servicio completo. Se graba la parte hablada y las demostraciones con producto de mano, como un emplatado, y las imágenes de eventos reales salen de tu material, que se une en edición.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Cómo organizar la sesión de grabación",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Empieza por el vídeo de presentación",
+      },
+      {
+        type: "paragraph",
+        text: "Va primero, cuando tienes más energía. Estructura: qué tipo de eventos haces (bodas, empresa, cócteles), cómo es el proceso desde la primera llamada hasta el desmontaje, qué incluye el precio por persona y cómo pedir presupuesto. Con teleprompter para no perder el hilo, pero hablando despacio. Si es tu primera vez delante de cámara, 5 o 6 tomas son normales.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Graba clips que respondan una sola pregunta",
+      },
+      {
+        type: "paragraph",
+        text: "Entre 8 y 10 clips, cada uno con una duda real: cuánto cuesta un catering por persona en Madrid, con cuánta antelación hay que reservar, cómo se gestionan alergias e intolerancias, qué diferencia hay entre cóctel y menú sentado. Con una Sony A7 en vertical y un micrófono de solapa, un clip cada 5 minutos es un ritmo realista si el guion está claro. Si no puedes dar un precio fijo, da un rango y explica de qué depende.",
+      },
+      {
+        type: "heading",
+        level: 3,
+        text: "Reserva un bloque para un anuncio de captación",
+      },
+      {
+        type: "paragraph",
+        text: "Para captar peticiones de presupuesto, graba una pieza de 30 a 45 segundos con dos aperturas distintas: una pregunta (¿organizas un evento este trimestre?) y una afirmación (presupuesto cerrado antes de que firmes nada). Son 10 minutos más y te permiten comparar cuál funciona mejor. Para repartir bien las horas, mira /blog/cuanto-dura-sesion-grabacion-aprovecharla.",
+      },
+      {
+        type: "image",
+        src: "/blog/grabar-contenido-catering-banquetes-madrid/mid.webp",
+        alt: "Cocinero con chaquetilla blanca trabajando en una cocina profesional",
+        width: 1200,
+        height: 675,
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Errores comunes al grabar contenido de catering y banquetes",
+      },
+      {
+        type: "list",
+        items: [
+          "Enseñar solo platos y no a las personas que servirán el evento ni cómo se coordinan.",
+          "Hablar de precio sin explicar qué incluye: personal, menaje, montaje y desmontaje.",
+          "Prometer menús o plazos sin aclarar de qué dependen, como el número de invitados o el espacio.",
+          "Grabar un único vídeo largo en lugar de piezas cortas que se puedan publicar durante semanas.",
+          "Mostrar eventos de clientes reales sin su permiso.",
+          "Leer el guion con tono de folleto en vez de hablar como en una visita previa al evento.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Tiene sentido si la mayoría de tus clientes comparan varios presupuestos y eligen por confianza. Si todavía no has decidido si quieres más bodas o más eventos de empresa, define primero ese perfil y después graba.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Preguntas frecuentes",
+      },
+      {
+        type: "faq",
+        question: "¿Cuánto dura una sesión para una empresa de catering?",
+        answer:
+          "Entre 2 y 3 horas para un vídeo de presentación, 8 a 10 clips y un anuncio con dos aperturas. Si además quieres entrevistar a tu equipo de cocina o sala, mejor reservar un bloque aparte de 4 horas.",
+      },
+      {
+        type: "faq",
+        question: "¿Se puede grabar un servicio real en el estudio?",
+        answer:
+          "No suele hacerse. En el estudio grabamos la parte hablada y demostraciones con producto, como un emplatado. Las imágenes de eventos reales salen de tu propio material y las unimos en edición.",
+      },
+      {
+        type: "faq",
+        question: "¿Hace falta traer equipo propio?",
+        answer:
+          "No. Ponemos cámaras Sony A7, micrófonos, iluminación y teleprompter. Solo traes el guion, la ropa de trabajo si quieres salir con uniforme y las ideas de los clips.",
+      },
+      {
+        type: "faq",
+        question: "¿Entregáis los vídeos editados?",
+        answer:
+          "Depende del servicio. Con Solo Grabación te llevas el material en bruto. Con Grabación + Edición montamos en DaVinci Resolve y CapCut con subtítulos y formatos por plataforma. En Producción Completa nos encargamos también del guion y la estrategia.",
+      },
+      {
+        type: "paragraph",
+        text: "Si tienes una empresa de catering o banquetes y quieres grabar en Madrid, escríbenos en /#contacto con tu servicio y el tipo de piezas que necesitas, y en A0Studios te proponemos el plan de sesión.",
+      },
+    ],
+  },
 ];
 
 export function getAllPosts() {

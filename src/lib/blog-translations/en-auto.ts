@@ -9068,5 +9068,139 @@ export const enAuto: Record<string, BlogPostTranslation> = {
         "text": "If you run a moving or storage company and want to record in Madrid, write to us at /#contacto with your service and the kind of pieces you need, and A0Studios will propose the session plan."
       }
     ],
+  },  "grabar-contenido-catering-banquetes-madrid": {
+    title: "Recording Content for Catering and Banquet Companies in Madrid",
+    description: "How to record content as a catering or banquet company in a Madrid studio: which pieces to shoot, how to build trust and how to prepare ads.",
+    readingTime: "5 min read",
+    category: "Guide",
+    tags: ["catering", "banquets", "Madrid studio", "organic content", "ads", "events"],
+    keyword: "video content for catering companies in madrid",
+    excerpt: "Whoever hires a caterer is betting their event and decides on trust. What to record in a single Madrid session to leave with a company video, clips that answer doubts and an ad to collect quote requests.",
+    seoTitle: "Video Content for Catering Companies in Madrid",
+    metaDescription: "Video content for catering and banquet companies in Madrid: which pieces to record in a 3-hour session and how to build trust to win event bookings.",
+    heroKicker: "Blog / A0Studios",
+    body: [
+        {
+          "type": "paragraph",
+          "text": "If you run a catering or banquet company and want to record content in Madrid, the format that works best is a 3-hour session with three pieces: a 2 to 3 minute company video, 8 to 10 clips of 30 to 50 seconds answering the real doubts of people organising an event, and a short ad to collect quote requests. One morning gives you weeks of social content and a piece ready to test on Meta Ads."
+        },
+        {
+          "type": "paragraph",
+          "text": "At A0Studios, at Ronda de Atocha 16, 7th floor, we see the same thing in this sector: whoever hires a caterer fears the food, the service or the timing will fail on the day. Our team directs the session with an ads and sales mindset: show how you work, what the price per guest includes and who will be there, with no fluff."
+        },
+        {
+          "type": "image",
+          "src": "/blog/grabar-contenido-catering-banquetes-madrid/hero.webp",
+          "alt": "A buffet table with silver chafing dishes filled with prepared dishes",
+          "width": 1920,
+          "height": 1280,
+          "priority": true
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Why video works so well for catering and banquet companies"
+        },
+        {
+          "type": "paragraph",
+          "text": "Everyone has photos of dishes. Almost nobody shows the team, the process and how a last-minute problem gets solved, and that is exactly what decides a booking. Two minutes of video explaining a service from start to finish reduces the client's uncertainty before the first call."
+        },
+        {
+          "type": "paragraph",
+          "text": "Clients also compare quotes that look almost identical on paper. If you record around one concrete question (what happens with allergies, how many waiters per guest, until when the guest count can be changed), you stand out without lowering prices."
+        },
+        {
+          "type": "paragraph",
+          "text": "One practical note: a full catering service is not cooked in the studio. We record the spoken part and demonstrations with hand-held product, such as plating, and footage of real events comes from your own material, joined in editing."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "How to organise the recording session"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Start with the company video"
+        },
+        {
+          "type": "paragraph",
+          "text": "It goes first, while you have the most energy. Structure: what kinds of events you do (weddings, corporate, cocktails), how the process runs from the first call to the clean-up, what the price per person includes and how to request a quote. Use a teleprompter so you don't lose the thread, but speak slowly. If it's your first time on camera, 5 or 6 takes are normal."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Record clips that each answer one question"
+        },
+        {
+          "type": "paragraph",
+          "text": "Between 8 and 10 clips, each with a real doubt: how much catering costs per person in Madrid, how far ahead to book, how allergies and intolerances are handled, the difference between a cocktail and a seated menu. With a Sony A7 in vertical and a lavalier microphone, one clip every 5 minutes is a realistic pace if the script is clear. If you can't give a fixed price, give a range and explain what it depends on."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Set aside a block for a lead-generation ad"
+        },
+        {
+          "type": "paragraph",
+          "text": "To collect quote requests, record a 30 to 45 second piece with two different openings: a question (organising an event this quarter?) and a statement (a closed quote before you sign anything). It adds 10 minutes and lets you compare which works better. To split the session hours well, see /en/blog/how-long-recording-session-lasts."
+        },
+        {
+          "type": "image",
+          "src": "/blog/grabar-contenido-catering-banquetes-madrid/mid.webp",
+          "alt": "A chef in a white jacket working in a professional kitchen",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Common mistakes when recording content for catering and banquet companies"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Showing only dishes, and not the people who will serve the event or how they coordinate.",
+            "Talking about price without explaining what it includes: staff, tableware, setup and clean-up.",
+            "Promising menus or timeframes without explaining what they depend on, such as guest numbers or the venue.",
+            "Recording one long video instead of short pieces you can publish for weeks.",
+            "Showing real clients' events without their permission.",
+            "Reading the script in a brochure tone instead of speaking as you would on a pre-event visit."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "It makes sense if most of your clients compare several quotes and choose on trust. If you haven't decided whether you want more weddings or more corporate events, define that profile first and record afterwards."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Frequently asked questions"
+        },
+        {
+          "type": "faq",
+          "question": "How long is a session for a catering company?",
+          "answer": "Between 2 and 3 hours for a company video, 8 to 10 clips and an ad with two openings. If you also want to interview your kitchen or service team, it is better to book a separate 4-hour block."
+        },
+        {
+          "type": "faq",
+          "question": "Can I record a real service in the studio?",
+          "answer": "Not usually. In the studio we record the spoken part and demonstrations with product, such as plating. Footage of real events comes from your own material and we join it in editing."
+        },
+        {
+          "type": "faq",
+          "question": "Do I need to bring my own equipment?",
+          "answer": "No. We provide Sony A7 cameras, microphones, lighting and a teleprompter. You just bring the script, your work clothes if you want to appear in uniform and the ideas for the clips."
+        },
+        {
+          "type": "faq",
+          "question": "Do you deliver edited videos?",
+          "answer": "It depends on the service. With Recording Only you receive raw footage. With Recording + Editing we edit in DaVinci Resolve and CapCut with subtitles and platform formats. Full Production also covers the script and strategy."
+        },
+        {
+          "type": "paragraph",
+          "text": "If you run a catering or banquet company and want to record in Madrid, write to us at /#contacto with your service and the kind of pieces you need, and A0Studios will propose the session plan."
+        }
+      ],
   },
 }

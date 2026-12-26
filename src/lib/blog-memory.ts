@@ -1441,6 +1441,15 @@ export const blogMemory: BlogMemoryEntry[] = [
     notes:
       "Auto-generado por blog-auto-a0studios. SC: sin datos (RefreshError invalid_grant, token OAuth caducado, escalar a Dani). Fallback evergreen: listas agotadas (rotación 1/3 no aplica), vertical nuevo (mudanzas y guardamuebles). Backlog EN: ninguno (psicologos ya traducido, falso positivo del grep). Imágenes Unsplash (Dina Badamshina, CHUTTERSNAP).",
   },
+  {
+    slug: "grabar-contenido-catering-banquetes-madrid",
+    keyword: "grabar contenido para empresas de catering y banquetes en madrid",
+    intent: "informacional",
+    createdAt: "2026-12-26",
+    status: "published",
+    notes:
+      "Auto-generado por blog-auto-a0studios. SC: sin datos (RefreshError invalid_grant, token OAuth caducado, escalar a Dani). Fallback evergreen: listas agotadas (rotación 1/3 no aplica), vertical nuevo (catering y banquetes). Backlog EN: ninguno (psicologos ya traducido, falso positivo del grep). Imágenes Unsplash (Saile Ilyas, Pylyp Sukhenko).",
+  },
 ];
 
 export function findSimilarTopic(term: string) {
